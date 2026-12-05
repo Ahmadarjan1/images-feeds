@@ -1,0 +1,12 @@
+{
+ "Enigma 2X": {
+  "openbh-6.0.005-spider-gtcombo_multiboot.zip": {
+   "name": "OpenBH 6.0.005 Enigma 2X (2026-12-05)",
+   "link": "https://github.com/Ahmadarjan1/images-feeds/releases/download/spider-2026-12-05/openbh-6.0.005-spider-gtcombo_multiboot.zip"
+  },
+  "openatv-8.0.1-gtcombo-20261202_multiboot.zip": {
+   "name": "openATV 8.0.1 (official 2026-12-02, Spider layer at first start)",
+   "link": "https://github.com/Ahmadarjan1/images-feeds/releases/download/spider-2026-12-05/openatv-8.0.1-gtcombo-20261202_multiboot.zip"
+  }
+ }
+}
