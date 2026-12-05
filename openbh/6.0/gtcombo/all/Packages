@@ -1,0 +1,3876 @@
+Package: alsa-topology-conf
+Version: 1.2.5.1-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: f1a6eb80685523baba65f4ed476d4d50
+SHA256sum: e26059631c4617046003a6a285ccb28dbd2aeb7a8e53000660566ecb314e4846
+Size: 15192
+Filename: alsa-topology-conf_1.2.5.1-r0_all.ipk
+Source: alsa-topology-conf_1.2.5.1.bb
+Description: ALSA topology configuration files
+OE: alsa-topology-conf
+HomePage: https://alsa-project.org
+License: BSD-3-Clause
+Priority: optional
+
+Package: alsa-ucm-conf
+Version: 1.2.16.1-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: df9a74b0a547703675c43a0c1569cf65
+SHA256sum: 2cee8cdcd6c818b60b743532bb5a2c7ce120f4b71c229400b8c0c7ebfe89c7b6
+Size: 123192
+Filename: alsa-ucm-conf_1.2.16.1-r0_all.ipk
+Source: alsa-ucm-conf_1.2.16.1.bb
+Description: ALSA Use Case Manager configuration
+OE: alsa-ucm-conf
+HomePage: https://alsa-project.org
+License: BSD-3-Clause
+Priority: optional
+
+Package: autoconf-archive
+Version: 2024.10.16-r0
+Section: devel
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: f508d41ad94be4ef4ad146338ebf5fc6
+SHA256sum: b1e0b898d928deceaf8a1d9198a546b29ecd4f89d3e0015f53ff43a50c93347e
+Size: 406958
+Filename: autoconf-archive_2024.10.16-r0_all.ipk
+Source: autoconf-archive_2024.10.16.bb
+Description: a collection of freely re-usable Autoconf macros
+OE: autoconf-archive
+HomePage: http://www.gnu.org/software/autoconf-archive/
+License: GPL-3.0-or-later WITH Autoconf-exception-3.0
+Priority: optional
+
+Package: bootlogos-enigma2-meta
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: c472cd26f0ed23879a938a3e43d9ab91
+SHA256sum: 2355c9090cfdb4ec2af2b45939e5e035cd28c0d3f12b8af56ebb93839d4d6579
+Size: 508
+Filename: bootlogos-enigma2-meta_1.0-r0_all.ipk
+Source: bootlogos-enigma2-meta.bb
+Description: meta file for bootlogos
+OE: bootlogos-enigma2-meta
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: ca-certificates
+Version: 20260816-r0
+Depends: openssl, openssl-bin
+Section: libs/network
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 6e1c45afa60d674d85ce6a4f28494909
+SHA256sum: ea2575c6cc282bc0986db18d4a6c0d9973d28f1e443cd3d3340f745ee7da96a6
+Size: 112360
+Filename: ca-certificates_20260816-r0_all.ipk
+Source: ca-certificates_20260816.bb
+Description: Common CA certificates
+OE: ca-certificates
+HomePage: http://packages.debian.org/sid/ca-certificates
+License: GPL-2.0-or-later AND MPL-2.0
+Priority: optional
+
+Package: dabstreamer
+Version: 0.1+git17+8d84fef0+8d84fef64b-r0
+Depends: eti-tools, python3-core, tsniv2ni
+Recommends: update-rc.d
+Section: devel/python
+Architecture: all
+Maintainer: SatDreamGR
+MD5Sum: 5654efe275ccdaf002910e172c7c8a86
+SHA256sum: 96176e10720111de1a57824c826e8704cd98ac495f2c7a11f85467c9def2e5cf
+Size: 3860
+Filename: dabstreamer_0.1+git17+8d84fef0+8d84fef64b-r0_all.ipk
+Source: dabstreamer.bb
+Description: dabstreamer version 0.1+git-r0
+OE: dabstreamer
+HomePage: www.satdreamgr.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dreamplex-skins-meta
+Version: 6.0-r0
+Depends: enigma2-plugin-skinpacks-dreamplex-plex-experience, enigma2-plugin-skinpacks-dreamplex-youplex-blue, enigma2-plugin-skinpacks-dreamplex-youplex-green, enigma2-plugin-skinpacks-dreamplex-youplex-purple, enigma2-plugin-skinpacks-dreamplex-youplex-red
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 3c4a4de9fb441d82a9e66de1e79fe13b
+SHA256sum: b102b285948d0aace7563fef400523955215d31e35426f532603844dd0046bd5
+Size: 556
+Filename: dreamplex-skins-meta_6.0-r0_all.ipk
+Source: dreamplex-skins-meta.bb
+Description: Skins for Dreamplex
+OE: dreamplex-skins-meta
+HomePage: https://www.openbh.net
+License: MIT
+Priority: optional
+
+Package: easy-rsa
+Version: 2.3.0-r0
+Depends: openssl
+Section: console/network
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: fe5236d4fc9342a06f6ef7c3c60e48bb
+SHA256sum: f388c1bf0c4af1655739d98e2a5c021ee1ebd003ffdf24508800caa66ecb5f3a
+Size: 11226
+Filename: easy-rsa_2.3.0-r0_all.ipk
+Source: easy-rsa_2.3.0.bb
+Description: Simple shell based CA utility
+OE: easy-rsa
+HomePage: https://community.openvpn.net/openvpn
+License: GPL-2.0-only
+Priority: optional
+
+Package: enigma2-plugin-drivers-atsc-950q-usb-hauppauge
+Version: 1.0-r0
+Recommends: firmware-xc5000c, kernel-module-au0828, kernel-module-au8522, kernel-module-au8522-common, kernel-module-au8522-dig, kernel-module-tveeprom, kernel-module-xc5000
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 20d3d10e191c21d9d9b18d22e11ac6d4
+SHA256sum: d3a4e48a5b53a7e36059c74924c5a631fa3c72ab3ff188eb308366413e603ba9
+Size: 622
+Filename: enigma2-plugin-drivers-atsc-950q-usb-hauppauge_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-atsc-950q-usb-hauppauge.bb
+Description: USB ATSC driver for Hauppauge 950Q WinTV-HVR Tuners
+OE: enigma2-plugin-drivers-atsc-950q-usb-hauppauge
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-atsc-955q-usb-hauppauge
+Version: 1.0-r0
+Recommends: firmware-cx231xx, kernel-module-cx231xx, kernel-module-cx231xx-dvb, kernel-module-cx25840, kernel-module-lgdt3306a, kernel-module-si2157, kernel-module-tveeprom
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 190b1cb69d484cbcc9c3f8e1d35a4772
+SHA256sum: 96ad669d528fcea63b9462a7f25b6fecc1f4e095c52c9e9bcc18f95b669e769b
+Size: 620
+Filename: enigma2-plugin-drivers-atsc-955q-usb-hauppauge_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-atsc-955q-usb-hauppauge.bb
+Description: USB ATSC driver for Hauppauge 955Q WinTV-HVR Tuners
+OE: enigma2-plugin-drivers-atsc-955q-usb-hauppauge
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-atsc-usb-hauppauge
+Version: 1.1-r0
+Recommends: firmware-xc5000, kernel-module-au0828, kernel-module-au8522, kernel-module-au8522-common, kernel-module-au8522-decoder, kernel-module-au8522-dig, kernel-module-cx231xx, kernel-module-cx231xx-alsa, kernel-module-cx231xx-dvb, kernel-module-cx2341x, kernel-module-em28xx, kernel-module-lgdt3305, kernel-module-tda18271, kernel-module-tda18271c2dd, kernel-module-tveeprom, kernel-module-xc5000
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 3a74e75d236c37136aee23ae113ade4f
+SHA256sum: 59a564d6da5a168bc7f0db380a04d896a0ceaac6d123129089ede4886773ede0
+Size: 662
+Filename: enigma2-plugin-drivers-atsc-usb-hauppauge_1.1-r0_all.ipk
+Source: enigma2-plugin-drivers-atsc-usb-hauppauge.bb
+Description: USB ATSC driver for Hauppauge WinTV-HVR Tuners
+OE: enigma2-plugin-drivers-atsc-usb-hauppauge
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-dualhd
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-em28xx, kernel-module-em28xx-dvb, kernel-module-si2157, kernel-module-si2168, kernel-module-tveeprom
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 81fc5ffd4c9f5c4ec6108177aaca67d1
+SHA256sum: c370a230878dbd85f1c9223db34153e900721a841da75a1616ad0cd09cb347ed
+Size: 606
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-dualhd_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-dualhd.bb
+Description: USB driver for Hauppauge WinTV-DualHD Tuner
+OE: enigma2-plugin-drivers-ct2-dvb-usb-dualhd
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230
+Version: 1.0-r1
+Recommends: firmware-dvb-fe-si2168, kernel-module-dvb-usb-cxusb, kernel-module-dvb-usb-dvbsky, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: b9ff62836b182e710eb95972a6df24a5
+SHA256sum: fc344cb61bb6c91962a784b124d155712c018281caf555f78b8636ede1e60b94
+Size: 592
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230.bb
+Description: USB geniatech driver for T230
+OE: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e
+Version: 2.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-em28xx, kernel-module-em28xx-dvb, kernel-module-em28xx-rc, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 55e420d292869eb41b67b6d72061ac81
+SHA256sum: b42ef5b8835e08335a8b5faef540217e8f70debfc42d76a2a4877afa309a3a3a
+Size: 584
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e.bb
+Description: pctv 292e tripleStick
+OE: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-t330
+Version: 2.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-dvb-usb-dvbsky, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: ed91c624d031f4cc4b7ddb6debe7f0ef
+SHA256sum: 84950c806bf02e7ec2d2f9c4fc7aab7c65483d357d89cc23f4eeaa75b496a602
+Size: 588
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-t330_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-t330.bb
+Description: OPTI-Combo DVB-T2/C USB Stick
+OE: enigma2-plugin-drivers-ct2-dvb-usb-t330
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-a867
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9035-02, kernel-module-dvb-usb-a867
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 8c80708cba4b2689246aa458454bc238
+SHA256sum: 94d0727cc40ff17011115b8aeb794ea24aeee7563eb696d8a80ecd7b0e5cc74c
+Size: 574
+Filename: enigma2-plugin-drivers-dvb-usb-a867_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-a867.bb
+Description: USB DVB driver for Afatech 867 chipset
+OE: enigma2-plugin-drivers-dvb-usb-a867
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-af9015
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-af9013, firmware-dvb-usb-af9015, kernel-module-af9013, kernel-module-dvb-pll, kernel-module-dvb-usb, kernel-module-dvb-usb-af9015, kernel-module-mc44s803, kernel-module-mt2060, kernel-module-mxl5005s, kernel-module-mxl5007t, kernel-module-qt1010, kernel-module-tda18218, kernel-module-tda18271
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 80cc4c9398c4f73578d6914ba29706e9
+SHA256sum: 214757af1cdfc21e1d27ac404bb36e5c30966a5f2af548bbfa70ceca9b3c5af3
+Size: 634
+Filename: enigma2-plugin-drivers-dvb-usb-af9015_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-af9015.bb
+Description: USB DVB driver for Afatech 9015 chipset
+OE: enigma2-plugin-drivers-dvb-usb-af9015
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-af9035
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9035-01, firmware-dvb-usb-af9035-02, firmware-dvb-usb-it913x, kernel-module-af9033, kernel-module-dvb-usb-af9035, kernel-module-dvb-usb-v2, kernel-module-fc0011, kernel-module-fc0012, kernel-module-fc2580, kernel-module-it913x, kernel-module-mxl5007t, kernel-module-tda18218, kernel-module-tua9001
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: a6a6beb9704c359fec04f09b46b9e425
+SHA256sum: e57185780e7154c2b221fe5857f6495230b088a730aa1b6ba2b55b930a70e071
+Size: 630
+Filename: enigma2-plugin-drivers-dvb-usb-af9035_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-af9035.bb
+Description: USB DVB driver for Afatech 9035 chipset
+OE: enigma2-plugin-drivers-dvb-usb-af9035
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-as102
+Version: 1.0-r0
+Recommends: firmware-as102-data1-st, firmware-as102-data2-st, kernel-module-as102-fe, kernel-module-dvb-as102
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 4c01897391c75ec122fae9c5d1571949
+SHA256sum: 943afba7743ae606a2897198f17a45464633634f329ca73535e051bbab385302
+Size: 576
+Filename: enigma2-plugin-drivers-dvb-usb-as102_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-as102.bb
+Description: USB DVB driver for AS102 chipset
+OE: enigma2-plugin-drivers-dvb-usb-as102
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-dib0700
+Version: 1.0-r1
+Recommends: firmware-dvb-usb-dib0700-1.20, firmware-dvb-usb-dibusb-5.0.0.11, firmware-dvb-usb-dibusb-6.0.0.8, firmware-dvb-usb-dibusb-an2235-01, firmware-mn8847x, firmware-xc3028-v27, firmware-xc3028l-v36, kernel-module-dib0070, kernel-module-dib0090, kernel-module-dib3000mb, kernel-module-dib3000mc, kernel-module-dib7000m, kernel-module-dib7000p, kernel-module-dib8000, kernel-module-dibx000-common, kernel-module-dvb-usb, kernel-module-dvb-usb-dib0700, kernel-module-dvb-usb-dibusb-common, kernel-module-dvb-usb-dibusb-mc, kernel-module-fc0013, kernel-module-mn88472, kernel-module-mt2060, kernel-module-mt2266, kernel-module-tda18250, kernel-module-tuner-xc2028
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 0ed6d89f40258b4b55b4425e788a6afd
+SHA256sum: 594f0e765a8348d3a51c75af37b3af81ead4c37d3426a9989b4eec802a6361f6
+Size: 706
+Filename: enigma2-plugin-drivers-dvb-usb-dib0700_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-dib0700.bb
+Description: USB DVB driver for dib0700 chipset
+OE: enigma2-plugin-drivers-dvb-usb-dib0700
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-dtt200u
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-dtt200u-01, firmware-dvb-usb-wt220u-02, firmware-dvb-usb-wt220u-fc03, firmware-dvb-usb-wt220u-miglia-01, firmware-dvb-usb-wt220u-zl0353-01, kernel-module-dvb-usb-dtt200u
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 78cc4ec433fedc9d401f4180a479157c
+SHA256sum: 05045718af50a4ad41696ef47ec403b432e25494f6e011404ec3d918dc8d4aaa
+Size: 594
+Filename: enigma2-plugin-drivers-dvb-usb-dtt200u_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-dtt200u.bb
+Description: USB DVB driver for dtt200u chipsets
+OE: enigma2-plugin-drivers-dvb-usb-dtt200u
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-dw2102
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-ds3000, firmware-dvb-fe-ds3xxx, firmware-dvb-usb-s660, kernel-module-dvb-usb-dw2102, kernel-module-stb6100, kernel-module-stv090x
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 182489e933a6ed98bd7e2e9507e39eeb
+SHA256sum: 2dd9dce51230aea742722d734db8b797d9c148daf5fff37c8544ec876f2917ad
+Size: 602
+Filename: enigma2-plugin-drivers-dvb-usb-dw2102_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-dw2102.bb
+Description: USB DVB driver for DW210x/DW310x chipset
+OE: enigma2-plugin-drivers-dvb-usb-dw2102
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-em28xx
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-tda10071, kernel-module-cxd2820r, kernel-module-em28xx-dvb, kernel-module-tda10071
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 1f3e5b5b078e2bedfb17fbdd537a2aa3
+SHA256sum: 90ef699729e5fc9d94265f03a5440ed823a25bdfc97f39af4b31ae9b5f56316d
+Size: 590
+Filename: enigma2-plugin-drivers-dvb-usb-em28xx_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-em28xx.bb
+Description: USB DVB driver for EM28xx chipset
+OE: enigma2-plugin-drivers-dvb-usb-em28xx
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-it913x
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9035-01, firmware-dvb-usb-af9035-02, firmware-dvb-usb-it913x, kernel-module-af9033, kernel-module-dvb-usb-af9035, kernel-module-dvb-usb-it913x, kernel-module-it913x, kernel-module-it913x-fe
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 25c6408efe0673c888d4b0b31354017e
+SHA256sum: 96d53d6ba93ea8138f9213150bca53beaafed2606273f840ebcdda4ed30e7ffa
+Size: 592
+Filename: enigma2-plugin-drivers-dvb-usb-it913x_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-it913x.bb
+Description: USB DVB driver for it913x chipsets
+OE: enigma2-plugin-drivers-dvb-usb-it913x
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-mn8847x
+Version: 1.0-r0
+Recommends: firmware-mn8847x, kernel-module-mn88472, kernel-module-mn88473
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: da2695f0e826f28c70e6dd26aac34c83
+SHA256sum: 095ead55853790f93900083a7749e2b4768ef91417c74cb2fd61d73d3fe52fb7
+Size: 578
+Filename: enigma2-plugin-drivers-dvb-usb-mn8847x_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-mn8847x.bb
+Description: USB DVB driver for Panasonic mn88472/3 chipsets
+OE: enigma2-plugin-drivers-dvb-usb-mn8847x
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-opticombo
+Version: 2.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-dvb-usb-dvbsky, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 6b48a99cba278c245a8ec16ce406cad1
+SHA256sum: 8f2b395c6f64d3ea25dfae19df80d76584164c72bdbf9972b0cafd3432bd9b16
+Size: 584
+Filename: enigma2-plugin-drivers-dvb-usb-opticombo_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-opticombo.bb
+Description: OPTI-Combo DVB-T2/C USB Stick
+OE: enigma2-plugin-drivers-dvb-usb-opticombo
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-pctv452e
+Version: 1.0-r0
+Recommends: kernel-module-dvb-usb-pctv452e
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: e09689d1bc50a9cc460498f502f96688
+SHA256sum: f8bfcb04be359e59b5556953146189d80a71a94fc11b75b7c45893e05a22bdd0
+Size: 550
+Filename: enigma2-plugin-drivers-dvb-usb-pctv452e_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-pctv452e.bb
+Description: USB DVB driver for pctv452e chipsets
+OE: enigma2-plugin-drivers-dvb-usb-pctv452e
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-rtl2832
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9015, firmware-dvb-usb-af9035-01, firmware-dvb-usb-af9035-02, kernel-module-dvb-usb-rtl2832, kernel-module-dvb-usb-rtl28xxu, kernel-module-e4000, kernel-module-fc0012, kernel-module-fc0013, kernel-module-mt2266, kernel-module-r820t, kernel-module-rtl2832
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 942ec84662b64c222e2696f50817cbab
+SHA256sum: 8b0176796b15c193bffc56e35263f27dfc2d9d786ef1225e6f7d3fe321f8771f
+Size: 624
+Filename: enigma2-plugin-drivers-dvb-usb-rtl2832_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-rtl2832.bb
+Description: USB DVB driver for Realtek RTL2832 chipset
+OE: enigma2-plugin-drivers-dvb-usb-rtl2832
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5520
+Version: 1.0-r1
+Recommends: firmware-avl6882, firmware-dvb-usb-tbs5520, kernel-module-avl6882, kernel-module-dvb-usb-tbs5520, kernel-module-r848
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: a5e572034a3c0fe1627a2e7c5c5f1aaa
+SHA256sum: 75fa73d2ff3bd26d1bc0ca0625333ae83a3158e6a3300357e160d887ea1f04a4
+Size: 628
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5520_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5520.bb
+Description: Legacy USB DVB driver package for the TBS5520 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5520
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5520se
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5520se
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 52bd1f97613eb0d0ba6627804c0e422c
+SHA256sum: bfc2c0497b6c942ebabe9e7e5825bab1a3f7c6398469058040b0ba5758875edf
+Size: 560
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5520se_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5520se.bb
+Description: USB DVB driver package for the TBS5520SE tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5520se
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5530
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5530
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 1b8b31a19021b5acbacc3cfc086dd263
+SHA256sum: ee73068d0e8f622d389944f8efef0489a8aa78879f9480e99a877d6b58742d1d
+Size: 556
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5530_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5530.bb
+Description: USB DVB driver package for the TBS5530 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5530
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5580
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5580
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: e45c2d19294fd04b7aef436ad0b44cd8
+SHA256sum: cd10de4c134405d74b099f9944c6a159dbd88c5152bb17fa48fec1bdf2d8af59
+Size: 556
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5580_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5580.bb
+Description: USB DVB driver package for the TBS5580 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5580
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5590-v2
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5590-v2
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 20477cedeae794fc632018e65c7e1371
+SHA256sum: 590f95cbea59a8cd9d257961c4243076373a5e054a3493bd0980b307a9c64eab
+Size: 562
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5590-v2_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5590-v2.bb
+Description: USB DVB driver package for the TBS5590 V2 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5590-v2
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5881
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5881
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 8dffc5f88b0ff8fe1d50be5d9049d8b6
+SHA256sum: 6b6efe8533a3b4dfa63db29074c5598b8d0f1f1de7bcf0f5424fa08a37f1830d
+Size: 556
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5881_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5881.bb
+Description: USB DVB driver package for the TBS5881 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5881
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5925
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5925
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 267558f8f1302b9e0f6fea5b84b97577
+SHA256sum: bb3403a0f53c5fbbad5743424d3556d2d4fef418f7a9a04db899ae49833c62e7
+Size: 556
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5925_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5925.bb
+Description: USB DVB driver package for the TBS5925 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5925
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5927
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5927
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 9985a81ed12ac1a4373f3291e3e48f31
+SHA256sum: 0426d3eb21064071b91efe0c8b016f3957fcd87e69d43fa6a38e90243c908e3c
+Size: 556
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5927_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5927.bb
+Description: USB DVB driver package for the TBS5927 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5927
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5927se
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5927se
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 095780b6073d6fa74175dc87098d0a03
+SHA256sum: ee920a73e4b11d323c68eca75b378acbf15fbbc4144a8526b6bc492b9874ef44
+Size: 560
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5927se_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5927se.bb
+Description: USB DVB driver package for the TBS5927SE tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5927se
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5930-lite
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5930-lite
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: fa17fc50601f4d426b5e954d8e6a2e9d
+SHA256sum: 0e772923ad8bd779256b3d833001109c6a48a8e3f9281159f4b86b5460c58707
+Size: 564
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5930-lite_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5930-lite.bb
+Description: USB DVB driver package for the TBS5930 Lite tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5930-lite
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5980
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5980
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 16597997738eba65e38d5b669ab2b8fd
+SHA256sum: 9ca80a4a0f9d7a6329aab5f4f4a38c8ae9874b2b22d688fa81e589b57022e839
+Size: 556
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5980_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5980.bb
+Description: USB DVB driver package for the TBS5980 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5980
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5990
+Version: 2.0-r0
+Recommends: tbs-cx231xx-stack
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: de676faa448980960e3aa675a078d156
+SHA256sum: b2cde9aed40714deb9f2bcc424ee0bbdb99eb025c1fce897a2233594d0ce5e1b
+Size: 566
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5990_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5990.bb
+Description: USB DVB driver package for the TBS5990 dual tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5990
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-extrahw-bluetooth
+Version: 1.0-r0
+Recommends: kernel-module-bluetooth, kernel-module-btbcm, kernel-module-btintel, kernel-module-btrtl, kernel-module-btusb, kernel-module-hidp
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: c8daec153b938c78260ad24e124c0564
+SHA256sum: a5c5f4fda7222e20d910a5b17691008d6bdd512aba6467621c1e51c229208944
+Size: 570
+Filename: enigma2-plugin-drivers-extrahw-bluetooth_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-extrahw-bluetooth.bb
+Description: Collection of bluetooth drivers
+OE: enigma2-plugin-drivers-extrahw-bluetooth
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-extrahw-cardreader
+Version: 1.0-r0
+Recommends: kernel-module-belkin-sa, kernel-module-ch341, kernel-module-cp210x, kernel-module-ftdi-sio, kernel-module-iuu-phoenix, kernel-module-keyspan, kernel-module-pl2303, kernel-module-usbserial, pcsc-lite, pcsc-tools
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: d5fb2a68bf6d40749816828c906db735
+SHA256sum: 80b334668c9a67295c4c8c36b58eb30b5843691a8207455ee7ad3f004ee1bb2e
+Size: 616
+Filename: enigma2-plugin-drivers-extrahw-cardreader_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-extrahw-cardreader.bb
+Description: Collection of card reader drivers
+OE: enigma2-plugin-drivers-extrahw-cardreader
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-extrahw-keyboard
+Version: 1.0-r0
+Recommends: kernel-module-hid, kernel-module-hid-a4tech, kernel-module-hid-belkin, kernel-module-hid-ezkey, kernel-module-hid-generic, kernel-module-hid-logitech, kernel-module-hid-microsoft, kernel-module-usbhid
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: eae1204c4aa5e61429434aaabeb7b983
+SHA256sum: 3cb08f111103baaf08aa4483547cea7dd9f3b32d147f06c7ab5358ae26ef0f33
+Size: 596
+Filename: enigma2-plugin-drivers-extrahw-keyboard_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-extrahw-keyboard.bb
+Description: Collection of keyboard drivers
+OE: enigma2-plugin-drivers-extrahw-keyboard
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-asix
+Version: 1.0-r0
+Recommends: kernel-module-asix, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: dc480fda6069e57769b8603033af4e7e
+SHA256sum: 88e6e67352dca2628beccb9d40abda7632ec4265798d05e47eae87ef73dff1fd
+Size: 570
+Filename: enigma2-plugin-drivers-network-usb-asix_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-asix.bb
+Description: ASIX AX8817X based USB 2.0 Ethernet Devices
+OE: enigma2-plugin-drivers-network-usb-asix
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-ath9k-htc
+Version: 1.0-r0
+Recommends: firmware-htc7010, firmware-htc9271, kernel-module-ath9k-htc
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 4a5421d121dfbd1b54d3c18a06ff0664
+SHA256sum: c4fb0e059dad591ff11fdaad7b93ca17775d67cf12749cf2bc2eefc2c1659d0f
+Size: 588
+Filename: enigma2-plugin-drivers-network-usb-ath9k-htc_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-ath9k-htc.bb
+Description: WiFi devices for for Atheros AR9001 and AR9002 devices.
+OE: enigma2-plugin-drivers-network-usb-ath9k-htc
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-carl9170
+Version: 1.0-r0
+Recommends: firmware-carl9170, kernel-module-carl9170
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: c0fc634fa7a0c1c82f8413878c01efff
+SHA256sum: dd05c8ef038bed7976518b3d5c31d25d672a4cd5debcf4bc05422ab054bd913a
+Size: 572
+Filename: enigma2-plugin-drivers-network-usb-carl9170_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-carl9170.bb
+Description: WiFi devices for Atheros AR9170 devices.
+OE: enigma2-plugin-drivers-network-usb-carl9170
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-lan78xx
+Version: 1.0-r0
+Recommends: kernel-module-lan78xx, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: ff09195bfa7d2bf53df14edf8fd34fc9
+SHA256sum: 26caceff12239fc3601dc90d1818622bd3fc13d7370b8d5408b9189cd12b0fff
+Size: 588
+Filename: enigma2-plugin-drivers-network-usb-lan78xx_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-lan78xx.bb
+Description: Microchip LAN78XX based USB 2/3 10/100/1000 Ethernet adapters
+OE: enigma2-plugin-drivers-network-usb-lan78xx
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-r8188eu
+Version: 1.0-r0
+Recommends: firmware-rtl8188eu, kernel-module-r8188eu
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 0950f2761dc6b18423ea6703da07d4bb
+SHA256sum: 68436bed11a1346a777bae2e03c5a37f529e054e69e9cf4c604dda027624b471
+Size: 602
+Filename: enigma2-plugin-drivers-network-usb-r8188eu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-r8188eu.bb
+Description: Single-Chip IEEE 802.11b/g/n 2T2R WLAN Controller with USB 2.0 Interface
+OE: enigma2-plugin-drivers-network-usb-r8188eu
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rt2500
+Version: 1.0-r0
+Recommends: kernel-module-rt2500usb
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: ca2481afb35b480b3e347d12bfe9d3bb
+SHA256sum: 03b43249c73b054be87bc19119dc3810017e368360515332a476a171efc4eb23
+Size: 570
+Filename: enigma2-plugin-drivers-network-usb-rt2500_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rt2500.bb
+Description: WiFi devices for Ralink RT2500USB/RT2571 devices.
+OE: enigma2-plugin-drivers-network-usb-rt2500
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rt2800
+Version: 1.0-r0
+Recommends: firmware-rt2870, kernel-module-rt2800usb
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 66c1263482d1fe3951ba64f481808aef
+SHA256sum: ffb125f2bd0f66be2b507bfb8692f57f1d6d3dc87179f3682222063a6849d499
+Size: 584
+Filename: enigma2-plugin-drivers-network-usb-rt2800_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rt2800.bb
+Description: WiFi devices based on Ralink 802.11n USB chipsets.
+OE: enigma2-plugin-drivers-network-usb-rt2800
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rt8723bs
+Version: 1.0-r2
+Recommends: rt8723bs
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: b5a22cb2f752d6f9fe27f17c5e7ef4c1
+SHA256sum: a5066459c9e9f954da984749afa8cd5a97edb0bc59d22e81f3f5bfe2b7ec9c1d
+Size: 550
+Filename: enigma2-plugin-drivers-network-usb-rt8723bs_1.0-r2_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rt8723bs.bb
+Description: WiFi devices for Realtek 8723bs chipsets.
+OE: enigma2-plugin-drivers-network-usb-rt8723bs
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8152
+Version: 1.0-r0
+Recommends: kernel-module-r8152, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: d8d96c789fa2959620a30cf4f01fe365
+SHA256sum: 69a7d395a95c2eec80925e22eca1642efb7e9babd8e45ccbfe19d254d5f9fe30
+Size: 588
+Filename: enigma2-plugin-drivers-network-usb-rtl8152_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8152.bb
+Description: Realtek RTL8152/RTL8153 USB 3.0/2.0 Gigabit Ethernet Network Adapter
+OE: enigma2-plugin-drivers-network-usb-rtl8152
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8156
+Version: 1.0-r0
+Recommends: kernel-module-r8156, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: e2e1069195b4e5fdd0d492097d474651
+SHA256sum: 75eb0a5000c7d62dd989ec423e771b96cb02a56a49b201bf7565fae25cf6473d
+Size: 600
+Filename: enigma2-plugin-drivers-network-usb-rtl8156_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8156.bb
+Description: Realtek RTL8152/RTL8153/RTL8156 USB 3.0 10/100/1GB/2.5GB Ethernet Network Adapter
+OE: enigma2-plugin-drivers-network-usb-rtl8156
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8187
+Version: 1.0-r0
+Recommends: kernel-module-rtl8187
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: b265924eb090ad914304b4b877a648bc
+SHA256sum: 8f1952923a702fe71f062923e58a4d0e2431ef202d140445a0eab193306ba407
+Size: 564
+Filename: enigma2-plugin-drivers-network-usb-rtl8187_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8187.bb
+Description: WiFi devices for Realtek 802.11a/bg chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8187
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8188fu
+Version: 1.0-r1
+Recommends: firmware-rt8188fu, rt8188fu
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 33e12dbbf2e7c28df46d875632829d0d
+SHA256sum: 0419a8fc795e6179dfedd4ceb899a7d905c67af8deab5965fce94ce57162b69d
+Size: 564
+Filename: enigma2-plugin-drivers-network-usb-rtl8188fu_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8188fu.bb
+Description: WiFi devices for Realtek 8188fu chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8188fu
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8192ce
+Version: 1.0-r2
+Recommends: firmware-rtl8192cu, firmware-rtl8192cufw, firmware-rtl8712u, kernel-module-rtl8192ce
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: a2173614b9c4c35394b9461cc205c527
+SHA256sum: 928f797220460db5a94836baab9b15e36ea77a7a849c517df9bc621b85ce84e5
+Size: 610
+Filename: enigma2-plugin-drivers-network-usb-rtl8192ce_1.0-r2_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8192ce.bb
+Description: Single-Chip IEEE 802.11b/g/n 2T2R WLAN Controller with PCIe Interface
+OE: enigma2-plugin-drivers-network-usb-rtl8192ce
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8192fu
+Version: 1.0-r0
+Recommends: rtl8192fu
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: f52cd56e4bc030abb69cd4a13e170f80
+SHA256sum: 0124fe42a81b208f57e1ff2849bf4713e488ba4988c915cd933bda313e54e6fb
+Size: 556
+Filename: enigma2-plugin-drivers-network-usb-rtl8192fu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8192fu.bb
+Description: WiFi devices for Realtek 8192FU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8192fu
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8812au
+Version: 1.0-r1
+Recommends: rtl8821au, rtl88xxau
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: ba3fdab0a1b79738085c2473f25bd70b
+SHA256sum: e5f7aa9fb346441f3167b637fdc6c659fa556719ae7de3da78d21a2fe909c9f0
+Size: 570
+Filename: enigma2-plugin-drivers-network-usb-rtl8812au_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8812au.bb
+Description: WiFi devices for Realtek 8812AU/8821AU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8812au
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8814au
+Version: 1.0-r0
+Recommends: rt8814au
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 3d149b5fefebac44c10c9b05149a3075
+SHA256sum: 6f394c683cd13e3abed5e69bb2e0e29b5824a43582ede3266f8bc98d2782f982
+Size: 556
+Filename: enigma2-plugin-drivers-network-usb-rtl8814au_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8814au.bb
+Description: WiFi devices for Realtek 8814AU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8814au
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8821au
+Version: 1.0-r0
+Recommends: rtl8821au
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: d9b9b42a64ba17e4123d6c01fe7605a4
+SHA256sum: 831a975b7b8094479ab563867d32cdf0ed37c6e6bb6434935889157e039770ad
+Size: 564
+Filename: enigma2-plugin-drivers-network-usb-rtl8821au_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8821au.bb
+Description: WiFi devices for Realtek 8811AU and 8821AU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8821au
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8822bu
+Version: 1.0-r2
+Recommends: firmware-rtl8192eu, rtl88x2bu
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: a0d2eeb4cf06773b29eb913bb2885668
+SHA256sum: fb3493b6ff623e263707d25f5866d3e57d57d4b7ecda2092440606670191ec78
+Size: 572
+Filename: enigma2-plugin-drivers-network-usb-rtl8822bu_1.0-r2_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8822bu.bb
+Description: WiFi devices for Realtek 88x2BU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8822bu
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8852bu
+Version: 1.0-r0
+Recommends: rtl8852bu
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 50bf4b6b70953a3517f3a4ea3440159a
+SHA256sum: 0d8ebcba3b269030d44fc421596d0c7085f92a425ac98540af45fa6eb01dd8c5
+Size: 560
+Filename: enigma2-plugin-drivers-network-usb-rtl8852bu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8852bu.bb
+Description: WiFi devices for Realtek 8832BU/8852BU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8852bu
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8852cu
+Version: 1.0-r0
+Recommends: rtl8852cu
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 00164f35b7b9cba3e6d38826eeec1bc3
+SHA256sum: a4f9bd8211229d722a39bd81dd02132f8d89d0fd221059811ccb134f9516bfb8
+Size: 554
+Filename: enigma2-plugin-drivers-network-usb-rtl8852cu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8852cu.bb
+Description: WiFi devices for Realtek 8852CU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8852cu
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-smsc75xx
+Version: 1.0-r0
+Recommends: kernel-module-smsc75xx, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 7a2c1fc5b386ad2482f2d65a7fb8536a
+SHA256sum: 88df6af78ce5d0db88f83d914870aece3ce77d33acd4ccf83c929ed784065ef7
+Size: 574
+Filename: enigma2-plugin-drivers-network-usb-smsc75xx_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-smsc75xx.bb
+Description: SMSC75XX USB 2.0 Gigabit Ethernet Devices
+OE: enigma2-plugin-drivers-network-usb-smsc75xx
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-zd1211rw
+Version: 1.0-r0
+Recommends: firmware-zd1211, kernel-module-zd1211rw
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 20a5ebd67cb0020e7e2980b509d82ec6
+SHA256sum: 2c06dfd8412abb52f7cf9c58e83ceda136499d857e36740f99ee2f379f88f29b
+Size: 584
+Filename: enigma2-plugin-drivers-network-usb-zd1211rw_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-zd1211rw.bb
+Description: Driver for ZyDAS ZD1211, ZyDAS ZD1211B, Atheros AR5007UG
+OE: enigma2-plugin-drivers-network-usb-zd1211rw
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-s2-dvb-usb-s960
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-ds3000, firmware-dvb-fe-ds3xxx, kernel-module-dvb-usb-dvbsky, kernel-module-ts2020
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 3e63793a611ce7adfbb770f65a435759
+SHA256sum: 28aa0fa47442c534d79932b0e42094fb506462cda829b4bff58513ff79746498
+Size: 590
+Filename: enigma2-plugin-drivers-s2-dvb-usb-s960_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-s2-dvb-usb-s960.bb
+Description: OPTI-Combo DVB-T2/C USB Stick
+OE: enigma2-plugin-drivers-s2-dvb-usb-s960
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-bouquetcleanup
+Version: 1.0+git6+7fa71da0+7fa71da598-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: fe52af62596c486e9728fcb2dfaf5998
+SHA256sum: 13f3af4ab5a5eaaef926212e064cb5f417694a7bb2be21e4fadcd21b7400084d
+Size: 11090
+Filename: enigma2-plugin-extensions-bouquetcleanup_1.0+git6+7fa71da0+7fa71da598-r0_all.ipk
+Source: enigma2-plugin-extensions-bouquetcleanup.bb
+Description: enigma2-plugin-extensions-bouquetcleanup version 1.0+git-r0
+OE: enigma2-plugin-extensions-bouquetcleanup
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-bouquetmakerxtream
+Version: 1.82-20261108-git234+cad9baa0+cad9baaaf6-r6
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: df17e35af28957f2d2e89a87c3399002
+SHA256sum: dd92b8c60a4d61a6f551cb15167e1ba640bfa48a9a97c5589b26dd3efbba0c55
+Size: 4240752
+Filename: enigma2-plugin-extensions-bouquetmakerxtream_1.82-20261108-git234+cad9baa0+cad9baaaf6-r6_all.ipk
+Source: enigma2-plugin-extensions-bouquetmakerxtream.bb
+Description: IPTV bouquet maker
+OE: enigma2-plugin-extensions-bouquetmakerxtream
+HomePage: https://github.com/kiddac/Bouquet_Maker_Xtream
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-e2embyclient
+Version: 1.0+git172+7310dd70+7310dd7c8c-r0
+Depends: python3-core, python3-pillow, python3-requests, python3-yt-dlp
+Section: base
+Architecture: all
+Maintainer: DimitarCC
+MD5Sum: f6db21b7ab9014e3b8b88bb808069532
+SHA256sum: cb537404edb2b4724bedc2ef8f348c5470f3c2d67212721c66280b11ca06038f
+Size: 325638
+Filename: enigma2-plugin-extensions-e2embyclient_1.0+git172+7310dd70+7310dd7c8c-r0_all.ipk
+Source: enigma2-plugin-extensions-e2embyclient.bb
+Description: enigma2-plugin-extensions-e2embyclient version 1.0+git-r0
+OE: enigma2-plugin-extensions-e2embyclient
+HomePage: https://github.com/DimitarCC/e2-emby-client
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-extensions-e2piconizer
+Version: 1.29-20260720-git65+bcbdb6e0+bcbdb6ede5-r0
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 57791329f2c407b2afbcfdb294f3503b
+SHA256sum: 9087eca28b7ed6df3546f5eface85ba3b0d9c20a801482197ee129cda8df0f8b
+Size: 1976780
+Filename: enigma2-plugin-extensions-e2piconizer_1.29-20260720-git65+bcbdb6e0+bcbdb6ede5-r0_all.ipk
+Source: enigma2-plugin-extensions-e2piconizer.bb
+Description: enigma2-plugin-extensions-e2piconizer version git-r0
+OE: enigma2-plugin-extensions-e2piconizer
+HomePage: https://github.com/kiddac/E2_Piconizer
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-enigmawelt
+Version: 1.5.0-git121+9f073310+9f0733197f-r0
+Section: base
+Architecture: all
+Maintainer: enigmawelt jbleyel CommanderData2338
+MD5Sum: f8439cf65477201a19136fdd8f072b0f
+SHA256sum: d5a4744a856780b65c98e808957c02a8891e9ede8f5a8612f2ee827f71d87aa9
+Size: 349032
+Filename: enigma2-plugin-extensions-enigmawelt_1.5.0-git121+9f073310+9f0733197f-r0_all.ipk
+Source: enigma2-plugin-extensions-enigmawelt.bb
+Description: The biggest DreamOS/Enigma2 Video Blog
+OE: enigma2-plugin-extensions-enigmawelt
+HomePage: https://enigmawelt.de
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-estalker
+Version: 1.55-20261024-git72+f5bc2040+f5bc204b9e-r0
+Depends: enigma2-plugin-systemplugins-serviceapp, gstplayer, gstplayer2, python3-multiprocessing, python3-pillow, python3-requests
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 6c6b9be6d51a72929d25f24ab1a3d71b
+SHA256sum: 64ba29ed329ff922e3e0873225869fc7351c9853ca8388d666198e53f7d1dd38
+Size: 3401720
+Filename: enigma2-plugin-extensions-estalker_1.55-20261024-git72+f5bc2040+f5bc204b9e-r0_all.ipk
+Source: enigma2-plugin-extensions-estalker.bb
+Description: IPTV Ministra stalker player by KiddaC
+OE: enigma2-plugin-extensions-estalker
+HomePage: https://www.linuxsat-support.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-iptv-org-playlists
+Version: 1.0+git13+87e5d690+87e5d699b9-r0
+Depends: python3-requests
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: 4e9b68804b215604eaee24ec4e74b1c1
+SHA256sum: 274586bae5f4d1e23e650828947b1feaefca908a37b081042c7beb53498ada6e
+Size: 24416
+Filename: enigma2-plugin-extensions-iptv-org-playlists_1.0+git13+87e5d690+87e5d699b9-r0_all.ipk
+Source: enigma2-plugin-extensions-iptv-org-playlists.bb
+Description: enigma2-plugin-extensions-iptv-org-playlists version 1.0+git-r0
+OE: enigma2-plugin-extensions-iptv-org-playlists
+HomePage: https://github.com/Huevos/iptv-org-playlists-plugin-for-enigma2
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-jediepgxtream
+Version: 2.15-20251011-git25+7cf0d7d0+7cf0d7db6c-r3
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 1648d6432e06327a8fdd5af22d27bc18
+SHA256sum: 4a3f753e9c845548a12bc1863eee8cc432328160e65658581f2bbc3678be8775
+Size: 271398
+Filename: enigma2-plugin-extensions-jediepgxtream_2.15-20251011-git25+7cf0d7d0+7cf0d7db6c-r3_all.ipk
+Source: enigma2-plugin-extensions-jediepgxtream.bb
+Description: enigma2-plugin-extensions-jediepgxtream version git-r3
+OE: enigma2-plugin-extensions-jediepgxtream
+HomePage: https://github.com/kiddac/Jedi-EPG-XStream
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-lamedbmerger
+Version: 1.0+git7+16be3870+16be387903-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: bdb6b5fd8ae4f7f5e1ce5a4089366e9d
+SHA256sum: e8861397e247f84a670900ab00297fe907a46bfab88e4d57873fe10034086a3e
+Size: 14722
+Filename: enigma2-plugin-extensions-lamedbmerger_1.0+git7+16be3870+16be387903-r0_all.ipk
+Source: enigma2-plugin-extensions-lamedbmerger.bb
+Description: enigma2-plugin-extensions-lamedbmerger version 1.0+git-r0
+OE: enigma2-plugin-extensions-lamedbmerger
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-movieorganisor
+Version: V3.99-git15+e24a88c0+e24a88cd25-r0
+Depends: python3-core
+Section: base
+Architecture: all
+Maintainer: TwolDE2
+MD5Sum: ede09f730cb2fbbff31c03691a70fca5
+SHA256sum: dbbc8043da7a711b189c6559119a2fecc98339eb88751b3d42941f68ef97375f
+Size: 17964
+Filename: enigma2-plugin-extensions-movieorganisor_V3.99-git15+e24a88c0+e24a88cd25-r0_all.ipk
+Source: enigma2-plugin-extensions-movieorganisor.bb
+Description: Movie Organiser plugin by Grog68
+OE: enigma2-plugin-extensions-movieorganisor
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-piconsmissing
+Version: 1.0+git25+d0a984b0+d0a984b6f1-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: 7817192d19e98ecd50e190584bb69dc7
+SHA256sum: 079334584caf1536469c929dd707eca78e9a1dd4d3e1b0de1105e969125d23f1
+Size: 19872
+Filename: enigma2-plugin-extensions-piconsmissing_1.0+git25+d0a984b0+d0a984b6f1-r0_all.ipk
+Source: enigma2-plugin-extensions-piconsmissing.bb
+Description: enigma2-plugin-extensions-piconsmissing version 1.0+git-r0
+OE: enigma2-plugin-extensions-piconsmissing
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-pluto
+Version: 1.0+git123+44da6540+44da654055-r0
+Depends: python3-core, python3-requests
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 6c6ace8888f5e7161725b98f894cc539
+SHA256sum: 0332bbeb14cc3c2f3305cc4ed201ab1c3ded7cc0dcacb204743bc0a936d7e7b5
+Size: 168666
+Filename: enigma2-plugin-extensions-pluto_1.0+git123+44da6540+44da654055-r0_all.ipk
+Source: enigma2-plugin-extensions-pluto.bb
+Description: enigma2-plugin-extensions-pluto version 1.0+git-r0
+OE: enigma2-plugin-extensions-pluto
+HomePage: https://www.openbh.net
+License: GPL-2.0-only
+Priority: optional
+
+Package: enigma2-plugin-extensions-serienrecorder
+Version: 4.8.0-git611+1067f660+1067f66c25-r0
+Depends: python3-email, python3-json, python3-sqlite3, python3-xmlrpc
+Section: extra
+Architecture: all
+Maintainer: einfall & w22754 & egn & MacDisein
+MD5Sum: 49fa0900ea78ecb396b4d3428804b6f8
+SHA256sum: 6d92ffe53ce12de5386ce08d12e58ccbb0f5cca3921b319063c81747d9d9166b
+Size: 843798
+Filename: enigma2-plugin-extensions-serienrecorder_4.8.0-git611+1067f660+1067f66c25-r0_all.ipk
+Source: enigma2-plugin-extensions-serienrecorder.bb
+Description: Erstellt automatisiert Timer fuer deine Lieblings-Serien - nie mehr eine Folge verpassen!
+OE: enigma2-plugin-extensions-serienrecorder
+HomePage: http://www.serienserver.de
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-xstreamity
+Version: 5.75-20261108-git649+8353ba30+8353ba3c15-r1
+Depends: python3-multiprocessing, python3-pillow, python3-requests
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 90994e6135d6e1a22eb18de1cf187f3d
+SHA256sum: f57ac741ee00a4a8101ce8871800725703dd0dc84f1e780d15bf84d2a26ad581
+Size: 8850920
+Filename: enigma2-plugin-extensions-xstreamity_5.75-20261108-git649+8353ba30+8353ba3c15-r1_all.ipk
+Source: enigma2-plugin-extensions-xstreamity.bb
+Description: IPTV Xtream Codes playlists player by KiddaC
+OE: enigma2-plugin-extensions-xstreamity
+HomePage: https://www.linuxsat-support.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-picons-tv-australia
+Version: 3.0+git500+cee51200+cee512043a-r1
+Section: base
+Architecture: all
+Maintainer: Beyonwiz
+MD5Sum: 90d5b21dd60358c97351c3f8e71d923c
+SHA256sum: e82c845594170dcda54f12132531a5023874485f375e331085fbe243c336d6e5
+Size: 507394
+Filename: enigma2-plugin-picons-tv-australia_3.0+git500+cee51200+cee512043a-r1_all.ipk
+Source: enigma2-plugin-picons-tv-australia.bb
+Description: Australia Picons
+OE: enigma2-plugin-picons-tv-australia
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: required
+
+Package: enigma2-plugin-settings-defaultsat
+Version: 6.0+git137+6b809e40+6b809e4e4d-r0
+Section: base
+Architecture: all
+Maintainer: openATV Team
+MD5Sum: 105567e9a2ce3c8ceef676117a382806
+SHA256sum: 8d15deb5ee21e0bd8aa48fe8f2af9a51249e94497e48393a85cc39dd2f9587bf
+Size: 48064
+Filename: enigma2-plugin-settings-defaultsat_6.0+git137+6b809e40+6b809e4e4d-r0_all.ipk
+Source: enigma2-plugin-settings-defaultsat.bb
+Description: openATV default SAT Settings Archiv
+OE: enigma2-plugin-settings-defaultsat
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-plex-experience
+Version: 6.0+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 3ba78eddcf8f3558f1074de8aa880e3c
+SHA256sum: d75aabd53b34eec6e39bbe2b0bbd2c44b459ae453b0d1e0ea9f7023d45963293
+Size: 10470002
+Filename: enigma2-plugin-skinpacks-dreamplex-plex-experience_6.0+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-blue
+Version: 6.0+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 506b8c52afe28dcac39190c094f5a239
+SHA256sum: 91c8a83b9954fbf2f7e7c1ed081a5f7e567f97e37214c0c765e0f782e2fbc06a
+Size: 456552
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-blue_6.0+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-green
+Version: 6.0+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 32614c056ea798cf268ace3a6273af87
+SHA256sum: 3f5ad2b41936c2f5d15bd66d18d63e7ea82b8766339f9df0fa9f4ae13fa537a6
+Size: 456560
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-green_6.0+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-purple
+Version: 6.0+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 66d506292255217cd329957b2da565ec
+SHA256sum: b640fe91d9777f4af793d7f6947bc5c74a1cbe3d90b88758e49031df332a461a
+Size: 456942
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-purple_6.0+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-red
+Version: 6.0+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 5b69b2e45e4f6e0d5f719b8b61c56eaf
+SHA256sum: 17675a0b79273e4450c9546529b7c637797a710a5e92b5bbafcb63e2e72cf551
+Size: 455850
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-red_6.0+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-e2-darkos
+Version: 1.1+git310+25e85da0+25e85daf2f-r0
+Recommends: enigma2-boxlogos
+Section: base
+Architecture: all
+Maintainer: DimitarCC
+MD5Sum: 749c195a3ea48c6561d9ca3cac9d6d81
+SHA256sum: a6377f518174a574fa08d33672a13a06ee70ef0561684ebce88ee18545251296
+Size: 3318592
+Filename: enigma2-plugin-skins-e2-darkos_1.1+git310+25e85da0+25e85daf2f-r0_all.ipk
+Source: enigma2-plugin-skins-e2-darkos.bb
+Description: enigma2-plugin-skins-e2-darkos version 1.1+git-r0
+OE: enigma2-plugin-skins-e2-darkos
+HomePage: https://www.openbh.net
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-skins-mxslimlinenp
+Version: 3.0+git537+75c17760+75c177624c-r3
+Section: base
+Architecture: all
+Maintainer: OpenBh Team
+MD5Sum: ce7bbb47093fb44e3d1d7ee0f49afc63
+SHA256sum: d5ad9133cf3293992ccbba02f9766cdacbc67bc940caa7808dbe39e215de661d
+Size: 2230712
+Filename: enigma2-plugin-skins-mxslimlinenp_3.0+git537+75c17760+75c177624c-r3_all.ipk
+Source: enigma2-plugin-skins-mxslimlinenp.bb
+Description: Enigma2 Skin MX_Slim-Line_NP
+OE: enigma2-plugin-skins-mxslimlinenp
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: required
+
+Package: enigma2-plugin-skins-openvix-blue-hd
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: ef7eaaaf778e0f8da2b608dc24f597ee
+SHA256sum: 037a538619c4bc5397267025f1e3786c12296492f52b3f6906b7dd5495d92f39
+Size: 1551352
+Filename: enigma2-plugin-skins-openvix-blue-hd_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: blue-hd
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-default1080
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 37d9ffc143ec81acba936babb2890db1
+SHA256sum: ddec3ff9bdf1fa916f8271bdf311f268c8f3d35547a25fb2b30e38b0ef86cca7
+Size: 157648
+Filename: enigma2-plugin-skins-openvix-default1080_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: default1080
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-halo
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 8ffa053708e7673ffc8d5ae95c98cb77
+SHA256sum: 146ad16a27899478218da3ac11b1d635645c97b5169a9eef1fc20d9104d7ca80
+Size: 6496860
+Filename: enigma2-plugin-skins-openvix-halo_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: halo
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-iskin-common
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: c18809297c26c280a09614b31ddf960b
+SHA256sum: 8228ea29fe7635968779fb87cc9747181c3625e5c6dd1edbd04ad6b69b82dfdd
+Size: 7120026
+Filename: enigma2-plugin-skins-openvix-iskin-common_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: iskin-common
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-iskin-dark
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-iskin-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 3032f7e16241288109d74117a9413716
+SHA256sum: d129d4e53c2db8992195248090f52c1391ff3f10a7902f56e669e5998670e583
+Size: 692026
+Filename: enigma2-plugin-skins-openvix-iskin-dark_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: iskin-dark
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-iskin-light
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-iskin-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 4852a676184e4dbf4acc355d17a551fc
+SHA256sum: 8d0fe158efb0e241248479c8eb32029de4d81eff05d641c28eb7fc930ebe0569
+Size: 623752
+Filename: enigma2-plugin-skins-openvix-iskin-light_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: iskin-light
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-magic-fhd
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 7f8fff316d26b84fb607cebc12261734
+SHA256sum: d4a2fe38f8a63e08e695a88f3fe24ce5d29110f80a41b303121b6b4ddce7141f
+Size: 1706360
+Filename: enigma2-plugin-skins-openvix-magic-fhd_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: magic-fhd
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-magic-hd-night
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-mhd-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: e5beccbb31a2b990aa4caffbff602926
+SHA256sum: ca18ef7aac9fc17d3bf5302f43d9ebe3391dddd3a8f39db6e83d58c868f06642
+Size: 91702
+Filename: enigma2-plugin-skins-openvix-magic-hd-night_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: magic-hd-night
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-magic-hd-noire
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-mhd-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 31ca7051e1fe652e20735206e9882cac
+SHA256sum: 36d5748ed33966509694db1fcb3dd2bc13ab14f0e6278a1dfefaa6c2bf223097
+Size: 91670
+Filename: enigma2-plugin-skins-openvix-magic-hd-noire_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: magic-hd-noire
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-mhd-common
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: f414ae7324ab6ebfb204165e6b031302
+SHA256sum: de9ac45f6eecd781890ddf8e235dc10c7057616fdab69affe0eced11155d472e
+Size: 618308
+Filename: enigma2-plugin-skins-openvix-mhd-common_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: mhd-common
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-pli-hd-night
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 0bcad1504f367fedd80c45c78f0446f1
+SHA256sum: 5d3d31eb097d54201a75e6277216084a2e49cf3e9789191866a3ec063af4bb0b
+Size: 345466
+Filename: enigma2-plugin-skins-openvix-pli-hd-night_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: pli-hd-night
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-red-hd
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 525d947a1f5f9864dd23daf6faed9af3
+SHA256sum: a0a458175ff36b979d19c15d71c62983a480514046ded53ccb4d216de822f673
+Size: 1396466
+Filename: enigma2-plugin-skins-openvix-red-hd_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: red-hd
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-simple-ten-eighty
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: cea2d56d81f7729cc3c0d64db74189a2
+SHA256sum: b30eca60fc03bf14d7c71d13faed296c080a97e75e0a66838879093d24492a06
+Size: 1073166
+Filename: enigma2-plugin-skins-openvix-simple-ten-eighty_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: simple-ten-eighty
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vix-common
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 13eb00c5511efe6191c43601fe7e93e2
+SHA256sum: 623ea9461cf57a6be4aafc8d78719fe9d71a3bbef519baa23a88d97bb4aeccbb
+Size: 85288
+Filename: enigma2-plugin-skins-openvix-vix-common_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vix-common
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vix-day-hd
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-vix-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: eca8500e0fecfcad1b6548bddde7b7a3
+SHA256sum: b19d9ddfcf932c3129b8a5978a2708a85613c43b180197da2a70de61d0e6526c
+Size: 131336
+Filename: enigma2-plugin-skins-openvix-vix-day-hd_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vix-day-hd
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vix-night-hd
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-vix-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 97912430b39c5a4bd9e638f8a1fcadbe
+SHA256sum: d0eaadee0dd409d4a791a52b69dc43bcd09b4bfbd4ce8a22552c9e284afffe16
+Size: 97086
+Filename: enigma2-plugin-skins-openvix-vix-night-hd_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vix-night-hd
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-1080-bello
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-vixbmc-1080-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 7db684f3105d43c6a26351264260b1a1
+SHA256sum: bb19fab345d195475dde9049a19509f0203d62feb67ce86f178e216424cad7f3
+Size: 4681258
+Filename: enigma2-plugin-skins-openvix-vixbmc-1080-bello_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-1080-bello
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-1080-common
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 38fcfe718563dcca2bc609c77d22a5f5
+SHA256sum: 04c77f6bf943314c507dc5f4a6b5e5ac68bc1dae0a9bbdca28a08ea9b2d1e594
+Size: 1271114
+Filename: enigma2-plugin-skins-openvix-vixbmc-1080-common_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-1080-common
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-1080-confluence
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-vixbmc-1080-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: aab214e004c3d878fd925431fe26939b
+SHA256sum: 30d6abb5c25671f630a84f5449dd1505cb871c22e6bfbf671847d48d78bc04fd
+Size: 2450050
+Filename: enigma2-plugin-skins-openvix-vixbmc-1080-confluence_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-1080-confluence
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-1080
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: f2d633589ea62d34461265f30ec2c321
+SHA256sum: c90198cb2aa7d604344c8d93a9e685dc741dddc6364cb7cd9ef13e3d6a15ae19
+Size: 2544996
+Filename: enigma2-plugin-skins-openvix-vixbmc-1080_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-1080
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-hd-common
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 70a6d5ed9c7d2d9004f77b910d51df12
+SHA256sum: c844b2ee05969a200359c9dc1264124d6d17ceabe2924ae5f8dc5bc51d276ce6
+Size: 3945590
+Filename: enigma2-plugin-skins-openvix-vixbmc-hd-common_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-hd-common
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-hd-night
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-vixbmc-hd-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 0e35da1bcf810cea45917ad1b30fcd0a
+SHA256sum: fbb9d8a784627543809dced82db794dbd9cd92c8946974b1f82ce050118cf9e2
+Size: 66688
+Filename: enigma2-plugin-skins-openvix-vixbmc-hd-night_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-hd-night
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-hd-slim
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-vixbmc-hd-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: fb8644838bfa96ea6e915bd1d451ee51
+SHA256sum: 911a4418bfa718051dde98442ae53a266766a16f9ddac7f03eeaf23cedf52175
+Size: 96990
+Filename: enigma2-plugin-skins-openvix-vixbmc-hd-slim_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-hd-slim
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-metropolis
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-vixbmc-hd-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 0f85f4b7bb43b00a6c0dc88b94750b4c
+SHA256sum: 3dbf0addc9d9488dd1f219c51a8ae51b6d649dc4df6cf5d97f22a8d676feceb2
+Size: 7928036
+Filename: enigma2-plugin-skins-openvix-vixbmc-metropolis_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-metropolis
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-youvix-blue-mod
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 264c020089bac779a78e136d71d7278c
+SHA256sum: 625f6631f71c6571d57fc00549bcc5c8a3ea81ecd2c6a40ab6f2bb2a839cad5c
+Size: 4124930
+Filename: enigma2-plugin-skins-openvix-youvix-blue-mod_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: youvix-blue-mod
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-youvix-blue
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-youvix-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 55e2d876723e8eca293aee5c4dc5fa1c
+SHA256sum: c4c1a4901c930778292c99012743994b62e8a30e7afed8d49a7a557213af301a
+Size: 703144
+Filename: enigma2-plugin-skins-openvix-youvix-blue_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: youvix-blue
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-youvix-common
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 7093d402f23f4b69816ec79b4179e062
+SHA256sum: fc868d6da9c5a743629d9a13f93eda5195fda868eeceebe8c9e19c4aa0896ff0
+Size: 852428
+Filename: enigma2-plugin-skins-openvix-youvix-common_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: youvix-common
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-youvix-green
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-youvix-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 0728ffb36b3b413058f75c90c572103c
+SHA256sum: 46d597fb467710ca2bf8150b8b66c591208276dc5265e7cd52795ecac406ebf4
+Size: 774378
+Filename: enigma2-plugin-skins-openvix-youvix-green_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: youvix-green
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-youvix-purple
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-youvix-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: aa1b52771c56399afeea67762578df67
+SHA256sum: 61e2cc40f85acb3104c1614e1e8e10eefb0292b6fa41beb8238b6c97bef84768
+Size: 743714
+Filename: enigma2-plugin-skins-openvix-youvix-purple_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: youvix-purple
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-youvix-red
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Depends: enigma2-plugin-skins-openvix-youvix-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 3210936d38189876b492beb6a8c8968a
+SHA256sum: 8bdee7281b6beaeef9376c9cfa514e258174092100e52268441ef1ce5527e54c
+Size: 753978
+Filename: enigma2-plugin-skins-openvix-youvix-red_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: youvix-red
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-automaticvolumeadjustment
+Version: 1.0+git7+80bacf00+80bacf0910-r0
+Depends: python3-core
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 9c597005109a9220e62f93956d05344f
+SHA256sum: 6a03a52f6c788f29a72222a1555a233aff0bf342e489cb94c11a4692763fb50f
+Size: 24080
+Filename: enigma2-plugin-systemplugins-automaticvolumeadjustment_1.0+git7+80bacf00+80bacf0910-r0_all.ipk
+Source: enigma2-plugin-systemplugins-automaticvolumeadjustment.bb
+Description: enigma2-plugin-systemplugins-automaticvolumeadjustment version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-automaticvolumeadjustment
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-eitconfig
+Version: 1.0+git13+1ba37540+1ba37548ad-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: 27678ed573ef8d7edaa3050f7e55776a
+SHA256sum: 0a76cad9dd5b80c997831adaeb55378bfe48e29384756023032f6813fd934726
+Size: 19328
+Filename: enigma2-plugin-systemplugins-eitconfig_1.0+git13+1ba37540+1ba37548ad-r0_all.ipk
+Source: enigma2-plugin-systemplugins-eitconfig.bb
+Description: enigma2-plugin-systemplugins-eitconfig version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-eitconfig
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-m3uiptv
+Version: 1.0+git528+4f19f260+4f19f265bd-r0
+Depends: python3-multiprocessing, python3-requests, python3-zoneinfo
+Section: base
+Architecture: all
+Maintainer: DimitarCC
+MD5Sum: 397fabe04af0ad3d06e0bc5b55ed8b30
+SHA256sum: 85821481d5efdc499006ad2d0db61e011d09ecb70a252135846df47cae313b62
+Size: 298330
+Filename: enigma2-plugin-systemplugins-m3uiptv_1.0+git528+4f19f260+4f19f265bd-r0_all.ipk
+Source: enigma2-plugin-systemplugins-m3uiptv.bb
+Description: enigma2-plugin-systemplugins-m3uiptv version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-m3uiptv
+HomePage: https://github.com/DimitarCC
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-remotecontrolselection
+Version: 1.0+git22+2bb40440+2bb40447d6-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: 84a904f044447b2600e4e0b856fc2a08
+SHA256sum: 284dc84759c27e990763e6b0c4942cbac6229c92d555f80212cdfc99b49855ab
+Size: 9602
+Filename: enigma2-plugin-systemplugins-remotecontrolselection_1.0+git22+2bb40440+2bb40447d6-r0_all.ipk
+Source: enigma2-plugin-systemplugins-remotecontrolselection.bb
+Description: enigma2-plugin-systemplugins-remotecontrolselection version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-remotecontrolselection
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-terrestrialbouquet
+Version: 1.0+git13+e59b0cd0+e59b0cd374-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: cb5fce4ac22bdbd86bacf17f37b062e1
+SHA256sum: e963bb6d84652e12257b20b672cd41241c77774e1c535956be44c1e0756f3d6d
+Size: 14174
+Filename: enigma2-plugin-systemplugins-terrestrialbouquet_1.0+git13+e59b0cd0+e59b0cd374-r0_all.ipk
+Source: enigma2-plugin-systemplugins-terrestrialbouquet.bb
+Description: enigma2-plugin-systemplugins-terrestrialbouquet version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-terrestrialbouquet
+HomePage: https://github.com/Huevos/TerrestrialBouquet
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-wanip
+Version: 1.0+git4+e4902be0+e4902befe9-r0
+Depends: python3-requests
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: 5eafff8534a2c6138c0d442e3dc4678a
+SHA256sum: bb669c270ac0b3788fdfbac04528527774aa1f0e194a8823f355cc333c1055a0
+Size: 3374
+Filename: enigma2-plugin-systemplugins-wanip_1.0+git4+e4902be0+e4902befe9-r0_all.ipk
+Source: enigma2-plugin-systemplugins-wanip.bb
+Description: enigma2-plugin-systemplugins-wanip version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-wanip
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-skindefault
+Version: 1.0+git309+50f7e020+50f7e02fd9-r3
+Depends: font-roboto-enigma
+Section: base
+Architecture: all
+Maintainer: OE-Alliance
+MD5Sum: 7fdee1d68aa07db0d2e4b54e07a57dbc
+SHA256sum: cce20d0604da88c01f61956ec7f2cb5ef471b45c9d5b9b1cbf1ec34fb7cf1f6f
+Size: 746990
+Filename: enigma2-skindefault_1.0+git309+50f7e020+50f7e02fd9-r3_all.ipk
+Source: enigma2-skindefault-master.bb
+Description: A default skin for Enigma2.
+OE: enigma2-skindefault-master
+HomePage: https://www.openbh.net
+License: GPL-2.0-only
+Priority: optional
+
+Package: enigma2-skins-openvix-meta
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 2a317be6b893a4e17c19d3df24c362ee
+SHA256sum: 1a4c705910cccb52f5b7e95395b4177adfb06d4b14b74f9d41dab8be8ad79568
+Size: 2194
+Filename: enigma2-skins-openvix-meta_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Custom Skins for Enigma2
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-skins-openvix
+Version: 6.0+git4286+dd902630+dd9026348e-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 2ff96532251165193b2e86ed3eec920f
+SHA256sum: 6dbdaa4b76e39c9325b7d2dd857f8688bb5ce65d8ed37e6d3e698b051a147519
+Size: 530
+Filename: enigma2-skins-openvix_6.0+git4286+dd902630+dd9026348e-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Custom Skins for Enigma2
+OE: enigma2-skins-openvix
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: epgimport-sources
+Version: 20260415-git12+4eaaa700+4eaaa70fca-r0
+Provides: epgimport-rytec
+Replaces: epgimport-rytec
+Conflicts: epgimport-rytec
+Section: base
+Architecture: all
+Maintainer: oe-alliance
+MD5Sum: 0e9bd27f38f438613a4d78a3c1f3602a
+SHA256sum: faebadcc5b7402cc070c3cb8f8d33e1a493bc3055e77a5f7f532eeca236d5297
+Size: 4226
+Filename: epgimport-sources_20260415-git12+4eaaa700+4eaaa70fca-r0_all.ipk
+Source: epgimport-sources.bb
+Description: enigma2 sources and channels for the EPG importer
+OE: epgimport-sources
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: extrahw-drivers-meta
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: e0e75b59b4311dbaf8ad24f67d4b085e
+SHA256sum: 91d41d31af791dbc72a725bdb56ab7b1eeb16b513503d67debbabc50caed662b
+Size: 516
+Filename: extrahw-drivers-meta_1.0-r0_all.ipk
+Source: extrahw-drivers-meta.bb
+Description: meta file for extra hardware drivers
+OE: extrahw-drivers-meta
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: firmware-as102-data1-st
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: d592121a3810c63a4e7bba1f20e53e3e
+SHA256sum: 0492211f10243de8cffab95fa320104f0c72bf272f472369739edb9ab3cd8511
+Size: 37662
+Filename: firmware-as102-data1-st_1.0-r0_all.ipk
+Source: firmware-as102-data1-st.bb
+Description: Firmware for as102_data1_st
+OE: firmware-as102-data1-st
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-as102-data2-st
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 81884e9c9260bec15ac14d405a7e069c
+SHA256sum: ed3e3b179c1b92d0067e4309a56708863ed33b47237b50b0d53b9ffc88261fc4
+Size: 25880
+Filename: firmware-as102-data2-st_1.0-r0_all.ipk
+Source: firmware-as102-data2-st.bb
+Description: Firmware for as102_data2_st
+OE: firmware-as102-data2-st
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-avl6882
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 56ae5dcc0db4cbce57c7581272923c73
+SHA256sum: ea8779ae20673399d0fef1b527613f16c94f92f95ce81feca0d413a5d6537325
+Size: 76320
+Filename: firmware-avl6882_1.0-r0_all.ipk
+Source: firmware-avl6882.bb
+Description: Firmware files for avl6882
+OE: firmware-avl6882
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-carl9170
+Version: 1.9.5-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 90dd447e4764af9d7a4059a2e3323c9e
+SHA256sum: 230ba475ec00ee040aa66c1982bf6c765bab7b69a92344f400becdf74adb9375
+Size: 10484
+Filename: firmware-carl9170_1.9.5-r0_all.ipk
+Source: firmware-carl9170_1.9.5.bb
+Description: Firmware for CARL9170
+OE: firmware-carl9170
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-cx231xx
+Version: 1.0-r1
+Provides: firmware-tbs-cx231xx
+Replaces: firmware-tbs-cx231xx
+Conflicts: firmware-tbs-cx231xx
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 7b5cc594b31c42bfb056912139eef764
+SHA256sum: 0d86e84523ecc7a3ecb570edad8a656f11a8a6c44604fe5873922edd24d52c80
+Size: 9622
+Filename: firmware-cx231xx_1.0-r1_all.ipk
+Source: firmware-cx231xx.bb
+Description: Firmware for cx231xx
+OE: firmware-cx231xx
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-demod-avl62x1
+Version: 1.0.15-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 092a743db62cd44977b6ddfc92bcb8b3
+SHA256sum: 57605e792305aa62afbba0a5509826819ad2babd7b913c4f77408e781c31a410
+Size: 49542
+Filename: firmware-dvb-demod-avl62x1_1.0.15-r0_all.ipk
+Source: tbs5927se-firmwares_1.0.15.bb
+Description: USB controller and demodulator firmware for the TBS5927SE
+OE: tbs5927se-firmwares
+HomePage: https://www.tbsdtv.com/download/index.html?id=218&path=4
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-demod-m88rs6060
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 05c6764e94fa4c7119a4e3e43b99a8bf
+SHA256sum: 1f1285073164ddeb9a8ec0d3031e99b5fbc745286bb91df10436bfd4b8280ee7
+Size: 7492
+Filename: firmware-dvb-demod-m88rs6060_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-demod-si2183
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: cf1d6adb766dfb5a6b132c0b52e3a5f1
+SHA256sum: e9133b4c5ad03f7ac85010c7126fb2c4abe0c99056523d768e1d69518076d6a4
+Size: 3010
+Filename: firmware-dvb-demod-si2183_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-af9013
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 9345e5fce30cab3127768db021d186bd
+SHA256sum: 2f37c9953e8c27876c33c73a8f5fd515585bcec0781f46c42a8ca6b0e9212d2e
+Size: 7518
+Filename: firmware-dvb-fe-af9013_1.0-r0_all.ipk
+Source: firmware-dvb-fe-af9013.bb
+Description: Firmware for dvb-fe-af9013
+OE: firmware-dvb-fe-af9013
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-ds3000
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: acdc22e1ed33ae81e468acaffaf39f36
+SHA256sum: 2e8b6926518e679517c7a0f517aeeccfdbfafec651d0e457aa4b4251aad7d465
+Size: 4564
+Filename: firmware-dvb-fe-ds3000_1.0-r0_all.ipk
+Source: firmware-dvb-fe-ds3000.bb
+Description: Firmware for ds3000 dvb frontend
+OE: firmware-dvb-fe-ds3000
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-ds3xxx
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: e40e6eccd49c13c6d3556b65ddf006fc
+SHA256sum: 3f56fd4ac181d21526b71a138c29d7359817c383034d14885071162bde56567a
+Size: 8332
+Filename: firmware-dvb-fe-ds3xxx_1.0-r0_all.ipk
+Source: firmware-dvb-fe-ds3xxx.bb
+Description: Firmware for ds3xxx dvb frontend
+OE: firmware-dvb-fe-ds3xxx
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-si2168
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: a275d0a686ff2c85c7890854f30c0eb5
+SHA256sum: f5c497ebf34a5af56b358febbe1166c25cd6c182dbfadac28d26e4d4981a0191
+Size: 66900
+Filename: firmware-dvb-fe-si2168_1.0-r0_all.ipk
+Source: firmware-dvb-fe-si2168.bb
+Description: Firmware for si2158
+OE: firmware-dvb-fe-si2168
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-tda10071
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 60ca4972491e4f65fc3dcff9ab8a8651
+SHA256sum: eb7423296b78580ceda48cd42a93355a5f7a9dac03e1627000142d1570807a43
+Size: 28334
+Filename: firmware-dvb-fe-tda10071_1.0-r0_all.ipk
+Source: firmware-dvb-fe-tda10071.bb
+Description: Firmware for TDA10071 dvb frontend
+OE: firmware-dvb-fe-tda10071
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-nova-12mhz-b0
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: d838f7e8ad6c48a4348aa155d06775b5
+SHA256sum: bbeca8fe92b2ab343f8b7eb4c8231cc477de0c9f5b7b0de582c4b94772ed51e2
+Size: 66354
+Filename: firmware-dvb-nova-12mhz-b0_1.0-r0_all.ipk
+Source: firmware-dvb-nova-12mhz-b0.bb
+Description: Firmware for dvb-nova_12Mhz
+OE: firmware-dvb-nova-12mhz-b0
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-siano
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 6e90866c69b8e1c39f32c0b6c752746b
+SHA256sum: 5b1550f6ee9a4450d31b6baa60e010622b2474f6931e07f465557b58d6a6bf92
+Size: 101880
+Filename: firmware-dvb-siano_1.0-r0_all.ipk
+Source: firmware-dvb-siano.bb
+Description: Firmware for Siano USB DVB
+OE: firmware-dvb-siano
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-af9015
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 7877559bb73d64a12a00fd05927394b6
+SHA256sum: c1613665b9ca00684ccce0170bde73f215db707bf9fa6c253fac9e8655619b62
+Size: 9048
+Filename: firmware-dvb-usb-af9015_1.0-r0_all.ipk
+Source: firmware-dvb-usb-af9015.bb
+Description: Firmware for dvb-usb-af9015
+OE: firmware-dvb-usb-af9015
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-af9035-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 8086b48e3c962bc329153aec541b5327
+SHA256sum: 92160dbe3247e3ac7b43b2ca1814c8ba52eda86719344759de44a7b2da7ade60
+Size: 25508
+Filename: firmware-dvb-usb-af9035-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-af9035-01.bb
+Description: Firmware for dvb-usb-af9035-01
+OE: firmware-dvb-usb-af9035-01
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-af9035-02
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 9842264613124778eb00b5566a162df4
+SHA256sum: 08fe53992efc33ce9be006331163553856a78aa298386634f4e1c759456c64dd
+Size: 25380
+Filename: firmware-dvb-usb-af9035-02_1.0-r0_all.ipk
+Source: firmware-dvb-usb-af9035-02.bb
+Description: Firmware for dvb-usb-af9035-02
+OE: firmware-dvb-usb-af9035-02
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dib0700-1.20
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: f1d4fa7df2f1f01a924cfd1837443fc8
+SHA256sum: 0cbaa8e92d314d4ed0298c8e29880da213d642b9d2e01c9e21d9f0bed3b8ca6e
+Size: 23740
+Filename: firmware-dvb-usb-dib0700-1.20_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dib0700-1.20.bb
+Description: Firmware for dvb-usb-dib0700-1.20
+OE: firmware-dvb-usb-dib0700-1.20
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dibusb-5.0.0.11
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: bcc6addf50fab9d7649b58fece2d433c
+SHA256sum: 22e9dcb1cfa4168d519616e344363867e9d08cb7d81c32dd5397e9d19ef5da7a
+Size: 7186
+Filename: firmware-dvb-usb-dibusb-5.0.0.11_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dibusb-5.0.0.11.bb
+Description: Firmware for dvb-usb-dibusb-5.0.0.11
+OE: firmware-dvb-usb-dibusb-5.0.0.11
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dibusb-6.0.0.8
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 7b327fc3e9c17f710abb19814e63e248
+SHA256sum: 24e1da1bda053530f99552baf6e5f3a3f0a6e4ce7ea28fe2f592009b4dea97f0
+Size: 6290
+Filename: firmware-dvb-usb-dibusb-6.0.0.8_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dibusb-6.0.0.8.bb
+Description: Firmware for dvb-usb-dibusb-6.0.0.8
+OE: firmware-dvb-usb-dibusb-6.0.0.8
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dibusb-an2235-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: de01589151bd08f597c02f5a5681ffed
+SHA256sum: 0a2a6d570b5656f8c0538806d0c50bd156144ff3d1878ffbdf42c7d06b0cc47e
+Size: 6588
+Filename: firmware-dvb-usb-dibusb-an2235-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dibusb-an2235-01.bb
+Description: Firmware for dvb-usb-dibusb-an2235-01
+OE: firmware-dvb-usb-dibusb-an2235-01
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dtt200u-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 36c47f23edc597bb3cb283386205851a
+SHA256sum: b2a2298f6c9e3f4edc72aec954a6bc26c9749064de889dca570fdb0d3e811799
+Size: 5784
+Filename: firmware-dvb-usb-dtt200u-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dtt200u-01.bb
+Description: Firmware for dvb-usb-dtt200u-01.fw
+OE: firmware-dvb-usb-dtt200u-01
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-it913x
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: d33853f9170fa161ba0782e8de7fa169
+SHA256sum: 6897da32b08675a7e86147d7dda700136a0885ad40da1d342de01ee4f3863843
+Size: 12000
+Filename: firmware-dvb-usb-it913x_1.0-r0_all.ipk
+Source: firmware-dvb-usb-it913x.bb
+Description: Firmware for dvb-usb-it913x
+OE: firmware-dvb-usb-it913x
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-s660
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: d1967e912efffcea911bef9574ee2b3d
+SHA256sum: f6fd5a35dd48d2ddc907ecc8f3a1b7af6fe51d60106ce848089f7c98231a1426
+Size: 3302
+Filename: firmware-dvb-usb-s660_1.0-r0_all.ipk
+Source: firmware-dvb-usb-s660.bb
+Description: Firmware for DVB USB TeVii S660 adapter
+OE: firmware-dvb-usb-s660
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-siano-sms2200
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 296eb5b44dc73dc947169b4786745aa9
+SHA256sum: b9f4490c91826ac892462ef2ceeddb303bde4aaacf2628e02edd57faca590824
+Size: 57674
+Filename: firmware-dvb-usb-siano-sms2200_1.0-r0_all.ipk
+Source: firmware-dvb-usb-siano-sms2200.bb
+Description: Firmware for dvb-usb-sms2200 isdbt_rio.inp
+OE: firmware-dvb-usb-siano-sms2200
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5520
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: e159ccc5bb57e9fccfc9d26952ab1378
+SHA256sum: 61bde01b9180eb6036d5beb1aff9c471de455c31df686a7e39ddab3c87dea9fd
+Size: 2954
+Filename: firmware-dvb-usb-tbs5520_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5520se
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 916a132636b27a021226406a3cfc8e08
+SHA256sum: de66c195263afdd3fcdd5ee7863d514bdc2f14bd7aeb99a64e760fa0c066dc58
+Size: 2970
+Filename: firmware-dvb-usb-tbs5520se_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5530
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 3b2154b6218eb0f900c4c28eb301cffa
+SHA256sum: c0b4f7072958fe8fe0fc70c38d3b3e09924dff749bb470aeaddf34c91678082f
+Size: 2976
+Filename: firmware-dvb-usb-tbs5530_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5580
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: a3b669d6059c838bdf2d58a67d458669
+SHA256sum: 6f790d2ff7be45c963305feed3a1e55d8cbfb0316a8b5aeb72b8656d3c8e90a8
+Size: 3742
+Filename: firmware-dvb-usb-tbs5580_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5590
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: eaf3c0994c196001b48e3683aff28054
+SHA256sum: 35398ca99e42896353a2a263310d627bfeb468e2f1cd3093ea6cd80c1568df42
+Size: 2574
+Filename: firmware-dvb-usb-tbs5590_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5881
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: f15fa003988aab4e019af758e8af0c80
+SHA256sum: c5995d51405b4701019f84363ad06e6147a7529258fc2070671b1e06bfeb1e67
+Size: 3720
+Filename: firmware-dvb-usb-tbs5881_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5925
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: e2805429754c76839b858ddbeab3ae21
+SHA256sum: a3a3e72222f796c39286fc9827b108f3a39678f0fe8b5a92c2e5bbee979495a7
+Size: 3500
+Filename: firmware-dvb-usb-tbs5925_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5927
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: cb2b1e32d92c8a244e1182ad91d32694
+SHA256sum: 32ff1cc92210ae19f16055b350a43b107b1959c668c067e5ecee5128623b39cb
+Size: 2956
+Filename: firmware-dvb-usb-tbs5927_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5927se
+Version: 1.0.15-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 1277ea705f8da2747364dfb43357acd1
+SHA256sum: 6275c303ddaa05b69e43dd21149de697fcc0d8f9a72e83306a26762aba915d3d
+Size: 3042
+Filename: firmware-dvb-usb-tbs5927se_1.0.15-r0_all.ipk
+Source: tbs5927se-firmwares_1.0.15.bb
+Description: USB controller and demodulator firmware for the TBS5927SE
+OE: tbs5927se-firmwares
+HomePage: https://www.tbsdtv.com/download/index.html?id=218&path=4
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5931
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 571b61dfa40a6853faaec15c7508faeb
+SHA256sum: 55b0374978c3eab1de7d5cf7333f20e662b5ff0327e1c3937a18f256dbb15113
+Size: 2974
+Filename: firmware-dvb-usb-tbs5931_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5980
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: c5732685f2e1499eec43545ed44e7031
+SHA256sum: 820e07e4d426ee3d538bc10c25f35a4190a4455bb2876367ce94a9eddb5d9193
+Size: 3768
+Filename: firmware-dvb-usb-tbs5980_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-02
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 48dff2f77bd514afeabc4091df0fd487
+SHA256sum: efa668109245aecd9a87cabf0810abc2e0bbf3048a7d854b43ac168886e67a66
+Size: 6820
+Filename: firmware-dvb-usb-wt220u-02_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-02.bb
+Description: Firmware for dvb-usb-wt220u-02
+OE: firmware-dvb-usb-wt220u-02
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-fc03
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 5f1c5eaabe69af1ce2fa20be54eff4a5
+SHA256sum: 3e40052317f4ddcf89033f140cd996e90885cb66f07e2a368eb1edc590db7df3
+Size: 9744
+Filename: firmware-dvb-usb-wt220u-fc03_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-fc03.bb
+Description: Firmware for dvb-usb-wt220u-fc03
+OE: firmware-dvb-usb-wt220u-fc03
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-miglia-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 3287d0b724fb63bce403ecc810326055
+SHA256sum: 9eaab419af062ea20ea437559e58fb6a85a4dbfa26b0dfcfa5368308b2e05061
+Size: 8488
+Filename: firmware-dvb-usb-wt220u-miglia-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-miglia-01.bb
+Description: Firmware for dvb-usb-wt220u-miglia-01
+OE: firmware-dvb-usb-wt220u-miglia-01
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-zl0353-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 36bc77416c8082934c80804fff2a6a91
+SHA256sum: 926930cea54c9752c59c52a903a63590303df3af664087204453a80ec84c2e9c
+Size: 6876
+Filename: firmware-dvb-usb-wt220u-zl0353-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-zl0353-01.bb
+Description: Firmware for dvb-usb-wt220u-zl0353-01
+OE: firmware-dvb-usb-wt220u-zl0353-01
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-htc7010
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 82021ed1e1075f773ddaa64bf27ad1d9
+SHA256sum: e2443d535bf70de1baa499c80752e5bc5cdcdbb889e81342d06f6b71ce4ebccd
+Size: 35078
+Filename: firmware-htc7010_1.0-r0_all.ipk
+Source: firmware-htc7010.bb
+Description: Firmware for HTC7010
+OE: firmware-htc7010
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-htc9271
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 2dcc1fd7d294ad994931ec2be2156e89
+SHA256sum: f96d6392580dc4d7b931b880ca87db3b8ebf76ac266aced0853738b3e16abe9e
+Size: 30718
+Filename: firmware-htc9271_1.0-r0_all.ipk
+Source: firmware-htc9271.bb
+Description: Firmware for HTC9271
+OE: firmware-htc9271
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-isdbt-nova-12mhz-b0
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 2dee8ceed67474a5973f8f3fb71e934a
+SHA256sum: 881126dbf8a66a8b5242ab45bbb6a2fd770b16d5d3b08c87aaff16fb753a37bd
+Size: 60190
+Filename: firmware-isdbt-nova-12mhz-b0_1.0-r0_all.ipk
+Source: firmware-isdbt-nova-12mhz-b0.bb
+Description: Firmware for isdbt_nova_12mhz_b0.inp
+OE: firmware-isdbt-nova-12mhz-b0
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-mn8847x
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: b869ea43b794b41a0cd00946c2426498
+SHA256sum: 06d041aa5246780f42f6f8bf4dd5bd5c1016c617de3b730335054a853f169204
+Size: 4024
+Filename: firmware-mn8847x_1.0-r0_all.ipk
+Source: firmware-mn8847x.bb
+Description: Firmware for mn8847x
+OE: firmware-mn8847x
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-mt7601u
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 52c07d7950664d0509bb5aaee67dee81
+SHA256sum: 7667cb17bdd7db97d2de6247c34064bd54c070b88e3a6aa3be8d99779a993b33
+Size: 28054
+Filename: firmware-mt7601u_1.0-r0_all.ipk
+Source: firmware-mt7601u.bb
+Description: Firmware for mt7601u
+OE: firmware-mt7601u
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt2870
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: d1e2883314470f3ae21c3c18bdcc29a9
+SHA256sum: 694522c63d6e763251d0a66a11c4fbdc0e01e0dbe8d1d87295f1fd58386be040
+Size: 3322
+Filename: firmware-rt2870_1.0-r0_all.ipk
+Source: firmware-rt2870.bb
+Description: Firmware for Ralink RT2870
+OE: firmware-rt2870
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt3070
+Version: 1.0-r0
+Depends: firmware-rt2870
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: c5dab0e5af9b81bddc422a0eb2ba47c5
+SHA256sum: 53e39f1248e8203429be5df16eec96eaf7481913db1d4972cfdc0e8ff2b8822a
+Size: 3328
+Filename: firmware-rt3070_1.0-r0_all.ipk
+Source: firmware-rt3070.bb
+Description: firmware-rt3070 version 1.0-r0
+OE: firmware-rt3070
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt73
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: f70c6aa43c91075afbfcb7f425198d4b
+SHA256sum: 0308d880aab1d323ecc4c363ac62cd20c727d2473327d0d2333e8c036163e32c
+Size: 1828
+Filename: firmware-rt73_1.0-r0_all.ipk
+Source: firmware-rt73.bb
+Description: Firmware for RT73
+OE: firmware-rt73
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt8188fu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 9950f2e2f0baacd1a082ba55102ce808
+SHA256sum: 716af04faaf24189d24462ae3665238646a571805194cb206ffec8fc803c9e64
+Size: 15566
+Filename: firmware-rt8188fu_1.0-r0_all.ipk
+Source: firmware-rt8188fu.bb
+Description: Firmware for Realtek 8188fu
+OE: firmware-rt8188fu
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8188eu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 52638270fd1ab96efa48477e648734b4
+SHA256sum: 682fcadc40d936a3b6778d1228735cbe8c4047344397ea9f4ed32ff84cae2c9b
+Size: 9270
+Filename: firmware-rtl8188eu_1.0-r0_all.ipk
+Source: firmware-rtl8188eu.bb
+Description: Firmware for RTL8188EU
+OE: firmware-rtl8188eu
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8192cu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: fec813302b4128a352b8b22ea564082c
+SHA256sum: d6b7adf526eec8ce541c032a74ba1f5ad01058a7b5a3ca8c460204da038a5476
+Size: 8972
+Filename: firmware-rtl8192cu_1.0-r0_all.ipk
+Source: firmware-rtl8192cu.bb
+Description: Firmware for RTL8192CU
+OE: firmware-rtl8192cu
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8192cufw
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: e25ad0e26dbb26243c9912737fe2573c
+SHA256sum: 41aa04d00ae46c2a2247389c33c500c621b885d2294348b81f6ee4dc2b3526cc
+Size: 10004
+Filename: firmware-rtl8192cufw_1.0-r0_all.ipk
+Source: firmware-rtl8192cufw.bb
+Description: Firmware for rtl8192cufw_TMSC
+OE: firmware-rtl8192cufw
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8192eu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 4c161595be4b265980ec7e2c1c87d7f9
+SHA256sum: e97efd1c5190d225d845e4c2da359ae45d983d96bee8e40689a7578a4c9fb1ff
+Size: 19494
+Filename: firmware-rtl8192eu_1.0-r0_all.ipk
+Source: firmware-rtl8192eu.bb
+Description: firmware-rtl8192eu version 1.0-r0
+OE: firmware-rtl8192eu
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8712u
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 9ab79f7610423d1b0e5411db8e767de3
+SHA256sum: 4829633a8206a5183d97beb07ac785dbf852ac7b109d75eb377bcb3478104703
+Size: 66218
+Filename: firmware-rtl8712u_1.0-r0_all.ipk
+Source: firmware-rtl8712u.bb
+Description: Firmware for RTL8712U
+OE: firmware-rtl8712u
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8723a
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 8f173e9de7a30f438dc271347ad2c66f
+SHA256sum: 016e1cb85751c88b74a407c06cf935bb8951eed3a43304f09dc820adcfe99ab9
+Size: 31418
+Filename: firmware-rtl8723a_1.0-r0_all.ipk
+Source: firmware-rtl8723a.bb
+Description: Firmware for rtl8723a
+OE: firmware-rtl8723a
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-uwe5621
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 4a24693d25579157d85ad79884583324
+SHA256sum: d5b35063535b2a641d4187fdd1ec834f59eccdf46d977c448c96aa77343047c0
+Size: 422812
+Filename: firmware-uwe5621_1.0-r0_all.ipk
+Source: firmware-uwe5621.bb
+Description: Firmware files for uwe5621
+OE: firmware-uwe5621
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc3028-v27
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: fe2c2964e78d393b64afa0093bd8e212
+SHA256sum: d5c14cd65be361b686ea06e935e248a86f22b26d1fd463e2cb68dceb53cf06c0
+Size: 15314
+Filename: firmware-xc3028-v27_1.0-r0_all.ipk
+Source: firmware-xc3028-v27.bb
+Description: Firmware for xc3028-v27
+OE: firmware-xc3028-v27
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc3028l-v36
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 748f91e7d911fd7266ef5e52f484bd38
+SHA256sum: 5f84ae3bdd94a5609ac41c45cb4b0c1edeaa2b9fffae7a91ea069d7e75dd88e9
+Size: 17728
+Filename: firmware-xc3028l-v36_1.0-r0_all.ipk
+Source: firmware-xc3028l-v36.bb
+Description: Firmware for xc3028L-v36
+OE: firmware-xc3028l-v36
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc5000
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 475b705fe14f6981c742a96bcf38ec13
+SHA256sum: 25a5110b722685576ceb679720b05a74603e27adc3efa46d6abc9344ed4f1056
+Size: 10622
+Filename: firmware-xc5000_1.0-r0_all.ipk
+Source: firmware-xc5000.bb
+Description: Firmware for xc5000
+OE: firmware-xc5000
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc5000c
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 96f776838e310129bde06fd54d9ca42f
+SHA256sum: 12dc5f17c21273c9975218eaae6210d4dd6997a43ae61de7d478808ffea05c4b
+Size: 13836
+Filename: firmware-xc5000c_1.0-r0_all.ipk
+Source: firmware-xc5000c.bb
+Description: Firmware for xc5000c
+OE: firmware-xc5000c
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-zd1211
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: a0819c44b6eb0e0985476b6451f43b3c
+SHA256sum: ed52bbc106f07117212185e67606e68390de4f8b284385a2c4893a98246cc04e
+Size: 11244
+Filename: firmware-zd1211_1.0-r0_all.ipk
+Source: firmware-zd1211.bb
+Description: Firmware for ZD1211
+OE: firmware-zd1211
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: font-roboto-enigma
+Version: 1.0+git309+50f7e020+50f7e02fd9-r3
+Section: base
+Architecture: all
+Maintainer: OE-Alliance
+MD5Sum: 6d6fb6f2fc7848fc28a83c94a3e9b045
+SHA256sum: 1e702db8afbb5414f9ba376b7948d9be35281a2004cfae280aec9a45a0364b90
+Size: 191172
+Filename: font-roboto-enigma_1.0+git309+50f7e020+50f7e02fd9-r3_all.ipk
+Source: enigma2-skindefault-master.bb
+Description: A default skin for Enigma2.
+OE: enigma2-skindefault-master
+HomePage: https://www.openbh.net
+License: GPL-2.0-only
+Priority: optional
+
+Package: font-valis-enigma
+Version: 2009.11.12-r0
+Section: base
+Architecture: all
+Maintainer: valis
+MD5Sum: ffbd8eed2dfaa51ffabb520f54cfd531
+SHA256sum: c63c470cc7101ab123ca073765793ec4c637b7512960c130037b26f588bbfeca
+Size: 37372
+Filename: font-valis-enigma_2009.11.12-r0_all.ipk
+Source: font-valis-enigma.bb
+Description: font-valis-enigma
+OE: font-valis-enigma
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: gtx-mt7610u-firmware
+Version: 20250708-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 146c80d28a7c99e2c4990916f09cf108
+SHA256sum: ae8c578305456277eee22f78298af0d359bacc7917ec9289398afdd333bdc0a6
+Size: 54108
+Filename: gtx-mt7610u-firmware_20250708-r0_all.ipk
+Source: gtx-mt7610u-firmware_20250708.bb
+Description: Firmware for the GTX MT7610U kernel driver
+OE: gtx-mt7610u-firmware
+HomePage: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/
+License: LicenseRef-Firmware-mediatek
+Priority: optional
+
+Package: iso-codes-locale
+Version: 4.20.1-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 216457b9777d7a9709a359894278fd5d
+SHA256sum: 07d1252194df0bbb16992f3d6d8b988f8a8c4374c49bfa64c49d387d69985802
+Size: 6073624
+Filename: iso-codes-locale_4.20.1-r0_all.ipk
+Source: iso-codes_4.20.1.bb
+Description: ISO language, territory, currency, script codes and their translations
+OE: iso-codes
+HomePage: https://salsa.debian.org/iso-codes-team/iso-codes
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: iso-codes
+Version: 4.20.1-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 62239ee2f1289aea82635dafd17d05a7
+SHA256sum: b9bd4e950aa8bf0f2b6c641218273e4876a8cb1bd9ca46b7ab32fa2ff91e8171
+Size: 368450
+Filename: iso-codes_4.20.1-r0_all.ipk
+Source: iso-codes_4.20.1.bb
+Description: ISO language, territory, currency, script codes and their translations
+OE: iso-codes
+HomePage: https://salsa.debian.org/iso-codes-team/iso-codes
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: linux-firmware-8821cu
+Version: 1.0-r0.1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 4c2d6c0bd7d658c7be0b97bcfca49a9c
+SHA256sum: 107c86f06373ed989fe8be7700f47cd7a8cd3971ca1ed9e7b2a49f7413be467b
+Size: 19692
+Filename: linux-firmware-8821cu_1.0-r0.1_all.ipk
+Source: linux-firmware-8821cu.bb
+Description: Realtek 8821CU firmware
+OE: linux-firmware-8821cu
+HomePage: https://www.realtek.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: livestreamersrv
+Version: 0.4-r0
+Depends: python3-core, streamlink
+Section: devel/python
+Architecture: all
+Maintainer: SatDreamGR
+MD5Sum: 8ad2c2304f2b344c73b9461967b4bc72
+SHA256sum: f8fe97347e1ca0b17616264a6f986098e886699200993cb496025111131ad63a
+Size: 77076
+Filename: livestreamersrv_0.4-r0_all.ipk
+Source: livestreamersrv_0.4.bb
+Description: livestreamersrv version 0.4-r0
+OE: livestreamersrv
+HomePage: www.satdreamgr.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: netbase
+Version: 1:6.6-r0.3
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 8116d55a22d5d15481a767224185f815
+SHA256sum: 0b9bccff93505dec850c339327c92091ab925c116e25355aa123bf5bf253ea31
+Size: 10098
+Filename: netbase_6.6-r0.3_all.ipk
+Source: netbase_6.6.bb
+Description: Basic TCP/IP networking support
+OE: netbase
+HomePage: http://packages.debian.org/netbase
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-3rdparty-feed
+Version: 1.0-r0
+Replaces: enigma2-3rdparty-plugins
+Conflicts: enigma2-3rdparty-plugins
+Section: base
+Architecture: all
+Maintainer: oe-alliance team
+MD5Sum: 9526fe0158aca973871a7f0aa104ae1e
+SHA256sum: 81c0eff42b1145d19ac5af9e7a8e39ee31a1d899c9b9e08f656dccd84ab88c4a
+Size: 766
+Filename: oe-alliance-3rdparty-feed_1.0-r0_all.ipk
+Source: oe-alliance-3rdparty-feed.bb
+Description: oe-alliance 3rdparty feed opkg conf
+OE: oe-alliance-3rdparty-feed
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: required
+
+Package: openbh-extra-feed-opkg-conf
+Version: 6.0-r3
+Section: base
+Architecture: all
+Maintainer: OpenBh Team
+MD5Sum: 7419897ba09ae1a67173e8ab28d135ad
+SHA256sum: 2668a9483f58fce88f46136cc016367f60082a8c8e5225f806d5a592eeb20235
+Size: 664
+Filename: openbh-extra-feed-opkg-conf_6.0-r3_all.ipk
+Source: openbh-extra-feed-opkg-conf.bb
+Description: OpenBh extra feed opkg conf
+OE: openbh-extra-feed-opkg-conf
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: required
+
+Package: openbh-picon-feed-opkg-conf
+Version: 6.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh Team
+MD5Sum: c490ad8a20e40a089d7ebc6e9abbbd33
+SHA256sum: 24705b3e3466e6154a4b8473115053369daf5e83010c98d8314ab98d25d31ea0
+Size: 664
+Filename: openbh-picon-feed-opkg-conf_6.0-r1_all.ipk
+Source: openbh-picon-feed-opkg-conf.bb
+Description: OpenBh picon feed opkg conf
+OE: openbh-picon-feed-opkg-conf
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: required
+
+Package: openbh-spinner
+Version: 1.0-r12
+Section: base
+Architecture: all
+Maintainer: OpenBh Team
+MD5Sum: 6c849516c4c928359738f0ef8ecf29c1
+SHA256sum: c4d96546c0307d15fe3f1bd82f1a7697de64b0801765cba3193d126a60cdd1a4
+Size: 65844
+Filename: openbh-spinner_1.0-r12_all.ipk
+Source: openbh-spinner.bb
+Description: openbh-spinner
+OE: openbh-spinner
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: openresolv
+Version: 3.13.2+git474+8998c2e0+8998c2e9f7-r0
+Provides: resolvconf
+Conflicts: resolvconf
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 9c61a835117ff47ed2123581e0d8202c
+SHA256sum: 269cd2482d09ea69ef72a4682f8ab799928a25084def89fe84bc65d97da901a0
+Size: 19454
+Filename: openresolv_3.13.2+git474+8998c2e0+8998c2e9f7-r0_all.ipk
+Source: openresolv_git.bb
+Description: management framework for resolv.conf
+OE: openresolv
+HomePage: https://github.com/NetworkConfiguration/openresolv
+License: BSD-2-Clause
+Priority: optional
+
+Package: packagegroup-oea-multimedia
+Version: 1.0-r0
+Depends: ffmpeg, gstreamer1.0-plugin-subsink, gstreamer1.0-plugins-bad-autoconvert, gstreamer1.0-plugins-bad-dash, gstreamer1.0-plugins-bad-faad, gstreamer1.0-plugins-bad-hls, gstreamer1.0-plugins-bad-mpegpsdemux, gstreamer1.0-plugins-bad-mpegtsdemux, gstreamer1.0-plugins-bad-rtmp, gstreamer1.0-plugins-bad-smoothstreaming, gstreamer1.0-plugins-bad-videoparsersbad, gstreamer1.0-plugins-base-alsa, gstreamer1.0-plugins-base-app, gstreamer1.0-plugins-base-audioconvert, gstreamer1.0-plugins-base-audiorate, gstreamer1.0-plugins-base-audioresample, gstreamer1.0-plugins-base-ivorbisdec, gstreamer1.0-plugins-base-ogg, gstreamer1.0-plugins-base-playback, gstreamer1.0-plugins-base-rawparse, gstreamer1.0-plugins-base-subparse, gstreamer1.0-plugins-base-typefindfunctions, gstreamer1.0-plugins-base-videoconvertscale, gstreamer1.0-plugins-base-vorbis, gstreamer1.0-plugins-good-amrnb, gstreamer1.0-plugins-good-amrwbdec, gstreamer1.0-plugins-good-apetag, gstreamer1.0-plugins-good-audioparsers, gstreamer1.0-plugins-good-autodetect, gstreamer1.0-plugins-good-avi, gstreamer1.0-plugins-good-flac, gstreamer1.0-plugins-good-flv, gstreamer1.0-plugins-good-icydemux, gstreamer1.0-plugins-good-id3demux, gstreamer1.0-plugins-good-isomp4, gstreamer1.0-plugins-good-matroska, gstreamer1.0-plugins-good-rtp, gstreamer1.0-plugins-good-rtpmanager, gstreamer1.0-plugins-good-rtsp, gstreamer1.0-plugins-good-soup, gstreamer1.0-plugins-good-udp, gstreamer1.0-plugins-good-wavpack, gstreamer1.0-plugins-good-wavparse, gstreamer1.0-plugins-ugly-asf, gstreamer1.0-plugins-ugly-cdio, gstreamer1.0-plugins-ugly-dvdsub
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 9f966b8296d8eab5616c50608cd4c994
+SHA256sum: fc3923f39497e08d3fb3e24e67dd111f2c4367de11b9ce4021a4903b63ac5ac0
+Size: 820
+Filename: packagegroup-oea-multimedia_1.0-r0_all.ipk
+Source: packagegroup-oea-multimedia.bb
+Description: OE-Alliance Multimedia - GStreamer, codecs, and media players
+OE: packagegroup-oea-multimedia
+HomePage: https://www.openbh.net
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-network-core
+Version: 1.0-r0
+Depends: avahi-daemon, ca-certificates, iproute2, libcrypto-compat-0.9.7, libcrypto-compat-1.0.0, libxcrypt-compat, llmnrd, packagegroup-oea-network-ssh, vsftpd, wget
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 6a28c18c9657a335ae7a9ee3b0878392
+SHA256sum: 61575a768347587113fe26aee46535393c4f667c981f3b63b1197039330029ec
+Size: 602
+Filename: packagegroup-oea-network-core_1.0-r0_all.ipk
+Source: packagegroup-oea-network-core.bb
+Description: OE-Alliance Network Core - basic networking
+OE: packagegroup-oea-network-core
+HomePage: https://www.openbh.net
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-network-ssh
+Version: 1.0-r0
+Depends: dropbear, openssh-sftp-server
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 9719daf383bf34fb16c58f49b52d7dc7
+SHA256sum: f31efa418264c3fb06ca65f4af465d977c4a3710bc59f2228717549226ad9756
+Size: 580
+Filename: packagegroup-oea-network-ssh_1.0-r0_all.ipk
+Source: packagegroup-oea-network-ssh.bb
+Description: OE-Alliance SSH and SFTP services
+OE: packagegroup-oea-network-ssh
+HomePage: https://www.openbh.net
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-python-core
+Version: 1.0-r0
+Depends: python3-compat2, python3-compression, python3-future, python3-numbers, python3-pexpect, python3-pillow, python3-process, python3-puremagic, python3-requests, python3-service-identity, python3-six, python3-trio, python3-twisted-protocols
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: cc6c8d9486f3044519264e3064ee0954
+SHA256sum: cad8024ba3b4c24c232428b3db2a3748cd30c3132e556f0c28304ae8dc9a551c
+Size: 628
+Filename: packagegroup-oea-python-core_1.0-r0_all.ipk
+Source: packagegroup-oea-python-core.bb
+Description: OE-Alliance Python Core - Python3 base modules for enigma2
+OE: packagegroup-oea-python-core
+HomePage: https://www.openbh.net
+License: MIT
+Priority: optional
+
+Package: picons-enigma2-meta
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: a7b3b0f1e182ef9d75d5a08c5c973306
+SHA256sum: 22c92c6d6304bc5f0bc3e760ac43431cbd7484a00cf6ffeb23a841c8abba1eae
+Size: 504
+Filename: picons-enigma2-meta_1.0-r0_all.ipk
+Source: picons-enigma2-meta.bb
+Description: picons-enigma2-meta version 1.0-r0
+OE: picons-enigma2-meta
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: python3-yt-dlp-ejs
+Version: 0.8.0-r0
+Depends: python3-core
+Section: devel/python
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 1932e80dacb446089589bf19db810c0a
+SHA256sum: d1814612d2e9d5121860d7c2eb941b31a2d91e542e1c5f95e4a611dc75b62710
+Size: 56078
+Filename: python3-yt-dlp-ejs_0.8.0-r0_all.ipk
+Source: python3-yt-dlp-ejs.bb
+Description: JavaScript challenge solver for yt-dlp
+OE: python3-yt-dlp-ejs
+HomePage: https://github.com/yt-dlp/ejs
+License: ISC AND MIT AND Unlicense
+Priority: optional
+
+Package: run-postinsts
+Version: 1.0-r0
+Depends: util-linux-flock
+Recommends: update-rc.d
+Section: devel
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: ed454e21ec3a24b92584bb8782471653
+SHA256sum: 238212b6ddd4453bcfd05b5a676b82f6d8f1aafa223b0b3c4b8ac005d7c72e21
+Size: 1968
+Filename: run-postinsts_1.0-r0_all.ipk
+Source: run-postinsts_1.0.bb
+Description: Runs postinstall scripts on first boot of the target device
+OE: run-postinsts
+HomePage: https://www.openbh.net
+License: MIT
+Priority: optional
+
+Package: streamlinksrv
+Version: 1.8.4+git25+c7ae8ab0+c7ae8ab3f8-r0
+Depends: python3-core, streamlink
+Section: devel/python
+Architecture: all
+Maintainer: SatDreamGR Billy2011
+MD5Sum: 109007903a74235339cbbaea976943c1
+SHA256sum: de42205a8461b7f79825ceb60920475f7a85850ef74ab67293e09b0c2c8729c3
+Size: 85882
+Filename: streamlinksrv_1.8.4+git25+c7ae8ab0+c7ae8ab3f8-r0_all.ipk
+Source: streamlinksrv.bb
+Description: streamlinksrv version 1.8.4+git-r0
+OE: streamlinksrv
+HomePage: www.satdreamgr.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: tbs-tuner-firmwares
+Version: 1.0-r1
+Recommends: firmware-cx231xx, firmware-dvb-demod-m88rs6060, firmware-dvb-demod-si2183, firmware-dvb-usb-tbs5520, firmware-dvb-usb-tbs5520se, firmware-dvb-usb-tbs5530, firmware-dvb-usb-tbs5580, firmware-dvb-usb-tbs5590, firmware-dvb-usb-tbs5881, firmware-dvb-usb-tbs5925, firmware-dvb-usb-tbs5927, firmware-dvb-usb-tbs5931, firmware-dvb-usb-tbs5980
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: e9cfe618d212ea6de3dd76599abb5da3
+SHA256sum: 51bb7518aa9f77a354b79b0eaaba27578e13975023eab5ba085e47ed9516e018
+Size: 614
+Filename: tbs-tuner-firmwares_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: tbs5927se-firmwares
+Version: 1.0.15-r0
+Recommends: firmware-dvb-demod-avl62x1, firmware-dvb-usb-tbs5927se
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 685d5c7b2fb7fb2e92e219745f6c92e8
+SHA256sum: 451b13055a97184401d807fbdfd77ce2696c02a7c47ed5f099d25ecea0bb888a
+Size: 604
+Filename: tbs5927se-firmwares_1.0.15-r0_all.ipk
+Source: tbs5927se-firmwares_1.0.15.bb
+Description: USB controller and demodulator firmware for the TBS5927SE
+OE: tbs5927se-firmwares
+HomePage: https://www.tbsdtv.com/download/index.html?id=218&path=4
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: tuxbox-common
+Version: 1.0+git1043+c5a97f20+c5a97f26b2-r0
+Section: base
+Architecture: all
+Maintainer: OE-Alliance team
+MD5Sum: d548be7ae4dab59406a73ceaa2c6eed2
+SHA256sum: 3acf6a118fa8ff1b6560ca962beda27412721823620ad4d8c6eb9fb08c77b8b2
+Size: 76390
+Filename: tuxbox-common_1.0+git1043+c5a97f20+c5a97f26b2-r0_all.ipk
+Source: tuxbox-common_0.1.1.bb
+Description: Tuxbox common files
+OE: tuxbox-common
+HomePage: https://www.openbh.net
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: tzdata-africa
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 78a6e7583c68df72ab6b7da86eab0f16
+SHA256sum: 59dd8c742d5d7e57d9e733e7077845eb24cc76c144dcf40329be161e587d1f3d
+Size: 3928
+Filename: tzdata-africa_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-americas
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 22b991282b5f67d3fccf2216559ff2b2
+SHA256sum: 9d60a7ab9cb73477177b7443e5e645be429b9576414ce13098ad3063a19bb89b
+Size: 22044
+Filename: tzdata-americas_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-antarctica
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: e49b4a1cfd4e65afee030788de9d15d6
+SHA256sum: a6e9093f97178737069e28b1ccfc3f3336496d631055d85cc5722bd869746ae5
+Size: 2808
+Filename: tzdata-antarctica_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-arctic
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: ba23407d2766e15b7213def22166a836
+SHA256sum: 80592ea472b330e63d52e40c3800f546f2f84f01ab22986e5cba1942c9a5dcaa
+Size: 1122
+Filename: tzdata-arctic_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-asia
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 6e5ad3021bde738ed2b1baa12efaae0d
+SHA256sum: a8400b46d81357a86622f6aec53c27ce67130cb47aca69d371765cc5a963f727
+Size: 14020
+Filename: tzdata-asia_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-atlantic
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: e7ef3378a44a00ef6af9a16d889f869f
+SHA256sum: 00c1e53b7f6c3bbbea8bfb7eec268996a31b135a83b1965919d7d06fb44172ce
+Size: 3532
+Filename: tzdata-atlantic_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-australia
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: ea6f97a9f559c47d87fd9ed7c718527c
+SHA256sum: d97d8ad9f7659af48805094a7263207d934183d7dbb438147ea9534e7d775a3d
+Size: 2678
+Filename: tzdata-australia_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-core
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: b21fd8f29ce1a33cdc1369476dd50b1d
+SHA256sum: 1e8b35b7993fa2a18fe47a7cfba6b1fac1f541bfcaddcb2559c1a72eb5c32dcb
+Size: 57566
+Filename: tzdata-core_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-europe
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 5224c9e3e58548a349a01a86514f2061
+SHA256sum: 9e13fbadcfe70d950019e850f105c4d7aed903676191fca69a0cb95810f6ddb9
+Size: 8532
+Filename: tzdata-europe_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-misc
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 2fab38f4fbf5d9794a6d3ba47dec4020
+SHA256sum: 4f9f0cc42ca8b5ad203c3c2cc036b9f155e65ed413b6537fce7bd435d2aa9438
+Size: 6868
+Filename: tzdata-misc_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-pacific
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 2815ac43de51a922a7b7748cc4572d8c
+SHA256sum: 900360e5632399de69e941553eb97f225809f7b41b5a4fefdfde6c63678d4485
+Size: 4654
+Filename: tzdata-pacific_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-posix
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 5895d52357eb6f3a021af0f2ac580f2a
+SHA256sum: 11d32cba9ff643b4352d2e5f4f900bdce83a53eba79cd6edde6c337f0a1bda76
+Size: 56938
+Filename: tzdata-posix_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-right
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 864006142e0302c68f109fc407719f81
+SHA256sum: 6f6f237f0bd67765597ae3088ddbecedcb7cd7b41d9ecdc1291d3843e37666b2
+Size: 58416
+Filename: tzdata-right_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata
+Version: 2026e-r1
+Depends: tzdata-africa, tzdata-americas, tzdata-antarctica, tzdata-arctic, tzdata-asia, tzdata-atlantic, tzdata-australia, tzdata-core, tzdata-europe, tzdata-misc, tzdata-pacific
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: c256d5e320931e34d71396283cbcbe62
+SHA256sum: c5a074abd98118bb274388929a93919c4fd180919712863d24327a442bd91a85
+Size: 942
+Filename: tzdata_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: update-rc.d
+Version: 0.8+git0+b8f9501050-r0
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 09a1aa23c2d2a627e4cd80bea253529f
+SHA256sum: eb7bc933eb22daf88a689662563eafdc1faf6b8c7b4f3761605c3d4f2ed7b0b9
+Size: 3142
+Filename: update-rc.d_0.8+git0+b8f9501050-r0_all.ipk
+Source: update-rc.d_0.8.bb
+Description: manage symlinks in /etc/rcN.d
+OE: update-rc.d
+HomePage: http://github.com/philb/update-rc.d/
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: usb-modeswitch-data
+Version: 20251207-r0
+Depends: usb-modeswitch (>= 2.4.0)
+Section: base
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: f6c6de05c5cddf3858ed160db45f9398
+SHA256sum: 01542e3f387c78faae95bba14d72a5114a643cb867558f990fb90983f6301eeb
+Size: 21126
+Filename: usb-modeswitch-data_20251207-r0_all.ipk
+Source: usb-modeswitch-data_20251207.bb
+Description: Data files for usbmodeswitch
+OE: usb-modeswitch-data
+HomePage: https://www.openbh.net
+License: GPL-2.0-only
+Priority: optional
+
+Package: volatile-media
+Version: 2.0-r0
+Section: base
+Architecture: all
+Maintainer: PLi team
+MD5Sum: 319f8010b90058b24981ff5434cbc61e
+SHA256sum: f33b5a8c5b33aa1577faf3c52e8e7388ce0a71fc787ebae71eaf125b7e5c4474
+Size: 874
+Filename: volatile-media_2.0-r0_all.ipk
+Source: volatile-media.bb
+Description: Mounts and populates a tmpfs over /media
+OE: volatile-media
+HomePage: https://www.openbh.net
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: wireless-regdb-static
+Version: 2026.09.03-r0
+Section: net
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 71685050410d2d58fca3bd2fa36c39e0
+SHA256sum: cdca7761dd60c98a393789bf9ff875330a690a8bee971edd5f69c833460af078
+Size: 4446
+Filename: wireless-regdb-static_2026.09.03-r0_all.ipk
+Source: wireless-regdb_2026.09.03.bb
+Description: Wireless Central Regulatory Domain Database
+OE: wireless-regdb
+HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
+License: ISC
+Priority: optional
+
+Package: wireless-regdb
+Version: 2026.09.03-r0
+Conflicts: wireless-regdb-static
+Suggests: crda
+Section: net
+Architecture: all
+Maintainer: OpenBh
+MD5Sum: 012020c7e64dea747affb6d6ed682f15
+SHA256sum: 7229fb545f64533307468e64533d0cad050605966eeecbe2497823f2f2fa69ef
+Size: 4672
+Filename: wireless-regdb_2026.09.03-r0_all.ipk
+Source: wireless-regdb_2026.09.03.bb
+Description: Wireless Central Regulatory Domain Database
+OE: wireless-regdb
+HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
+License: ISC
+Priority: optional
+
