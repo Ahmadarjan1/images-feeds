@@ -5,8 +5,8 @@ Online package feeds for the Spider S905X3 receiver images.
 | Path | Content |
 |---|---|
 | `openbh/6.0/gtcombo/{all,aarch64,gtcombo}` | OpenBH 6.0 feed for MACHINE=gtcombo (own build; OpenBH serves no public feed for this machine). Debug, development, source, documentation and ptest packages are left out. |
-| `fix/openbh` | Fixes for the OpenBH images (installed with the normal software update). |
-| `fix/openatv` | Fixes for the openATV images. |
+| `openbh/6.0/gtcombo/fix` | Fixes for the OpenBH 6.0 gtcombo image (a feed of its own; installed with the normal software update, `enigma2-plugin-fix-*` packages show as section fix). |
+| `openatv/8.0/gtcombo/fix` | Fixes for the openATV 8.0 gtcombo image. |
 
 opkg lines in an image:
 
@@ -14,5 +14,5 @@ opkg lines in an image:
 src/gz openbh-all https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/openbh/6.0/gtcombo/all
 src/gz openbh-aarch64 https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/openbh/6.0/gtcombo/aarch64
 src/gz openbh-gtcombo https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/openbh/6.0/gtcombo/gtcombo
-src/gz spider-fix https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/fix/openbh
+src/gz openbh-fix https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/openbh/6.0/gtcombo/fix
 ```
