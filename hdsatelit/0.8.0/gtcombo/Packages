@@ -1,0 +1,11 @@
+Package: enigma2-plugin-softcams-oscam-emu
+Version: 11965-803-r1
+Section: softcams
+Architecture: aarch64
+Maintainer: Enigma 2X S905X3
+MD5Sum: 74592a8eb168c16d0d86be0ca5ef8817
+Size: 874798
+Filename: enigma2-plugin-softcams-oscam-emu_11965-803-r1_aarch64.ipk
+SHA256sum: 3a41b44f1ea31e5c26aec2effccd714df9ded217597878432d7b116285fc8558
+Description: OSCam-EMU 11965-803 softcam for Enigma 2X S905X3 (HD Satelit / OE-Alliance aarch64)
+
