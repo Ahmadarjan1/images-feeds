@@ -1,3 +1,20 @@
+Package: 7zip
+Version: 26.01-r0
+Depends: libc6 (>= 2.43+git0+124e9adcd4), libgcc1 (>= 15.3.0), libstdc++6 (>= 15.3.0)
+Provides: 7z, lib7z.so, lib7z.so()(64bit), p7zip
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c4f4892dfa43e124ec28a095ba69282a
+Size: 1865962
+Filename: 7zip_26.01-r0_aarch64.ipk
+Source: 7zip_26.01.bb
+Description: 7-zip is a commandline utility handling 7z archives.
+OE: 7zip
+HomePage: http://www.7-zip.org/
+License: LGPL-2.1-or-later & unRAR & PD & BSD-2-Clause & BSD-3-Clause
+Priority: optional
+
 Package: acl-locale-en+boldquot
 Version: 2.3.2-r0
 Provides: acl-locale, en+boldquot-translation
@@ -29791,6 +29808,22 @@ HomePage: http://libjpeg-turbo.org/
 License: IJG & BSD-3-Clause & Zlib
 Priority: optional
 
+Package: jq
+Version: 1.8.1-r0
+Depends: libc6 (>= 2.43+git0+124e9adcd4), libonig5 (>= 6.9.10)
+Section: utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f8f222ef8ce8a7b0ff12aec2ce384ba4
+Size: 160878
+Filename: jq_1.8.1-r0_aarch64.ipk
+Source: jq_1.8.1.bb
+Description: Lightweight and flexible command-line JSON processor
+OE: jq
+HomePage: https://jqlang.github.io/jq/
+License: MIT & BSD-2-Clause
+Priority: optional
+
 Package: kernel-params
 Version: 20110114-r0
 Section: base
@@ -33793,6 +33826,23 @@ Description: Ogg bitstream and framing libary
 OE: libogg
 HomePage: http://xiph.org/
 License: BSD-3-Clause
+Priority: optional
+
+Package: libonig5
+Version: 6.9.10-r0
+Depends: libc6 (>= 2.43+git0+124e9adcd4)
+Provides: onig
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6d0b73ace631c307c508b19b17581039
+Size: 184670
+Filename: libonig5_6.9.10-r0_aarch64.ipk
+Source: onig_6.9.10.bb
+Description: Regular expressions library
+OE: onig
+HomePage: https://github.com/kkos/oniguruma
+License: BSD-2-Clause
 Priority: optional
 
 Package: libopcodes
@@ -59337,6 +59387,22 @@ HomePage: https://pypi.org/project/bcrypt/
 License: Apache-2.0
 Priority: optional
 
+Package: python3-beautifulsoup4
+Version: 4.14.3-r0
+Depends: python3-core, python3-html, python3-html5lib, python3-logging, python3-lxml, python3-soupsieve
+Section: devel/python
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 0bbcd97743ea165239554d41654a7a50
+Size: 156836
+Filename: python3-beautifulsoup4_4.14.3-r0_aarch64.ipk
+Source: python3-beautifulsoup4_4.14.3.bb
+Description: Screen-scraping library
+OE: python3-beautifulsoup4
+HomePage: https://www.crummy.com/software/BeautifulSoup/bs4
+License: MIT
+Priority: optional
+
 Package: python3-certifi
 Version: 2026.10.19-r0
 Depends: python3-core, python3-io
@@ -59799,6 +59865,21 @@ Source: python3-h11_0.16.0.bb
 Description: A pure-Python, bring-your-own-I/O implementation of HTTP/1.1
 OE: python3-h11
 HomePage: https://github.com/python-hyper/h11
+License: MIT
+Priority: optional
+
+Package: python3-html5lib
+Version: 1.1-r0
+Depends: python3-core, python3-lxml, python3-six, python3-webencodings, python3-xml
+Section: devel/python
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: cd91407dac8c37fa6a1824494403d1a5
+Size: 210774
+Filename: python3-html5lib_1.1-r0_aarch64.ipk
+Source: python3-html5lib_1.1.bb
+Description: HTML parser based on the WHATWG HTML specifcation
+OE: python3-html5lib
 License: MIT
 Priority: optional
 
@@ -60912,6 +60993,22 @@ HomePage: http://www.grantjenks.com/docs/sortedcontainers/
 License: Apache-2.0
 Priority: optional
 
+Package: python3-soupsieve
+Version: 2.8.4-r0
+Depends: python3-beautifulsoup4, python3-core, python3-datetime
+Section: devel/python
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 33129f63fa3dba8d5e68afd45696ca91
+Size: 104204
+Filename: python3-soupsieve_2.8.4-r0_aarch64.ipk
+Source: python3-soupsieve_2.8.4.bb
+Description: CSS selector library for python-beautifulsoup4
+OE: python3-soupsieve
+HomePage: https://github.com/facelessuser/soupsieve
+License: MIT
+Priority: optional
+
 Package: python3-sqlite3
 Version: 3.14.10-r0
 Depends: libc6 (>= 2.43+git0+124e9adcd4), libsqlite3-0 (>= 3.51.3), python3-core, python3-datetime
@@ -61420,6 +61517,21 @@ Description: Provides support for creating lightweight virtual environments with
 OE: python3
 HomePage: http://www.python.org
 License: PSF-2.0
+Priority: optional
+
+Package: python3-webencodings
+Version: 0.5.1-r0
+Depends: python3-codecs, python3-core, python3-json
+Section: devel/python
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 5db2176da1b78a6cd9d07bf3d6d20b72
+Size: 22556
+Filename: python3-webencodings_0.5.1-r0_aarch64.ipk
+Source: python3-webencodings_0.5.1.bb
+Description: Character encoding aliases for legacy web content
+OE: python3-webencodings
+License: BSD-3-Clause
 Priority: optional
 
 Package: python3-websocket-client
@@ -62232,6 +62344,22 @@ Description: RAR archivers
 OE: unrar
 HomePage: http://www.rarlab.com/
 License: GPL-2.0-only
+Priority: optional
+
+Package: unzip
+Version: 1:6.0-r0
+Depends: libc6 (>= 2.43+git0+124e9adcd4), update-alternatives-opkg
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: bd189421e24ce0122057e718109e4898
+Size: 102338
+Filename: unzip_6.0-r0_aarch64.ipk
+Source: unzip_6.0.bb
+Description: Utilities for extracting and viewing files in .zip archives
+OE: unzip
+HomePage: http://www.info-zip.org
+License: Info-ZIP
 Priority: optional
 
 Package: update-alternatives-opkg
