@@ -1,0 +1,3272 @@
+Package: alsa-topology-conf
+Version: 1.2.5.1-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: c9bfbd62e9b5186bf062adc65f1135fc
+SHA256sum: 92f06019db2060aa2c2305274446deb2704b146de1e3fce51cd004d43f7c089a
+Size: 15194
+Filename: alsa-topology-conf_1.2.5.1-r0_all.ipk
+Source: alsa-topology-conf_1.2.5.1.bb
+Description: ALSA topology configuration files
+OE: alsa-topology-conf
+HomePage: https://alsa-project.org
+License: BSD-3-Clause
+Priority: optional
+
+Package: alsa-ucm-conf
+Version: 1.2.16.1-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 764d3f57ba5e3f5c8b291f2acdfb57fd
+SHA256sum: 19c7a95ead4fb31c4987a00edfeb15f8dab86aaabe0ef2b25081c9086d1f8f55
+Size: 123194
+Filename: alsa-ucm-conf_1.2.16.1-r0_all.ipk
+Source: alsa-ucm-conf_1.2.16.1.bb
+Description: ALSA Use Case Manager configuration
+OE: alsa-ucm-conf
+HomePage: https://alsa-project.org
+License: BSD-3-Clause
+Priority: optional
+
+Package: autoconf-archive
+Version: 2024.10.16-r0
+Section: devel
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 8cef386e5abd3f5642d9f6874241a6b2
+SHA256sum: 1065aa9061fe103ceeb1a6e205a62353e1eb48bff9976c4a939bca417f87d96e
+Size: 406958
+Filename: autoconf-archive_2024.10.16-r0_all.ipk
+Source: autoconf-archive_2024.10.16.bb
+Description: a collection of freely re-usable Autoconf macros
+OE: autoconf-archive
+HomePage: http://www.gnu.org/software/autoconf-archive/
+License: GPL-3.0-or-later WITH Autoconf-exception-3.0
+Priority: optional
+
+Package: bootlogos-enigma2-meta
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: e854e6ebb52442abd11369d0c0b28227
+SHA256sum: b497db0cb6055253b4902fffc6758aca3501d60eac93e4351aae2067c55263ad
+Size: 512
+Filename: bootlogos-enigma2-meta_1.0-r0_all.ipk
+Source: bootlogos-enigma2-meta.bb
+Description: meta file for bootlogos
+OE: bootlogos-enigma2-meta
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: ca-certificates
+Version: 20260816-r0
+Depends: openssl, openssl-bin
+Section: libs/network
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: c2e65ac5bb752a13a65ff844b2366c5a
+SHA256sum: 39043ae6ce316fec6df55c0b0e180dcf63e64bd79bca3e5325066dfdb1455ea3
+Size: 112358
+Filename: ca-certificates_20260816-r0_all.ipk
+Source: ca-certificates_20260816.bb
+Description: Common CA certificates
+OE: ca-certificates
+HomePage: http://packages.debian.org/sid/ca-certificates
+License: GPL-2.0-or-later AND MPL-2.0
+Priority: optional
+
+Package: dabstreamer
+Version: 0.1+git17+8d84fef0+8d84fef64b-r0
+Depends: eti-tools, python3-core, tsniv2ni
+Recommends: update-rc.d
+Section: devel/python
+Architecture: all
+Maintainer: SatDreamGR
+MD5Sum: 5654efe275ccdaf002910e172c7c8a86
+SHA256sum: 96176e10720111de1a57824c826e8704cd98ac495f2c7a11f85467c9def2e5cf
+Size: 3860
+Filename: dabstreamer_0.1+git17+8d84fef0+8d84fef64b-r0_all.ipk
+Source: dabstreamer.bb
+Description: dabstreamer version 0.1+git-r0
+OE: dabstreamer
+HomePage: www.satdreamgr.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dreamplex-skins-meta
+Version: 8.0-r0
+Depends: enigma2-plugin-skinpacks-dreamplex-plex-experience, enigma2-plugin-skinpacks-dreamplex-youplex-blue, enigma2-plugin-skinpacks-dreamplex-youplex-green, enigma2-plugin-skinpacks-dreamplex-youplex-purple, enigma2-plugin-skinpacks-dreamplex-youplex-red
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: d1b7f755fb6b35c632ae96ff59aaa142
+SHA256sum: 36380632506453261e6e593836eafdc02678f5831b5f978fe7a2221f2eb49476
+Size: 560
+Filename: dreamplex-skins-meta_8.0-r0_all.ipk
+Source: dreamplex-skins-meta.bb
+Description: Skins for Dreamplex
+OE: dreamplex-skins-meta
+HomePage: https://images.teamblue.tech
+License: MIT
+Priority: optional
+
+Package: easy-rsa
+Version: 2.3.0-r0
+Depends: openssl
+Section: console/network
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 8e9d74565e4748907507609bb31ddccf
+SHA256sum: da3b8a7f44d48ecaddd561aa75bb9414162edf391b9ec29a89bf5db82f844936
+Size: 11228
+Filename: easy-rsa_2.3.0-r0_all.ipk
+Source: easy-rsa_2.3.0.bb
+Description: Simple shell based CA utility
+OE: easy-rsa
+HomePage: https://community.openvpn.net/openvpn
+License: GPL-2.0-only
+Priority: optional
+
+Package: enigma2-plugin-drivers-atsc-950q-usb-hauppauge
+Version: 1.0-r0
+Recommends: firmware-xc5000c, kernel-module-au0828, kernel-module-au8522, kernel-module-au8522-common, kernel-module-au8522-dig, kernel-module-tveeprom, kernel-module-xc5000
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 5e1fcb1aa221496d36dc5453e3d22879
+SHA256sum: 5b47e5d7ba5a1f4a96c4d01cc5903575d162212664d689e8c9eb9cf9fbff6c6f
+Size: 624
+Filename: enigma2-plugin-drivers-atsc-950q-usb-hauppauge_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-atsc-950q-usb-hauppauge.bb
+Description: USB ATSC driver for Hauppauge 950Q WinTV-HVR Tuners
+OE: enigma2-plugin-drivers-atsc-950q-usb-hauppauge
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-atsc-955q-usb-hauppauge
+Version: 1.0-r0
+Recommends: firmware-cx231xx, kernel-module-cx231xx, kernel-module-cx231xx-dvb, kernel-module-cx25840, kernel-module-lgdt3306a, kernel-module-si2157, kernel-module-tveeprom
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 072473620edbab9c0c8191a08074822b
+SHA256sum: 896167b2c9ca3a5fb0e617f83502855fca3bca1b2cf4ff9317321a34e87a602c
+Size: 624
+Filename: enigma2-plugin-drivers-atsc-955q-usb-hauppauge_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-atsc-955q-usb-hauppauge.bb
+Description: USB ATSC driver for Hauppauge 955Q WinTV-HVR Tuners
+OE: enigma2-plugin-drivers-atsc-955q-usb-hauppauge
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-atsc-usb-hauppauge
+Version: 1.1-r0
+Recommends: firmware-xc5000, kernel-module-au0828, kernel-module-au8522, kernel-module-au8522-common, kernel-module-au8522-decoder, kernel-module-au8522-dig, kernel-module-cx231xx, kernel-module-cx231xx-alsa, kernel-module-cx231xx-dvb, kernel-module-cx2341x, kernel-module-em28xx, kernel-module-lgdt3305, kernel-module-tda18271, kernel-module-tda18271c2dd, kernel-module-tveeprom, kernel-module-xc5000
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 143fe29916dcecdebd491a70d4290e22
+SHA256sum: 84df8088a5909d92cc00b176a67ec4e8b6c13ddca4dec8c0c0ef3977831333d3
+Size: 666
+Filename: enigma2-plugin-drivers-atsc-usb-hauppauge_1.1-r0_all.ipk
+Source: enigma2-plugin-drivers-atsc-usb-hauppauge.bb
+Description: USB ATSC driver for Hauppauge WinTV-HVR Tuners
+OE: enigma2-plugin-drivers-atsc-usb-hauppauge
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-dualhd
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-em28xx, kernel-module-em28xx-dvb, kernel-module-si2157, kernel-module-si2168, kernel-module-tveeprom
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 5e7d279c2a3f25e1e01e43f308391774
+SHA256sum: 71f0360daa3f3b386600ca6c078f87c06bbd14effa59c26418dac58bb1d1b966
+Size: 608
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-dualhd_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-dualhd.bb
+Description: USB driver for Hauppauge WinTV-DualHD Tuner
+OE: enigma2-plugin-drivers-ct2-dvb-usb-dualhd
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230
+Version: 1.0-r1
+Recommends: firmware-dvb-fe-si2168, kernel-module-dvb-usb-cxusb, kernel-module-dvb-usb-dvbsky, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 6ae22c812152cd1ec2c4090fea04e6db
+SHA256sum: 05a1f352c03add7776d53fb03c2f42be4fe051646ecba1b14cad77f7805ab3de
+Size: 596
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230.bb
+Description: USB geniatech driver for T230
+OE: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e
+Version: 2.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-em28xx, kernel-module-em28xx-dvb, kernel-module-em28xx-rc, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 1403ecce5bf583f61121e54c6b86048a
+SHA256sum: 4635cce48b6de83fe5255fb527c285f224628e2c817596e31b51cd0b0ece451d
+Size: 588
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e.bb
+Description: pctv 292e tripleStick
+OE: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-t330
+Version: 2.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-dvb-usb-dvbsky, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 2a42ef8b77bb8790df52da58a6057d63
+SHA256sum: bdde920afde5638f8cd444887ee2fee11bc8603592cb2e5350cad3bf845e875d
+Size: 592
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-t330_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-t330.bb
+Description: OPTI-Combo DVB-T2/C USB Stick
+OE: enigma2-plugin-drivers-ct2-dvb-usb-t330
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-a867
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9035-02, kernel-module-dvb-usb-a867
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 1919be670b06edbb3f19515caf78718f
+SHA256sum: 5541511e054f086bc67dd15a85e9700050b1e268a3ebf58d52f274eb47f2654e
+Size: 576
+Filename: enigma2-plugin-drivers-dvb-usb-a867_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-a867.bb
+Description: USB DVB driver for Afatech 867 chipset
+OE: enigma2-plugin-drivers-dvb-usb-a867
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-af9015
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-af9013, firmware-dvb-usb-af9015, kernel-module-af9013, kernel-module-dvb-pll, kernel-module-dvb-usb, kernel-module-dvb-usb-af9015, kernel-module-mc44s803, kernel-module-mt2060, kernel-module-mxl5005s, kernel-module-mxl5007t, kernel-module-qt1010, kernel-module-tda18218, kernel-module-tda18271
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 25b78987261b59307a89031314c6ecf0
+SHA256sum: 9498a591d8a1e84c8e7bc2216737035dcd3bac9a5ad502fb56cf69f4b3e4299c
+Size: 638
+Filename: enigma2-plugin-drivers-dvb-usb-af9015_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-af9015.bb
+Description: USB DVB driver for Afatech 9015 chipset
+OE: enigma2-plugin-drivers-dvb-usb-af9015
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-af9035
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9035-01, firmware-dvb-usb-af9035-02, firmware-dvb-usb-it913x, kernel-module-af9033, kernel-module-dvb-usb-af9035, kernel-module-dvb-usb-v2, kernel-module-fc0011, kernel-module-fc0012, kernel-module-fc2580, kernel-module-it913x, kernel-module-mxl5007t, kernel-module-tda18218, kernel-module-tua9001
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: d20ea21f6062793fd1f1577338ad12b3
+SHA256sum: cbc945b9505ced06d7968b08871dafdf2170254a3edf79246bb0d60354da3c32
+Size: 634
+Filename: enigma2-plugin-drivers-dvb-usb-af9035_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-af9035.bb
+Description: USB DVB driver for Afatech 9035 chipset
+OE: enigma2-plugin-drivers-dvb-usb-af9035
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-as102
+Version: 1.0-r0
+Recommends: firmware-as102-data1-st, firmware-as102-data2-st, kernel-module-as102-fe, kernel-module-dvb-as102
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: e050aa405cf14adf13c94a3fd755d92b
+SHA256sum: bbe2579d9a37e454f83ab23e684c3557618b7dccc9688f50740d57998a3c3fb8
+Size: 580
+Filename: enigma2-plugin-drivers-dvb-usb-as102_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-as102.bb
+Description: USB DVB driver for AS102 chipset
+OE: enigma2-plugin-drivers-dvb-usb-as102
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-dib0700
+Version: 1.0-r1
+Recommends: firmware-dvb-usb-dib0700-1.20, firmware-dvb-usb-dibusb-5.0.0.11, firmware-dvb-usb-dibusb-6.0.0.8, firmware-dvb-usb-dibusb-an2235-01, firmware-mn8847x, firmware-xc3028-v27, firmware-xc3028l-v36, kernel-module-dib0070, kernel-module-dib0090, kernel-module-dib3000mb, kernel-module-dib3000mc, kernel-module-dib7000m, kernel-module-dib7000p, kernel-module-dib8000, kernel-module-dibx000-common, kernel-module-dvb-usb, kernel-module-dvb-usb-dib0700, kernel-module-dvb-usb-dibusb-common, kernel-module-dvb-usb-dibusb-mc, kernel-module-fc0013, kernel-module-mn88472, kernel-module-mt2060, kernel-module-mt2266, kernel-module-tda18250, kernel-module-tuner-xc2028
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 6f7fd72f884ea74e55f3c9a72688702e
+SHA256sum: ba9ed16d473b7c35c386ac26dfb17bda560d1347097463510c04c7d2e046c854
+Size: 710
+Filename: enigma2-plugin-drivers-dvb-usb-dib0700_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-dib0700.bb
+Description: USB DVB driver for dib0700 chipset
+OE: enigma2-plugin-drivers-dvb-usb-dib0700
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-dtt200u
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-dtt200u-01, firmware-dvb-usb-wt220u-02, firmware-dvb-usb-wt220u-fc03, firmware-dvb-usb-wt220u-miglia-01, firmware-dvb-usb-wt220u-zl0353-01, kernel-module-dvb-usb-dtt200u
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: ef8c7ab94090ce490d4dc8c093e51d65
+SHA256sum: 111ece2ee3f42fdffc3d11148ac4df39a64e985b93e8ed58f965f665b424f154
+Size: 598
+Filename: enigma2-plugin-drivers-dvb-usb-dtt200u_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-dtt200u.bb
+Description: USB DVB driver for dtt200u chipsets
+OE: enigma2-plugin-drivers-dvb-usb-dtt200u
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-dw2102
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-ds3000, firmware-dvb-fe-ds3xxx, firmware-dvb-usb-s660, kernel-module-dvb-usb-dw2102, kernel-module-stb6100, kernel-module-stv090x
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 9a0591fca97995fc12ee9ebef8526e17
+SHA256sum: 91828f1ab2dd65fc01ea316519fa87fddb25f385724c9574f72c2183d527fbed
+Size: 606
+Filename: enigma2-plugin-drivers-dvb-usb-dw2102_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-dw2102.bb
+Description: USB DVB driver for DW210x/DW310x chipset
+OE: enigma2-plugin-drivers-dvb-usb-dw2102
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-em28xx
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-tda10071, kernel-module-cxd2820r, kernel-module-em28xx-dvb, kernel-module-tda10071
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: e90782647f1ce1fdc2656d5bc4e007be
+SHA256sum: 289f64cd872ac870c0264a4498a51a9ae71ff7d847b604327aa0d4ec55818fe9
+Size: 592
+Filename: enigma2-plugin-drivers-dvb-usb-em28xx_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-em28xx.bb
+Description: USB DVB driver for EM28xx chipset
+OE: enigma2-plugin-drivers-dvb-usb-em28xx
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-it913x
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9035-01, firmware-dvb-usb-af9035-02, firmware-dvb-usb-it913x, kernel-module-af9033, kernel-module-dvb-usb-af9035, kernel-module-dvb-usb-it913x, kernel-module-it913x, kernel-module-it913x-fe
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: aaaf251067eb91bb799f6ddadbff3939
+SHA256sum: f38ad7cf09d1ec79c2be6208b3d93f56cf4617161e5f5678c57146cf6007c252
+Size: 596
+Filename: enigma2-plugin-drivers-dvb-usb-it913x_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-it913x.bb
+Description: USB DVB driver for it913x chipsets
+OE: enigma2-plugin-drivers-dvb-usb-it913x
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-mn8847x
+Version: 1.0-r0
+Recommends: firmware-mn8847x, kernel-module-mn88472, kernel-module-mn88473
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: d041ade028af46d980e1b6ad82e16cc7
+SHA256sum: 9c78ded0bb1b3c86012adc0c040a8bab1fe412e7fa160f3ea2dc7587269cdd48
+Size: 582
+Filename: enigma2-plugin-drivers-dvb-usb-mn8847x_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-mn8847x.bb
+Description: USB DVB driver for Panasonic mn88472/3 chipsets
+OE: enigma2-plugin-drivers-dvb-usb-mn8847x
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-opticombo
+Version: 2.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-dvb-usb-dvbsky, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: ccdeb6fa10142ae1f6c7c76f6dc90a62
+SHA256sum: 2728ae1f69b83ec8e5dc5169dce02dd3d3e28d7149224d426b63dff6437fb0ae
+Size: 592
+Filename: enigma2-plugin-drivers-dvb-usb-opticombo_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-opticombo.bb
+Description: OPTI-Combo DVB-T2/C USB Stick
+OE: enigma2-plugin-drivers-dvb-usb-opticombo
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-pctv452e
+Version: 1.0-r0
+Recommends: kernel-module-dvb-usb-pctv452e
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: df8aa3d1e1f1ddebe4590d62d282c33a
+SHA256sum: fc38e03779f7d9c5899511fb28c4348ec89fb3111540322f94ee13de589b8b32
+Size: 554
+Filename: enigma2-plugin-drivers-dvb-usb-pctv452e_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-pctv452e.bb
+Description: USB DVB driver for pctv452e chipsets
+OE: enigma2-plugin-drivers-dvb-usb-pctv452e
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-rtl2832
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9015, firmware-dvb-usb-af9035-01, firmware-dvb-usb-af9035-02, kernel-module-dvb-usb-rtl2832, kernel-module-dvb-usb-rtl28xxu, kernel-module-e4000, kernel-module-fc0012, kernel-module-fc0013, kernel-module-mt2266, kernel-module-r820t, kernel-module-rtl2832
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: d6fcb93dcdbbbb0e1535af892e1e9b21
+SHA256sum: 2f5e56d2c2de11d96952aee8118acd6f3bb12d4331177799e317dcbec67e0c74
+Size: 628
+Filename: enigma2-plugin-drivers-dvb-usb-rtl2832_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-rtl2832.bb
+Description: USB DVB driver for Realtek RTL2832 chipset
+OE: enigma2-plugin-drivers-dvb-usb-rtl2832
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5520
+Version: 1.0-r1
+Recommends: firmware-avl6882, firmware-dvb-usb-tbs5520, kernel-module-avl6882, kernel-module-dvb-usb-tbs5520, kernel-module-r848
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: ea8119668d545c0ea4ec234770eebbf5
+SHA256sum: 35b2802c96c10cbaad99394d90abddd2cac003a537fffc2b88f9a62455fbeb2f
+Size: 634
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5520_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5520.bb
+Description: Legacy USB DVB driver package for the TBS5520 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5520
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5520se
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5520se
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: dab7ac5859a8380c3d45ecec08761152
+SHA256sum: 52cf566d34cd3b3f02e5ec2d9355ce0eceda038924ffafb1f76f278e0184c6b3
+Size: 564
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5520se_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5520se.bb
+Description: USB DVB driver package for the TBS5520SE tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5520se
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5530
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5530
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: f70cfc9710c2011bc7d21e6ea2633b8a
+SHA256sum: ff534e11cf4fdde862e3f601f2ceaca009aa0c01c2f78680bb11bfc9e638abc6
+Size: 560
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5530_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5530.bb
+Description: USB DVB driver package for the TBS5530 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5530
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5580
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5580
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: da60e6e816557f8ffe808326e397c7fd
+SHA256sum: 909f9626ae8cf7512bd1175e0fc11cb1658650477c21474eac9e6c8bb496672a
+Size: 560
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5580_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5580.bb
+Description: USB DVB driver package for the TBS5580 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5580
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5590-v2
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5590-v2
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 227cae60b857a3fb2350144b5288c3d2
+SHA256sum: b40739fbfdbeb6b48b2d68b953af9c3cd1b1627243f878d7423d9f68abec78bb
+Size: 566
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5590-v2_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5590-v2.bb
+Description: USB DVB driver package for the TBS5590 V2 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5590-v2
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5881
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5881
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 0c9f9ebc24d168d4d44f23677ed813fd
+SHA256sum: fe075f5a6c74c6dc3f3b09dfd9164e8ccc42bfb1a7556cd2caf83644933f15cb
+Size: 562
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5881_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5881.bb
+Description: USB DVB driver package for the TBS5881 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5881
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5925
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5925
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 5acf2714b8a12039b217f4e27a1b9ff3
+SHA256sum: dad4d4142b9d96ee8b66dd1a99347ffca36b17085864d734e8db80f0880ca4b2
+Size: 560
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5925_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5925.bb
+Description: USB DVB driver package for the TBS5925 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5925
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5927
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5927
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 9fdadef49410d636e67089ad0022570f
+SHA256sum: 9c5d40bd156c734017c528db74d06d5692961c7f4d7372c90d95423307a905f1
+Size: 562
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5927_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5927.bb
+Description: USB DVB driver package for the TBS5927 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5927
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5927se
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5927se
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 2a6b105f5571fbc799cfcb902c77fa66
+SHA256sum: ce3a69719fa56b2726d257a71c6370282d939cffe08efccbe20d5eb9f5bab436
+Size: 566
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5927se_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5927se.bb
+Description: USB DVB driver package for the TBS5927SE tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5927se
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5930-lite
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5930-lite
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 6f91e8c6ae27268d0bc4fef319d2d8b7
+SHA256sum: b83db378f4805f7a5c9b045c9b245c4b30d282df63b705d9e1d9a42fd98938ac
+Size: 568
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5930-lite_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5930-lite.bb
+Description: USB DVB driver package for the TBS5930 Lite tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5930-lite
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5980
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5980
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 7d35cff6f51058f15b62cfc047cfe833
+SHA256sum: 53b9afdb5f67c57154563c59e86a75912be4f1cd1c90f43f0f359477dba963a3
+Size: 562
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5980_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5980.bb
+Description: USB DVB driver package for the TBS5980 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5980
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5990
+Version: 2.0-r0
+Recommends: tbs-cx231xx-stack
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: fa850779b6403ad5b63a1cc43c01da56
+SHA256sum: 0497d6baf515d2a3b0b8be082813734004dfb55718ee4c34d0da8d350efa52dd
+Size: 566
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5990_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5990.bb
+Description: USB DVB driver package for the TBS5990 dual tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5990
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-extrahw-bluetooth
+Version: 1.0-r0
+Recommends: kernel-module-bluetooth, kernel-module-btbcm, kernel-module-btintel, kernel-module-btrtl, kernel-module-btusb, kernel-module-hidp
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 5b1699928f090f775aadb88d556d5449
+SHA256sum: 881ddae00eaf061cb40a04bb7baba7551ece9b9317128e37a4e347de1bfc9632
+Size: 572
+Filename: enigma2-plugin-drivers-extrahw-bluetooth_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-extrahw-bluetooth.bb
+Description: Collection of bluetooth drivers
+OE: enigma2-plugin-drivers-extrahw-bluetooth
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-extrahw-cardreader
+Version: 1.0-r0
+Recommends: kernel-module-belkin-sa, kernel-module-ch341, kernel-module-cp210x, kernel-module-ftdi-sio, kernel-module-iuu-phoenix, kernel-module-keyspan, kernel-module-pl2303, kernel-module-usbserial, pcsc-lite, pcsc-tools
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 17f049d5f935c1ae0ce268a4efef351a
+SHA256sum: b9793936150d30b544822dede6c1144283bd09b91abc32a3118ee704dc616b31
+Size: 622
+Filename: enigma2-plugin-drivers-extrahw-cardreader_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-extrahw-cardreader.bb
+Description: Collection of card reader drivers
+OE: enigma2-plugin-drivers-extrahw-cardreader
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-extrahw-keyboard
+Version: 1.0-r0
+Recommends: kernel-module-hid, kernel-module-hid-a4tech, kernel-module-hid-belkin, kernel-module-hid-ezkey, kernel-module-hid-generic, kernel-module-hid-logitech, kernel-module-hid-microsoft, kernel-module-usbhid
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 31573863f3964557fc28d8fadb3f8552
+SHA256sum: c4f8a3e871fc269b9abe3866326a037825e7abff7672edd80e99fa53bb4198ac
+Size: 596
+Filename: enigma2-plugin-drivers-extrahw-keyboard_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-extrahw-keyboard.bb
+Description: Collection of keyboard drivers
+OE: enigma2-plugin-drivers-extrahw-keyboard
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-asix
+Version: 1.0-r0
+Recommends: kernel-module-asix, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: becdc3304383592e2e153eb01bea1d5e
+SHA256sum: 0a7a4cfa3e0cfa5e33131713837f6a1c1884fb496ea60ad7cf63202cdb762241
+Size: 578
+Filename: enigma2-plugin-drivers-network-usb-asix_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-asix.bb
+Description: ASIX AX8817X based USB 2.0 Ethernet Devices
+OE: enigma2-plugin-drivers-network-usb-asix
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-ath9k-htc
+Version: 1.0-r0
+Recommends: firmware-htc7010, firmware-htc9271, kernel-module-ath9k-htc
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 3290a258d2ee3ba15e217e82b0cd24e7
+SHA256sum: 1823079c9fd11c27793dac5689d585b89b7a08154c56ecd88631eee0f9c09e4e
+Size: 594
+Filename: enigma2-plugin-drivers-network-usb-ath9k-htc_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-ath9k-htc.bb
+Description: WiFi devices for for Atheros AR9001 and AR9002 devices.
+OE: enigma2-plugin-drivers-network-usb-ath9k-htc
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-carl9170
+Version: 1.0-r0
+Recommends: firmware-carl9170, kernel-module-carl9170
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 3474caa71fbb383991079622b7e353ae
+SHA256sum: 852317c7a676c3950385dcd8bebd4b6d0f6f1bbef133cd29c7cf8ba812f461fe
+Size: 572
+Filename: enigma2-plugin-drivers-network-usb-carl9170_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-carl9170.bb
+Description: WiFi devices for Atheros AR9170 devices.
+OE: enigma2-plugin-drivers-network-usb-carl9170
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-lan78xx
+Version: 1.0-r0
+Recommends: kernel-module-lan78xx, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: af5c69fe7bc3c1d5f45560d09627d1f9
+SHA256sum: 7b86fb3b70051abeaf250aa9bbc9c70d3af0d5f8d854bfba8b63c26a3c0e4d3b
+Size: 592
+Filename: enigma2-plugin-drivers-network-usb-lan78xx_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-lan78xx.bb
+Description: Microchip LAN78XX based USB 2/3 10/100/1000 Ethernet adapters
+OE: enigma2-plugin-drivers-network-usb-lan78xx
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-r8188eu
+Version: 1.0-r0
+Recommends: firmware-rtl8188eu, kernel-module-r8188eu
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 47927265b9fb54d71a93c616c79aeebf
+SHA256sum: 09f86dc3d561cf6468668e14de95969a20f2177a1d32664c4497efc1df8f4d73
+Size: 606
+Filename: enigma2-plugin-drivers-network-usb-r8188eu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-r8188eu.bb
+Description: Single-Chip IEEE 802.11b/g/n 2T2R WLAN Controller with USB 2.0 Interface
+OE: enigma2-plugin-drivers-network-usb-r8188eu
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rt2500
+Version: 1.0-r0
+Recommends: kernel-module-rt2500usb
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 604df7cc21afef99e12da6f1756ce89a
+SHA256sum: 047834be4a50253c7505ef6882dc790b578893874d7141cebb32907ffbd33559
+Size: 570
+Filename: enigma2-plugin-drivers-network-usb-rt2500_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rt2500.bb
+Description: WiFi devices for Ralink RT2500USB/RT2571 devices.
+OE: enigma2-plugin-drivers-network-usb-rt2500
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rt2800
+Version: 1.0-r0
+Recommends: firmware-rt2870, kernel-module-rt2800usb
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 874b48ffedeb1fd5c511168abf1ceb26
+SHA256sum: a0e7dc73a391fb855091468202346d0a50227caf10a1b210ea4af3eb803b5a29
+Size: 588
+Filename: enigma2-plugin-drivers-network-usb-rt2800_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rt2800.bb
+Description: WiFi devices based on Ralink 802.11n USB chipsets.
+OE: enigma2-plugin-drivers-network-usb-rt2800
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rt8723bs
+Version: 1.0-r2
+Recommends: rt8723bs
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 495b015e95e2938058439de95800162c
+SHA256sum: 29006853783c92f39320d52870f69b40a8bc7108a436d37e287e44c079ea910f
+Size: 556
+Filename: enigma2-plugin-drivers-network-usb-rt8723bs_1.0-r2_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rt8723bs.bb
+Description: WiFi devices for Realtek 8723bs chipsets.
+OE: enigma2-plugin-drivers-network-usb-rt8723bs
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8152
+Version: 1.0-r0
+Recommends: kernel-module-r8152, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 747c98d26f94a0bb28cf7a7b2b6ad436
+SHA256sum: 9e50993b668c5757065b1a4633b4a1b9bb9d4443ae0ff3fed3402de49eed6867
+Size: 590
+Filename: enigma2-plugin-drivers-network-usb-rtl8152_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8152.bb
+Description: Realtek RTL8152/RTL8153 USB 3.0/2.0 Gigabit Ethernet Network Adapter
+OE: enigma2-plugin-drivers-network-usb-rtl8152
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8156
+Version: 1.0-r0
+Recommends: kernel-module-r8156, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: e65aa40f309229b597808fa47fbb24f6
+SHA256sum: 930e611c67e16a8d93a3567315b06004cfc4050a19e3bbd88110b1c79269fe18
+Size: 604
+Filename: enigma2-plugin-drivers-network-usb-rtl8156_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8156.bb
+Description: Realtek RTL8152/RTL8153/RTL8156 USB 3.0 10/100/1GB/2.5GB Ethernet Network Adapter
+OE: enigma2-plugin-drivers-network-usb-rtl8156
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8187
+Version: 1.0-r0
+Recommends: kernel-module-rtl8187
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: a1b1db4a401b9a23ba1994cc157ee314
+SHA256sum: 4fcde24accc2e2ecbef66d22574f2fbe74837746bebe9054745977809a94c286
+Size: 570
+Filename: enigma2-plugin-drivers-network-usb-rtl8187_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8187.bb
+Description: WiFi devices for Realtek 802.11a/bg chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8187
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8188fu
+Version: 1.0-r1
+Recommends: firmware-rt8188fu, rt8188fu
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 3f22d7939ad6ebc440e1763d0546e846
+SHA256sum: d09ea9a77aa944b4ec7562788e2b44a8d401f33a0199d94cd44bc977ae73649f
+Size: 570
+Filename: enigma2-plugin-drivers-network-usb-rtl8188fu_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8188fu.bb
+Description: WiFi devices for Realtek 8188fu chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8188fu
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8192ce
+Version: 1.0-r2
+Recommends: firmware-rtl8192cu, firmware-rtl8192cufw, firmware-rtl8712u, kernel-module-rtl8192ce
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: e6d2fb822564f7d187fd43a2645e65d3
+SHA256sum: f2f794fb5fd232b97aa27fdb5450a712dd9c5677f0bf4e41bad157625ee7b119
+Size: 614
+Filename: enigma2-plugin-drivers-network-usb-rtl8192ce_1.0-r2_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8192ce.bb
+Description: Single-Chip IEEE 802.11b/g/n 2T2R WLAN Controller with PCIe Interface
+OE: enigma2-plugin-drivers-network-usb-rtl8192ce
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8192fu
+Version: 1.0-r0
+Recommends: rtl8192fu
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 8f57f03ad56a5448ad4d2e619ea83d4e
+SHA256sum: 8455ffa99352b4775285e5b14312a3bb6e6ea16328a1b8211b0841d5115ec306
+Size: 558
+Filename: enigma2-plugin-drivers-network-usb-rtl8192fu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8192fu.bb
+Description: WiFi devices for Realtek 8192FU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8192fu
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8812au
+Version: 1.0-r1
+Recommends: rtl8821au, rtl88xxau
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 85a48838ecfae62ed5e05d1fe1472af2
+SHA256sum: 8cd24de1cdd3bf15e8c4585c53531376f8ac11b8219418028e8d274a2ee37186
+Size: 574
+Filename: enigma2-plugin-drivers-network-usb-rtl8812au_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8812au.bb
+Description: WiFi devices for Realtek 8812AU/8821AU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8812au
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8814au
+Version: 1.0-r0
+Recommends: rt8814au
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: ead6a1d1cb6c32d6bbff3b97eb190c8a
+SHA256sum: 7bf14a611973c9b8f889ae510005d195a0141e1be36930fec0727cdaf695316b
+Size: 558
+Filename: enigma2-plugin-drivers-network-usb-rtl8814au_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8814au.bb
+Description: WiFi devices for Realtek 8814AU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8814au
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8821au
+Version: 1.0-r0
+Recommends: rtl8821au
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 182423acd0ff156dc216ee31fafcef35
+SHA256sum: 256b4a12fb0623d5e718a603777643c63bb1cf026e8e31f884d0ea8f51404d7d
+Size: 566
+Filename: enigma2-plugin-drivers-network-usb-rtl8821au_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8821au.bb
+Description: WiFi devices for Realtek 8811AU and 8821AU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8821au
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8822bu
+Version: 1.0-r2
+Recommends: firmware-rtl8192eu, rtl88x2bu
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 96b111f48af37b4a14932d07182d084b
+SHA256sum: d40b6774e792cc69ea4242790256add160e6f78f3990cea7156ce26373126e4e
+Size: 576
+Filename: enigma2-plugin-drivers-network-usb-rtl8822bu_1.0-r2_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8822bu.bb
+Description: WiFi devices for Realtek 88x2BU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8822bu
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8852bu
+Version: 1.0-r0
+Recommends: rtl8852bu
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 10e7bab88058c2adb40638cac981826f
+SHA256sum: abb0ad2776c8d81a8bb81e9893b795cfa0edb4d573176bcd25a1bbb66d0649dd
+Size: 564
+Filename: enigma2-plugin-drivers-network-usb-rtl8852bu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8852bu.bb
+Description: WiFi devices for Realtek 8832BU/8852BU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8852bu
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8852cu
+Version: 1.0-r0
+Recommends: rtl8852cu
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: a1e7009a2ae15c79fb9621d28a4fffae
+SHA256sum: 337f48b4d55a608914bf064d9aff2ff31d6e4c9fe0375d22391506bc358fd855
+Size: 558
+Filename: enigma2-plugin-drivers-network-usb-rtl8852cu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8852cu.bb
+Description: WiFi devices for Realtek 8852CU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8852cu
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-smsc75xx
+Version: 1.0-r0
+Recommends: kernel-module-smsc75xx, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 3ed702f5d6d133d4552f53eef339327c
+SHA256sum: d947a57cf361d6003e0b5587c3538dbd9089bb9f1a4f7fe9635c07937d1b181d
+Size: 580
+Filename: enigma2-plugin-drivers-network-usb-smsc75xx_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-smsc75xx.bb
+Description: SMSC75XX USB 2.0 Gigabit Ethernet Devices
+OE: enigma2-plugin-drivers-network-usb-smsc75xx
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-zd1211rw
+Version: 1.0-r0
+Recommends: firmware-zd1211, kernel-module-zd1211rw
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 25f2a1514f2888d98940345e3a33cad6
+SHA256sum: cdf6944242106fb92be03c719b2db8414dd13f75f537d09a985f1ddeeef7cd8a
+Size: 588
+Filename: enigma2-plugin-drivers-network-usb-zd1211rw_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-zd1211rw.bb
+Description: Driver for ZyDAS ZD1211, ZyDAS ZD1211B, Atheros AR5007UG
+OE: enigma2-plugin-drivers-network-usb-zd1211rw
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-s2-dvb-usb-s960
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-ds3000, firmware-dvb-fe-ds3xxx, kernel-module-dvb-usb-dvbsky, kernel-module-ts2020
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 2575483053a02242ae4729da66afceaf
+SHA256sum: c25c56ad7c9d25351f3e142638246ff303f994542a4fe2cddd89414d54ce7409
+Size: 594
+Filename: enigma2-plugin-drivers-s2-dvb-usb-s960_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-s2-dvb-usb-s960.bb
+Description: OPTI-Combo DVB-T2/C USB Stick
+OE: enigma2-plugin-drivers-s2-dvb-usb-s960
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-bouquetcleanup
+Version: 1.0+git6+7fa71da0+7fa71da598-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: 51520c682951df2e9269eda3771cc484
+SHA256sum: 8c615b4a4cde7f1f6781155bc2ea4ef15fb0946f6cac1f8007b6e790ac230630
+Size: 11092
+Filename: enigma2-plugin-extensions-bouquetcleanup_1.0+git6+7fa71da0+7fa71da598-r0_all.ipk
+Source: enigma2-plugin-extensions-bouquetcleanup.bb
+Description: enigma2-plugin-extensions-bouquetcleanup version 1.0+git-r0
+OE: enigma2-plugin-extensions-bouquetcleanup
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-bouquetmakerxtream
+Version: 1.83-20261211-git235+5d67c390+5d67c39e3b-r6
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 8aa47cc37eb90ee4ff40a57ba927a3c5
+SHA256sum: 552c6b84c7b85c2a4efa2c28952988ee3a7b2d42ceb5d90174714333326a3765
+Size: 4231782
+Filename: enigma2-plugin-extensions-bouquetmakerxtream_1.83-20261211-git235+5d67c390+5d67c39e3b-r6_all.ipk
+Source: enigma2-plugin-extensions-bouquetmakerxtream.bb
+Description: IPTV bouquet maker
+OE: enigma2-plugin-extensions-bouquetmakerxtream
+HomePage: https://github.com/kiddac/Bouquet_Maker_Xtream
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-e2embyclient
+Version: 1.0+git172+7310dd70+7310dd7c8c-r0
+Depends: python3-core, python3-pillow, python3-requests, python3-yt-dlp
+Section: base
+Architecture: all
+Maintainer: DimitarCC
+MD5Sum: 765c50ab92178dd7b143d95b317073da
+SHA256sum: 824d925984c0b31584fc04974d22ec15458cacbb3db8671754ded09e3eddc9d0
+Size: 325646
+Filename: enigma2-plugin-extensions-e2embyclient_1.0+git172+7310dd70+7310dd7c8c-r0_all.ipk
+Source: enigma2-plugin-extensions-e2embyclient.bb
+Description: enigma2-plugin-extensions-e2embyclient version 1.0+git-r0
+OE: enigma2-plugin-extensions-e2embyclient
+HomePage: https://github.com/DimitarCC/e2-emby-client
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-extensions-e2piconizer
+Version: 1.29-20260720-git65+bcbdb6e0+bcbdb6ede5-r0
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 57791329f2c407b2afbcfdb294f3503b
+SHA256sum: 9087eca28b7ed6df3546f5eface85ba3b0d9c20a801482197ee129cda8df0f8b
+Size: 1976780
+Filename: enigma2-plugin-extensions-e2piconizer_1.29-20260720-git65+bcbdb6e0+bcbdb6ede5-r0_all.ipk
+Source: enigma2-plugin-extensions-e2piconizer.bb
+Description: enigma2-plugin-extensions-e2piconizer version git-r0
+OE: enigma2-plugin-extensions-e2piconizer
+HomePage: https://github.com/kiddac/E2_Piconizer
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-enigmawelt
+Version: 1.5.0-git121+9f073310+9f0733197f-r0
+Section: base
+Architecture: all
+Maintainer: enigmawelt jbleyel CommanderData2338
+MD5Sum: f8439cf65477201a19136fdd8f072b0f
+SHA256sum: d5a4744a856780b65c98e808957c02a8891e9ede8f5a8612f2ee827f71d87aa9
+Size: 349032
+Filename: enigma2-plugin-extensions-enigmawelt_1.5.0-git121+9f073310+9f0733197f-r0_all.ipk
+Source: enigma2-plugin-extensions-enigmawelt.bb
+Description: The biggest DreamOS/Enigma2 Video Blog
+OE: enigma2-plugin-extensions-enigmawelt
+HomePage: https://enigmawelt.de
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-estalker
+Version: 1.55-20261024-git72+f5bc2040+f5bc204b9e-r0
+Depends: enigma2-plugin-systemplugins-serviceapp, gstplayer, gstplayer2, python3-multiprocessing, python3-pillow, python3-requests
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 6c6b9be6d51a72929d25f24ab1a3d71b
+SHA256sum: 64ba29ed329ff922e3e0873225869fc7351c9853ca8388d666198e53f7d1dd38
+Size: 3401720
+Filename: enigma2-plugin-extensions-estalker_1.55-20261024-git72+f5bc2040+f5bc204b9e-r0_all.ipk
+Source: enigma2-plugin-extensions-estalker.bb
+Description: IPTV Ministra stalker player by KiddaC
+OE: enigma2-plugin-extensions-estalker
+HomePage: https://www.linuxsat-support.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-jediepgxtream
+Version: 2.15-20251011-git25+7cf0d7d0+7cf0d7db6c-r3
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 1648d6432e06327a8fdd5af22d27bc18
+SHA256sum: 4a3f753e9c845548a12bc1863eee8cc432328160e65658581f2bbc3678be8775
+Size: 271398
+Filename: enigma2-plugin-extensions-jediepgxtream_2.15-20251011-git25+7cf0d7d0+7cf0d7db6c-r3_all.ipk
+Source: enigma2-plugin-extensions-jediepgxtream.bb
+Description: enigma2-plugin-extensions-jediepgxtream version git-r3
+OE: enigma2-plugin-extensions-jediepgxtream
+HomePage: https://github.com/kiddac/Jedi-EPG-XStream
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-lamedbmerger
+Version: 1.0+git7+16be3870+16be387903-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: 13c42e2a5af173aac5cd344d4ebb4f7e
+SHA256sum: 612b9d91f33a04183cc3e4f7807f3dc4ee79d0b19f5287ddf0f8f17841754c2d
+Size: 14728
+Filename: enigma2-plugin-extensions-lamedbmerger_1.0+git7+16be3870+16be387903-r0_all.ipk
+Source: enigma2-plugin-extensions-lamedbmerger.bb
+Description: enigma2-plugin-extensions-lamedbmerger version 1.0+git-r0
+OE: enigma2-plugin-extensions-lamedbmerger
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-pluto
+Version: 1.0+git123+44da6540+44da654055-r0
+Depends: python3-core, python3-requests
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 0ae76fe5d41b4ee66401848c4eadd099
+SHA256sum: 4d120b46ff1009ccc9889d93a22d2a761efb0bbaf1d26e51a1543962f7400f9a
+Size: 168672
+Filename: enigma2-plugin-extensions-pluto_1.0+git123+44da6540+44da654055-r0_all.ipk
+Source: enigma2-plugin-extensions-pluto.bb
+Description: enigma2-plugin-extensions-pluto version 1.0+git-r0
+OE: enigma2-plugin-extensions-pluto
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-only
+Priority: optional
+
+Package: enigma2-plugin-extensions-serienrecorder
+Version: 4.8.0-git611+1067f660+1067f66c25-r0
+Depends: python3-email, python3-json, python3-sqlite3, python3-xmlrpc
+Section: extra
+Architecture: all
+Maintainer: einfall & w22754 & egn & MacDisein
+MD5Sum: 49fa0900ea78ecb396b4d3428804b6f8
+SHA256sum: 6d92ffe53ce12de5386ce08d12e58ccbb0f5cca3921b319063c81747d9d9166b
+Size: 843798
+Filename: enigma2-plugin-extensions-serienrecorder_4.8.0-git611+1067f660+1067f66c25-r0_all.ipk
+Source: enigma2-plugin-extensions-serienrecorder.bb
+Description: Erstellt automatisiert Timer fuer deine Lieblings-Serien - nie mehr eine Folge verpassen!
+OE: enigma2-plugin-extensions-serienrecorder
+HomePage: http://www.serienserver.de
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-xstreamity
+Version: 5.76-20261208-git650+987bfec0+987bfecf19-r1
+Depends: python3-multiprocessing, python3-pillow, python3-requests
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 89b47ea8134b758ab506077143410b14
+SHA256sum: e66b1debf4bf112bc5dd713342ca4f7b70f54c300bab0fed80a368fafc61bd6b
+Size: 8850864
+Filename: enigma2-plugin-extensions-xstreamity_5.76-20261208-git650+987bfec0+987bfecf19-r1_all.ipk
+Source: enigma2-plugin-extensions-xstreamity.bb
+Description: IPTV Xtream Codes playlists player by KiddaC
+OE: enigma2-plugin-extensions-xstreamity
+HomePage: https://www.linuxsat-support.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-picons-tv-australia
+Version: 3.0+git500+cee51200+cee512043a-r1
+Section: base
+Architecture: all
+Maintainer: Beyonwiz
+MD5Sum: 022d1f2d1bea6ef0a47a25ff15e4d196
+SHA256sum: 549bc3778030c40cbce0d3b9ccc68e9f28f8e44644bf0154df8e8d88016e23b6
+Size: 507398
+Filename: enigma2-plugin-picons-tv-australia_3.0+git500+cee51200+cee512043a-r1_all.ipk
+Source: enigma2-plugin-picons-tv-australia.bb
+Description: Australia Picons
+OE: enigma2-plugin-picons-tv-australia
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: required
+
+Package: enigma2-plugin-settings-defaultsat
+Version: 8.0+git137+6b809e40+6b809e4e4d-r0
+Section: base
+Architecture: all
+Maintainer: openATV Team
+MD5Sum: cf39eda10f25ebca62cc6e9baab69b49
+SHA256sum: 99bd46471e30aeb014b40921dc30b819b178b92670a54acd57d32381a003b367
+Size: 48252
+Filename: enigma2-plugin-settings-defaultsat_8.0+git137+6b809e40+6b809e4e4d-r0_all.ipk
+Source: enigma2-plugin-settings-defaultsat.bb
+Description: openATV default SAT Settings Archiv
+OE: enigma2-plugin-settings-defaultsat
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-plex-experience
+Version: 8.0+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 75b6dece296d0c063d479bf14c129e01
+SHA256sum: 3411ae9df98226df9571dc8df0764703020031897958e724441fcc189089ba0f
+Size: 10470004
+Filename: enigma2-plugin-skinpacks-dreamplex-plex-experience_8.0+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-blue
+Version: 8.0+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: af0de3b2fddb1c441650b742ef7dccaf
+SHA256sum: 56b5ee4eb3d94986c094ac4b1554689ded293edf8abc770930ea454576258402
+Size: 456554
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-blue_8.0+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-green
+Version: 8.0+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 9438a9040cb0d307f5c265a37f22f22c
+SHA256sum: 3a984a110defdcf1c476f46611992e7ef5f77aa6af4e62a18f94da7d43f8b2ad
+Size: 456564
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-green_8.0+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-purple
+Version: 8.0+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: cba7f37627f8632afee9a047713cfe66
+SHA256sum: a3440feb8251e1c8212ac49a9f339e08b0a0a3adcbd034e3c47191e5bb302522
+Size: 456946
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-purple_8.0+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-red
+Version: 8.0+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 12f9402ed04e3e4dcd8d975f68ff9ef3
+SHA256sum: f10d94c9619b09f0f0e8a3e9f297d7cc2aa02c342b8e0c76582da892930bae2a
+Size: 455852
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-red_8.0+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-kravenhd
+Version: 7.9.30+git29+9407e380+9407e3807f-r0
+Depends: enigma2-plugin-systemplugins-mphelp, python3-lxml, python3-pillow, python3-requests
+Provides: enigma2-plugin-skins-kravenfhd, enigma2-plugin-skins-kravenvb
+Replaces: enigma2-plugin-skins-kravenfhd, enigma2-plugin-skins-kravenvb
+Conflicts: enigma2-plugin-skins-kravenfhd, enigma2-plugin-skins-kravenvb
+Section: base
+Architecture: all
+Maintainer: Team Kraven
+MD5Sum: 426bdd4b8d0911d9499dd0308b755b14
+SHA256sum: 4a78804037b4ecbe83896f19fc903b92623cf4822c2a70a883a761506ebd2cf3
+Size: 3906164
+Filename: enigma2-plugin-skins-kravenhd_7.9.30+git29+9407e380+9407e3807f-r0_all.ipk
+Source: enigma2-plugin-skins-kravenhd.bb
+Description: KravenHD Skin for Enigma2 by Team Kraven
+OE: enigma2-plugin-skins-kravenhd
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-pax-v2
+Version: 8.0+git91+c8fecbb0+c8fecbb6eb-r1
+Depends: python3-lxml, python3-requests
+Section: base
+Architecture: all
+Maintainer: teamblue
+MD5Sum: 70d2f970446c6a797a9ead0676ddbab3
+SHA256sum: 05d1185e9aa30a15d53d9c90750a0126539c5997f996603e2034fa73d5111f96
+Size: 2289286
+Filename: enigma2-plugin-skins-pax-v2_8.0+git91+c8fecbb0+c8fecbb6eb-r1_all.ipk
+Source: enigma2-plugin-skins-pax-v2.bb
+Description: GigaBlue Enigma2 Skin PAX V2
+OE: enigma2-plugin-skins-pax-v2
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: required
+
+Package: enigma2-plugin-skins-pax
+Version: 8.0+git91+c8fecbb0+c8fecbb6eb-r4
+Section: base
+Architecture: all
+Maintainer: teamblue
+MD5Sum: 6cecc01dda94a3cad7f91d89434501af
+SHA256sum: d0eeb255824fa4e128219bb9c1acbbecf7127d2908ed16c59fa2a8880dc6ac07
+Size: 2288672
+Filename: enigma2-plugin-skins-pax_8.0+git91+c8fecbb0+c8fecbb6eb-r4_all.ipk
+Source: enigma2-plugin-skins-pax.bb
+Description: GigaBlue Enigma2 Skin PAX
+OE: enigma2-plugin-skins-pax
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: required
+
+Package: enigma2-plugin-skins-pli-hd-fullnight
+Version: 0.1+git109+99adc650+99adc658e4-r0
+Section: base
+Architecture: all
+Maintainer: littlesat
+MD5Sum: d9d2e384e026a39c84d22a0b11109583
+SHA256sum: 48122b48da437d4504e32944f9c7ee7438aaf0dd7ba8e75ef5a571511f42d411
+Size: 145936
+Filename: enigma2-plugin-skins-pli-hd-fullnight_0.1+git109+99adc650+99adc658e4-r0_all.ipk
+Source: enigma2-plugin-skins-pli-hd-fullnight.bb
+Description: PLi HD FullNight skin
+OE: enigma2-plugin-skins-pli-hd-fullnight
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-pli-hd
+Version: 0.1+git2357+220a1dc0+220a1dca09-r0
+Section: base
+Architecture: all
+Maintainer: littlesat
+MD5Sum: e478b89e005a09e05dd9800661bb0b7d
+SHA256sum: c9450af5c1e0c8a561aa13307223d037454fecfea77971e5c17d689961d5a6c4
+Size: 459846
+Filename: enigma2-plugin-skins-pli-hd_0.1+git2357+220a1dc0+220a1dca09-r0_all.ipk
+Source: enigma2-plugin-skins-pli-hd.bb
+Description: PLi HD skin
+OE: enigma2-plugin-skins-pli-hd
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-teambluehd
+Version: 8.0+git19+7456bc40+7456bc41bb-r1
+Section: base
+Architecture: all
+Maintainer: oerlgrey
+MD5Sum: 6434c30e79f883c3b136f8c496fa0a14
+SHA256sum: 0cf081d7a27749e9e14f75b6e947a61055ee8c8dc207b27dc0cb0652efd15d2c
+Size: 1029614
+Filename: enigma2-plugin-skins-teambluehd_8.0+git19+7456bc40+7456bc41bb-r1_all.ipk
+Source: enigma2-plugin-skins-teambluehd.bb
+Description: GigaBlueHD Enigma2 Skin
+OE: enigma2-plugin-skins-teambluehd
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: required
+
+Package: enigma2-plugin-systemplugins-m3uiptv
+Version: 1.0+git528+4f19f260+4f19f265bd-r0
+Depends: python3-multiprocessing, python3-requests, python3-zoneinfo
+Section: base
+Architecture: all
+Maintainer: DimitarCC
+MD5Sum: 397fabe04af0ad3d06e0bc5b55ed8b30
+SHA256sum: 85821481d5efdc499006ad2d0db61e011d09ecb70a252135846df47cae313b62
+Size: 298330
+Filename: enigma2-plugin-systemplugins-m3uiptv_1.0+git528+4f19f260+4f19f265bd-r0_all.ipk
+Source: enigma2-plugin-systemplugins-m3uiptv.bb
+Description: enigma2-plugin-systemplugins-m3uiptv version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-m3uiptv
+HomePage: https://github.com/DimitarCC
+License: GPL-3.0-only
+Priority: optional
+
+Package: epgimport-sources
+Version: 20260415-git12+4eaaa700+4eaaa70fca-r0
+Provides: epgimport-rytec
+Replaces: epgimport-rytec
+Conflicts: epgimport-rytec
+Section: base
+Architecture: all
+Maintainer: oe-alliance
+MD5Sum: a63bc46b41285852ed8754e7763706a2
+SHA256sum: 5a152bb561469f71b79ba37219e788fb08f4ffa0c32443d014d129b11907dc0b
+Size: 4228
+Filename: epgimport-sources_20260415-git12+4eaaa700+4eaaa70fca-r0_all.ipk
+Source: epgimport-sources.bb
+Description: enigma2 sources and channels for the EPG importer
+OE: epgimport-sources
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: extrahw-drivers-meta
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 575eda19199834f0aca3ce842457b60e
+SHA256sum: bb37d5055ac5ef147e8a795516a00d0377e0d7d6818323cc818f62184b144fe2
+Size: 518
+Filename: extrahw-drivers-meta_1.0-r0_all.ipk
+Source: extrahw-drivers-meta.bb
+Description: meta file for extra hardware drivers
+OE: extrahw-drivers-meta
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: firmware-as102-data1-st
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: aa1d565f3828756c62a88c6faf659203
+SHA256sum: 4e117971e2e5d0c7b926e9ec03a7f5b6de3109c6749c685c506c4387041d5e65
+Size: 37666
+Filename: firmware-as102-data1-st_1.0-r0_all.ipk
+Source: firmware-as102-data1-st.bb
+Description: Firmware for as102_data1_st
+OE: firmware-as102-data1-st
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-as102-data2-st
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: ca4127a5eb671606013922117d3c2a5f
+SHA256sum: 6f9ed664a6d9c9d3174c0089d76e0f6c985b578779bb8a301ea0206e53360f23
+Size: 25882
+Filename: firmware-as102-data2-st_1.0-r0_all.ipk
+Source: firmware-as102-data2-st.bb
+Description: Firmware for as102_data2_st
+OE: firmware-as102-data2-st
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-avl6882
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 8fea5ba388c1439a4be6a5851d052db2
+SHA256sum: 5c4702ef4c727d4a51bdd097728679f1bc20310d5e06a76d104fdac1741dfae4
+Size: 76322
+Filename: firmware-avl6882_1.0-r0_all.ipk
+Source: firmware-avl6882.bb
+Description: Firmware files for avl6882
+OE: firmware-avl6882
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-carl9170
+Version: 1.9.5-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 509eb36924115f62c09a39a6c7042d98
+SHA256sum: 40d6af041a65c2cd8501ef7e6e00157f584b3794aaa97982bb12fd776efc88e7
+Size: 10488
+Filename: firmware-carl9170_1.9.5-r0_all.ipk
+Source: firmware-carl9170_1.9.5.bb
+Description: Firmware for CARL9170
+OE: firmware-carl9170
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-cx231xx
+Version: 1.0-r1
+Provides: firmware-tbs-cx231xx
+Replaces: firmware-tbs-cx231xx
+Conflicts: firmware-tbs-cx231xx
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 8d124b2dff246de946d6397665e996f9
+SHA256sum: 9da8ffa3e626456dd85fef95fc3ff458a179cd81dc94bc5aa6eeb39bbd8431ad
+Size: 9628
+Filename: firmware-cx231xx_1.0-r1_all.ipk
+Source: firmware-cx231xx.bb
+Description: Firmware for cx231xx
+OE: firmware-cx231xx
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-demod-avl62x1
+Version: 1.0.15-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 3016065fa6711fbee317e66d260e211d
+SHA256sum: a3c4db7455e37034ade691f7758e7dea19379ae2a94ca9b9b4da884c772a17fb
+Size: 49540
+Filename: firmware-dvb-demod-avl62x1_1.0.15-r0_all.ipk
+Source: tbs5927se-firmwares_1.0.15.bb
+Description: USB controller and demodulator firmware for the TBS5927SE
+OE: tbs5927se-firmwares
+HomePage: https://www.tbsdtv.com/download/index.html?id=218&path=4
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-demod-m88rs6060
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 91bf0c14c51267fdb2e73a0d7365498a
+SHA256sum: 60fcd7016242b8706bbade21e96ea90dbbc8fb08bf10f8646d0cdb68ae4bb9ce
+Size: 7494
+Filename: firmware-dvb-demod-m88rs6060_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-demod-si2183
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: e161a349520ed67eff1bc1d466667958
+SHA256sum: 3b75b7db215df5a9e08676989156fb68e4b4d9d5bc0ace07aa5c9d1763fc7269
+Size: 3012
+Filename: firmware-dvb-demod-si2183_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-af9013
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: d3bef73a29d61ec04a6143ee18a0c7c2
+SHA256sum: 3accce90efbd4aa04273ceb33d55dc7defd33ad6ba4ab0b922d1648e8eb4f9f8
+Size: 7518
+Filename: firmware-dvb-fe-af9013_1.0-r0_all.ipk
+Source: firmware-dvb-fe-af9013.bb
+Description: Firmware for dvb-fe-af9013
+OE: firmware-dvb-fe-af9013
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-ds3000
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: a5b8ffef9a1def0102c37da134f99498
+SHA256sum: 3b448f59512f4d1c152454c0ba83813ad7e6c2682bfffac99f459984b58d1682
+Size: 4566
+Filename: firmware-dvb-fe-ds3000_1.0-r0_all.ipk
+Source: firmware-dvb-fe-ds3000.bb
+Description: Firmware for ds3000 dvb frontend
+OE: firmware-dvb-fe-ds3000
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-ds3xxx
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: a9978bd3f52d34c8beffb58c41cb338f
+SHA256sum: 0da5031bb0ae202540fd0a24c4b601524ebc6ee41b5faf3a700dc77392e90ccd
+Size: 8336
+Filename: firmware-dvb-fe-ds3xxx_1.0-r0_all.ipk
+Source: firmware-dvb-fe-ds3xxx.bb
+Description: Firmware for ds3xxx dvb frontend
+OE: firmware-dvb-fe-ds3xxx
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-si2168
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 67f6379390b95742c2b65ea51da75482
+SHA256sum: dea3c7594627e4f451acb1caedb23bd00736869e9b6fc4b6c70c3f8af0515ac6
+Size: 66902
+Filename: firmware-dvb-fe-si2168_1.0-r0_all.ipk
+Source: firmware-dvb-fe-si2168.bb
+Description: Firmware for si2158
+OE: firmware-dvb-fe-si2168
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-tda10071
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 43b438395a0b99a3b7bbd42a9f13034f
+SHA256sum: 5dcc62b1804b4ff35aca7c8341a494efced1f0961afd71aefeb9bcc0416275fd
+Size: 28336
+Filename: firmware-dvb-fe-tda10071_1.0-r0_all.ipk
+Source: firmware-dvb-fe-tda10071.bb
+Description: Firmware for TDA10071 dvb frontend
+OE: firmware-dvb-fe-tda10071
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-nova-12mhz-b0
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: cb632d628b223f3d8daf26d539c19a1f
+SHA256sum: b388c08fb854076e418f979218de8fb2e4e78479c2e872e399753af5655259ef
+Size: 66358
+Filename: firmware-dvb-nova-12mhz-b0_1.0-r0_all.ipk
+Source: firmware-dvb-nova-12mhz-b0.bb
+Description: Firmware for dvb-nova_12Mhz
+OE: firmware-dvb-nova-12mhz-b0
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-siano
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 216e1113e65cd76b231d9f2667efefcd
+SHA256sum: a951f315c3db38a2e62f612deba1f94aa05c3949b02f583aa9b28be3da2647fd
+Size: 101882
+Filename: firmware-dvb-siano_1.0-r0_all.ipk
+Source: firmware-dvb-siano.bb
+Description: Firmware for Siano USB DVB
+OE: firmware-dvb-siano
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-af9015
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 245511fe3a724900a3e0994bf97f1a11
+SHA256sum: 55ae2a429f0604ec12df51c64dab9fd007af2018f51910095a5b4b34c4fd7eef
+Size: 9050
+Filename: firmware-dvb-usb-af9015_1.0-r0_all.ipk
+Source: firmware-dvb-usb-af9015.bb
+Description: Firmware for dvb-usb-af9015
+OE: firmware-dvb-usb-af9015
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-af9035-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: c81a45f119ff6d9a1bd3d9d89d9cccc2
+SHA256sum: d5df96ba9df3687678405ff1a3bb65d0d19b7d8beee998a9ff454a0e54e8bfa8
+Size: 25510
+Filename: firmware-dvb-usb-af9035-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-af9035-01.bb
+Description: Firmware for dvb-usb-af9035-01
+OE: firmware-dvb-usb-af9035-01
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-af9035-02
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: cca3dfd0fdefa893bad87c48e23ad08a
+SHA256sum: 2d45b39ddae84d1383761f35e7bdbefeee1a94619fb2f008907bb495a2a1c254
+Size: 25382
+Filename: firmware-dvb-usb-af9035-02_1.0-r0_all.ipk
+Source: firmware-dvb-usb-af9035-02.bb
+Description: Firmware for dvb-usb-af9035-02
+OE: firmware-dvb-usb-af9035-02
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dib0700-1.20
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: b4e47fd3ec70806850f9c2d916a1460a
+SHA256sum: f8a78009922a2ccf038584ca5f396b9e215d7697fca0a5ba9a51b7b2d351c16e
+Size: 23742
+Filename: firmware-dvb-usb-dib0700-1.20_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dib0700-1.20.bb
+Description: Firmware for dvb-usb-dib0700-1.20
+OE: firmware-dvb-usb-dib0700-1.20
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dibusb-5.0.0.11
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 55d514cb5bc70d4e12e13ecbb3e36a32
+SHA256sum: 066912eb29d417c2dd4f24855eadfb9b593c0d20a41bec6787e85047d154897e
+Size: 7190
+Filename: firmware-dvb-usb-dibusb-5.0.0.11_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dibusb-5.0.0.11.bb
+Description: Firmware for dvb-usb-dibusb-5.0.0.11
+OE: firmware-dvb-usb-dibusb-5.0.0.11
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dibusb-6.0.0.8
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: b33ee6115385960e5e6bbc89ec6e6873
+SHA256sum: 20dc08e25a1b218f6d311ecf2a985e3de2e5388d48a6703adf62d20d71b79eb0
+Size: 6294
+Filename: firmware-dvb-usb-dibusb-6.0.0.8_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dibusb-6.0.0.8.bb
+Description: Firmware for dvb-usb-dibusb-6.0.0.8
+OE: firmware-dvb-usb-dibusb-6.0.0.8
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dibusb-an2235-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 610d712c4d84880e2110a17946879998
+SHA256sum: 6acf9add3c4c4b6bf204c7e9c4d71f8bbf777dd126e19ac3243812101036aa69
+Size: 6592
+Filename: firmware-dvb-usb-dibusb-an2235-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dibusb-an2235-01.bb
+Description: Firmware for dvb-usb-dibusb-an2235-01
+OE: firmware-dvb-usb-dibusb-an2235-01
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dtt200u-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 0e4e3faa601e13158df24f0fb92d822f
+SHA256sum: 18f9ec72285ecd6e3eb5f27b55add7b1115db9fc274b0ef84da66a8a3b7b2418
+Size: 5788
+Filename: firmware-dvb-usb-dtt200u-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dtt200u-01.bb
+Description: Firmware for dvb-usb-dtt200u-01.fw
+OE: firmware-dvb-usb-dtt200u-01
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-it913x
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: ece07a51ad1ca513da9a92ba59e6be3d
+SHA256sum: bd858996de8320042c2660384f1e0cca42788e91f339f052cb2f4aaeece31312
+Size: 12002
+Filename: firmware-dvb-usb-it913x_1.0-r0_all.ipk
+Source: firmware-dvb-usb-it913x.bb
+Description: Firmware for dvb-usb-it913x
+OE: firmware-dvb-usb-it913x
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-s660
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: a9bc526670fb79240f8b5351d798ae7e
+SHA256sum: 8a47f60503304ef9067420e722a01e42891c07c3476170aae72ad92684df0f09
+Size: 3306
+Filename: firmware-dvb-usb-s660_1.0-r0_all.ipk
+Source: firmware-dvb-usb-s660.bb
+Description: Firmware for DVB USB TeVii S660 adapter
+OE: firmware-dvb-usb-s660
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-siano-sms2200
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 642c3a82448afc857368ef7b10422249
+SHA256sum: 90a3be5eea65c6eef0caa252755ac1d4934695ab225f29481e0fca6e1cd366b0
+Size: 57676
+Filename: firmware-dvb-usb-siano-sms2200_1.0-r0_all.ipk
+Source: firmware-dvb-usb-siano-sms2200.bb
+Description: Firmware for dvb-usb-sms2200 isdbt_rio.inp
+OE: firmware-dvb-usb-siano-sms2200
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5520
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: c5c21801b0dd3faba9614d2d3f262876
+SHA256sum: 3081b52da25b9a8c9f5488507137b0b6cc2a3b1eec50ce9e2d9e335b8cf4e2a1
+Size: 2954
+Filename: firmware-dvb-usb-tbs5520_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5520se
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: f0540352d90ed575d51e40d818787463
+SHA256sum: df4f5ba7081d5d8be07109094099804b0d764a681ca6f2890e2988c9fc0fc643
+Size: 2972
+Filename: firmware-dvb-usb-tbs5520se_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5530
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 2b9fa22fb1ee2bf1e41f92a3c75c7555
+SHA256sum: 3f8dda0451cf132ff4b0ecf2217ce8f9ad55d73b8b8ad95ad7ba1c95461d84f7
+Size: 2976
+Filename: firmware-dvb-usb-tbs5530_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5580
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: c331ad706dcc9697f9a9c060be7dc9eb
+SHA256sum: d5035be54c35d7d254992cc0d616067d52a9666f490a6405e720147e9090901b
+Size: 3742
+Filename: firmware-dvb-usb-tbs5580_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5590
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 2ba5527cfeb6493d588dc25b6212252e
+SHA256sum: 589f9b1b03e39081eca100347476390331f1a54db36e9003abd068d1eb9ea26f
+Size: 2574
+Filename: firmware-dvb-usb-tbs5590_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5881
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: afd344ebcf76a2d294c5b95889b7a668
+SHA256sum: ba94a92bca5405aa6cf9dbd00f59905eb895a60de95757efb457500d3a63bf20
+Size: 3720
+Filename: firmware-dvb-usb-tbs5881_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5925
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: b3d0d9c2923e187d6ca670519a46967f
+SHA256sum: 787b75fb4098f4f6caa066c0ecc664fec95f4236a7f09c9b20fea2d34c63e755
+Size: 3500
+Filename: firmware-dvb-usb-tbs5925_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5927
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: a75a616e597a68af7b0b42282e686184
+SHA256sum: 32a949b310e425069bca521f1fc42659bba533cd8cc73fc97be43d3419c672a8
+Size: 2956
+Filename: firmware-dvb-usb-tbs5927_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5927se
+Version: 1.0.15-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: de293861f71f445b83e74a606345045d
+SHA256sum: aa0da4a1be27c8f2bab0c32255901e6ae641800946c0e6fbb1d2efadc3aafceb
+Size: 3044
+Filename: firmware-dvb-usb-tbs5927se_1.0.15-r0_all.ipk
+Source: tbs5927se-firmwares_1.0.15.bb
+Description: USB controller and demodulator firmware for the TBS5927SE
+OE: tbs5927se-firmwares
+HomePage: https://www.tbsdtv.com/download/index.html?id=218&path=4
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5931
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: f02c35a9e4d9dc3a18e7fa57ebce9105
+SHA256sum: 20317753993468df115eb326e365dac81621bde58715cbb624446cf8119c69f3
+Size: 2974
+Filename: firmware-dvb-usb-tbs5931_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5980
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 40073857e5f5dbc3816fffebf041ec13
+SHA256sum: 902a734feb368b91fc5adf423e390d118e25f5035e63432aab60817a6e1ed1ab
+Size: 3768
+Filename: firmware-dvb-usb-tbs5980_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-02
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 95924a88ff5419535473c1626ea895bd
+SHA256sum: 7edd9fbe9ed6afe54a279b9e3c4400d750b5c7092bfa547f2ff4b22871c17fd2
+Size: 6824
+Filename: firmware-dvb-usb-wt220u-02_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-02.bb
+Description: Firmware for dvb-usb-wt220u-02
+OE: firmware-dvb-usb-wt220u-02
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-fc03
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: eb9caf7465e986927dd17242e1b17744
+SHA256sum: 41dfb33960c452a8eae8e6cb3aa9a64f074545d8a051e07de470ba71aaf4101f
+Size: 9748
+Filename: firmware-dvb-usb-wt220u-fc03_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-fc03.bb
+Description: Firmware for dvb-usb-wt220u-fc03
+OE: firmware-dvb-usb-wt220u-fc03
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-miglia-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: e69b4c559e12776cf7d2d02fe5e0a837
+SHA256sum: 121426a330920e2f0171deae76b3070ab99264625c96e5797f134c53313f9aae
+Size: 8492
+Filename: firmware-dvb-usb-wt220u-miglia-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-miglia-01.bb
+Description: Firmware for dvb-usb-wt220u-miglia-01
+OE: firmware-dvb-usb-wt220u-miglia-01
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-zl0353-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: e2977bf489569d725ac36859983be45d
+SHA256sum: 2707dae7d5b955932be7f04e9bfa4fb97d7c5eceb1bead42073e9fb773977934
+Size: 6878
+Filename: firmware-dvb-usb-wt220u-zl0353-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-zl0353-01.bb
+Description: Firmware for dvb-usb-wt220u-zl0353-01
+OE: firmware-dvb-usb-wt220u-zl0353-01
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-htc7010
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 36d597dc717e358e22cc721bd1ed20c4
+SHA256sum: ac221baa151ffebb9f1fb364b3e8f9b86f6df7240cafac702572bd5c5813ca38
+Size: 35082
+Filename: firmware-htc7010_1.0-r0_all.ipk
+Source: firmware-htc7010.bb
+Description: Firmware for HTC7010
+OE: firmware-htc7010
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-htc9271
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: ae554c37f8048fbea5af460b559e77c9
+SHA256sum: 83cc7f5e39eb1f5e24434ebe611a22000242293e41b723b6c546c719759b29e8
+Size: 30722
+Filename: firmware-htc9271_1.0-r0_all.ipk
+Source: firmware-htc9271.bb
+Description: Firmware for HTC9271
+OE: firmware-htc9271
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-isdbt-nova-12mhz-b0
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 7ede22f4c3302f9123e63ff0bbd3bb5a
+SHA256sum: 500ad168b637dc5f0ad00d47eb7e9bd48094592e918c46465593d29de3bca0f8
+Size: 60194
+Filename: firmware-isdbt-nova-12mhz-b0_1.0-r0_all.ipk
+Source: firmware-isdbt-nova-12mhz-b0.bb
+Description: Firmware for isdbt_nova_12mhz_b0.inp
+OE: firmware-isdbt-nova-12mhz-b0
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-mn8847x
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 4ae0c8e452e65eaecd56ab8cfb6f8fcb
+SHA256sum: a96af88acb654023fac0618063e87c22c35fd4f63663914f1d794e373570f609
+Size: 4026
+Filename: firmware-mn8847x_1.0-r0_all.ipk
+Source: firmware-mn8847x.bb
+Description: Firmware for mn8847x
+OE: firmware-mn8847x
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-mt7601u
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: a5750064c35c0587f16d0a3324c117d7
+SHA256sum: a8846bfa544b4c7c2f81524413536b6458404d76dc9913f591553f7a1398aaca
+Size: 28056
+Filename: firmware-mt7601u_1.0-r0_all.ipk
+Source: firmware-mt7601u.bb
+Description: Firmware for mt7601u
+OE: firmware-mt7601u
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt2870
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 63dff5502f9fbb6b3dae6e5088fc6285
+SHA256sum: 0b232530da190fb5d75ccb3a3089385d80430716f378a8872bdaa15073abefb3
+Size: 3326
+Filename: firmware-rt2870_1.0-r0_all.ipk
+Source: firmware-rt2870.bb
+Description: Firmware for Ralink RT2870
+OE: firmware-rt2870
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt3070
+Version: 1.0-r0
+Depends: firmware-rt2870
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: aef019950bd49073f8b0cef12782d1fb
+SHA256sum: 6fc11af3f746e1864cf3539fde5f856e4ab1b2a98e64a8ac2d059f2f44d37e06
+Size: 3332
+Filename: firmware-rt3070_1.0-r0_all.ipk
+Source: firmware-rt3070.bb
+Description: firmware-rt3070 version 1.0-r0
+OE: firmware-rt3070
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt73
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 92ea5c39054a4aa9c078d11f1d3b0f87
+SHA256sum: 180143e828638d25d4c226b907d5eae5ba625394f955efc90fe0150e4de07a11
+Size: 1830
+Filename: firmware-rt73_1.0-r0_all.ipk
+Source: firmware-rt73.bb
+Description: Firmware for RT73
+OE: firmware-rt73
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt8188fu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: b60fe535865bd258ea73d554af01c75d
+SHA256sum: 1de93faca839c5a671447f924e09a492d8a505887c4a774b453ac3b2886c0db5
+Size: 15570
+Filename: firmware-rt8188fu_1.0-r0_all.ipk
+Source: firmware-rt8188fu.bb
+Description: Firmware for Realtek 8188fu
+OE: firmware-rt8188fu
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8188eu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 848958dda26c351cbae16cb867d07328
+SHA256sum: f2692bbb4c9d9bb72349a49efc621cee58decad35f8df2d4785d2ea69ffc1125
+Size: 9274
+Filename: firmware-rtl8188eu_1.0-r0_all.ipk
+Source: firmware-rtl8188eu.bb
+Description: Firmware for RTL8188EU
+OE: firmware-rtl8188eu
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8192cu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 55d8531660abcf746417bbb6b1aadc50
+SHA256sum: 0db0fb07356bf04d9ad4956001f83d6626570318614269ae6fb3856ebdd4e090
+Size: 8974
+Filename: firmware-rtl8192cu_1.0-r0_all.ipk
+Source: firmware-rtl8192cu.bb
+Description: Firmware for RTL8192CU
+OE: firmware-rtl8192cu
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8192cufw
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 9e404723b892d6596742890afa216ef2
+SHA256sum: 1e34c7013e5eed48cd9f9c9b4558c0873bc8bce51741f9a1aa91302027f13cb9
+Size: 10006
+Filename: firmware-rtl8192cufw_1.0-r0_all.ipk
+Source: firmware-rtl8192cufw.bb
+Description: Firmware for rtl8192cufw_TMSC
+OE: firmware-rtl8192cufw
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8192eu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 6ad79375ef549f8ba01bdf21abcda734
+SHA256sum: ee002dc65b96a29552daff3ded2e7b319759c15f3611843ad4295b969bb34955
+Size: 19498
+Filename: firmware-rtl8192eu_1.0-r0_all.ipk
+Source: firmware-rtl8192eu.bb
+Description: firmware-rtl8192eu version 1.0-r0
+OE: firmware-rtl8192eu
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8712u
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: e726009cd3dbef79a30ac850aa8321dc
+SHA256sum: d9972709811099d6830912d20b48b6f1824f66cd693127d110bd076fb7b90475
+Size: 66220
+Filename: firmware-rtl8712u_1.0-r0_all.ipk
+Source: firmware-rtl8712u.bb
+Description: Firmware for RTL8712U
+OE: firmware-rtl8712u
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8723a
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 54ffcef6a5b2c3dab9531041ecab6e0c
+SHA256sum: 54e3cc288d64a05d18f520d41dfa2218e494ce0a32f0368f623b504e165f515a
+Size: 31422
+Filename: firmware-rtl8723a_1.0-r0_all.ipk
+Source: firmware-rtl8723a.bb
+Description: Firmware for rtl8723a
+OE: firmware-rtl8723a
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-uwe5621
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 3204b1655c079201e12a30ff659fff66
+SHA256sum: f79c6bff035ef3da370ce91161f67fa7fb926099008a85bd43588e038a88044c
+Size: 422816
+Filename: firmware-uwe5621_1.0-r0_all.ipk
+Source: firmware-uwe5621.bb
+Description: Firmware files for uwe5621
+OE: firmware-uwe5621
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc3028-v27
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 593f07ec1ec7cfdfd1176d95952cf3fb
+SHA256sum: d7e816f99fb678bddfde8b528d42993fc6f235992bc734e4583c30cbaf10c1a3
+Size: 15316
+Filename: firmware-xc3028-v27_1.0-r0_all.ipk
+Source: firmware-xc3028-v27.bb
+Description: Firmware for xc3028-v27
+OE: firmware-xc3028-v27
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc3028l-v36
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: abdf59570fa38fe85d4914c55aef23a0
+SHA256sum: 6fc1403d1cc7b3eeace0ef840ae1f9e73c823f395809d992390bb0d75b2b4708
+Size: 17730
+Filename: firmware-xc3028l-v36_1.0-r0_all.ipk
+Source: firmware-xc3028l-v36.bb
+Description: Firmware for xc3028L-v36
+OE: firmware-xc3028l-v36
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc5000
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 8ff9c866aa739a01961ac3b8a92f6166
+SHA256sum: c40e7baaeacb015897aff5e5b519bc08aeacbb5efc5962f96748eb04759e421d
+Size: 10624
+Filename: firmware-xc5000_1.0-r0_all.ipk
+Source: firmware-xc5000.bb
+Description: Firmware for xc5000
+OE: firmware-xc5000
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc5000c
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: edc7984db4c62c54adf4e6f00642484d
+SHA256sum: 9a3123884d08cc78ddda6e53ab6fd81d7d02eb50c5076e9ba82dbe546d062c67
+Size: 13838
+Filename: firmware-xc5000c_1.0-r0_all.ipk
+Source: firmware-xc5000c.bb
+Description: Firmware for xc5000c
+OE: firmware-xc5000c
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-zd1211
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: ae07fc56711ca9f599f00d11147e1b68
+SHA256sum: 4ccb98ba64d4a5cc1cdc895d3b0212e8054b734290daa40f5abf282bc7c4e92f
+Size: 11248
+Filename: firmware-zd1211_1.0-r0_all.ipk
+Source: firmware-zd1211.bb
+Description: Firmware for ZD1211
+OE: firmware-zd1211
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: font-valis-enigma
+Version: 2009.11.12-r0
+Section: base
+Architecture: all
+Maintainer: valis
+MD5Sum: 1c53e28e70b763fca4ef6ed1fc9f42ea
+SHA256sum: c09b9cfb627720fb571c1d429845f0abf0ce1c0d6f15bb5938c7f61ed5b210eb
+Size: 37372
+Filename: font-valis-enigma_2009.11.12-r0_all.ipk
+Source: font-valis-enigma.bb
+Description: font-valis-enigma
+OE: font-valis-enigma
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: gtx-mt7610u-firmware
+Version: 20250708-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 4a0f1beb203787a9bb49ea34ae85d53e
+SHA256sum: 973e6e8e04d0a3c65b01476977e14e0c8f084499e1edcfc7b56fed176e7ba759
+Size: 54108
+Filename: gtx-mt7610u-firmware_20250708-r0_all.ipk
+Source: gtx-mt7610u-firmware_20250708.bb
+Description: Firmware for the GTX MT7610U kernel driver
+OE: gtx-mt7610u-firmware
+HomePage: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/
+License: LicenseRef-Firmware-mediatek
+Priority: optional
+
+Package: iso-codes-locale
+Version: 4.20.1-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: ccfcd51e7bde48748274caf821978597
+SHA256sum: 61a834ec7f21454ba421da3f26af9d9c8f7966b9e3972ae7b71bcfe4440248ca
+Size: 6073624
+Filename: iso-codes-locale_4.20.1-r0_all.ipk
+Source: iso-codes_4.20.1.bb
+Description: ISO language, territory, currency, script codes and their translations
+OE: iso-codes
+HomePage: https://salsa.debian.org/iso-codes-team/iso-codes
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: iso-codes
+Version: 4.20.1-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 6d8e6d0352cc169c2ef144fe0a3a0f7b
+SHA256sum: 31763f23d8389a19487c1b3148d6f133f506f8c187403665077bf6791b338d85
+Size: 368450
+Filename: iso-codes_4.20.1-r0_all.ipk
+Source: iso-codes_4.20.1.bb
+Description: ISO language, territory, currency, script codes and their translations
+OE: iso-codes
+HomePage: https://salsa.debian.org/iso-codes-team/iso-codes
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: linux-firmware-8821cu
+Version: 1.0-r0.1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: c37c3736db119eabf5319f246ec95600
+SHA256sum: cf3855953478915f166ce76b0d027750d170645c1eb981193206017f2839460f
+Size: 19694
+Filename: linux-firmware-8821cu_1.0-r0.1_all.ipk
+Source: linux-firmware-8821cu.bb
+Description: Realtek 8821CU firmware
+OE: linux-firmware-8821cu
+HomePage: https://www.realtek.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: livestreamersrv
+Version: 0.4-r0
+Depends: python3-core, streamlink
+Section: devel/python
+Architecture: all
+Maintainer: SatDreamGR
+MD5Sum: 8ad2c2304f2b344c73b9461967b4bc72
+SHA256sum: f8fe97347e1ca0b17616264a6f986098e886699200993cb496025111131ad63a
+Size: 77076
+Filename: livestreamersrv_0.4-r0_all.ipk
+Source: livestreamersrv_0.4.bb
+Description: livestreamersrv version 0.4-r0
+OE: livestreamersrv
+HomePage: www.satdreamgr.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: netbase
+Version: 1:6.6-r0.3
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: c73ae4a80cf6e67d083c9bfa0debeffc
+SHA256sum: 01459a33fdc0fa56570cae2d7bef02818805906a9f105680db63beb758a3f289
+Size: 10100
+Filename: netbase_6.6-r0.3_all.ipk
+Source: netbase_6.6.bb
+Description: Basic TCP/IP networking support
+OE: netbase
+HomePage: http://packages.debian.org/netbase
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-3rdparty-feed
+Version: 1.0-r0
+Replaces: enigma2-3rdparty-plugins
+Conflicts: enigma2-3rdparty-plugins
+Section: base
+Architecture: all
+Maintainer: oe-alliance team
+MD5Sum: 3cf5d515d19c958c7de0e93ef49a79aa
+SHA256sum: afd4af40f3a0e31262d10b6a6bfa906328d38ec763155d38bd642c04e1f34018
+Size: 768
+Filename: oe-alliance-3rdparty-feed_1.0-r0_all.ipk
+Source: oe-alliance-3rdparty-feed.bb
+Description: oe-alliance 3rdparty feed opkg conf
+OE: oe-alliance-3rdparty-feed
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: required
+
+Package: oe-alliance-picon-feed
+Version: 1.0-r0
+Replaces: openvix-picon-feed-opkg-conf
+Conflicts: openvix-picon-feed-opkg-conf
+Section: base
+Architecture: all
+Maintainer: oe-alliance team
+MD5Sum: 86fc576236da8f436d2897190084ce59
+SHA256sum: 752bdb7ed91027f2c359bb08ef6d8421d0f094b2c7a037346f742b79c49bd8e6
+Size: 752
+Filename: oe-alliance-picon-feed_1.0-r0_all.ipk
+Source: oe-alliance-picon-feed.bb
+Description: oe-alliance picon feed opkg conf
+OE: oe-alliance-picon-feed
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: required
+
+Package: openresolv
+Version: 3.13.2+git474+8998c2e0+8998c2e9f7-r0
+Provides: resolvconf
+Conflicts: resolvconf
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: c4eff53770f3d5cfcd77480d39e8013e
+SHA256sum: a383d61c80b9ff9b701c43b617e4f4e30f7c7e1c16977b798f18ebb0d4901c8f
+Size: 19456
+Filename: openresolv_3.13.2+git474+8998c2e0+8998c2e9f7-r0_all.ipk
+Source: openresolv_git.bb
+Description: management framework for resolv.conf
+OE: openresolv
+HomePage: https://github.com/NetworkConfiguration/openresolv
+License: BSD-2-Clause
+Priority: optional
+
+Package: packagegroup-oea-multimedia
+Version: 1.0-r0
+Depends: ffmpeg, gstreamer1.0-plugin-subsink, gstreamer1.0-plugins-bad-autoconvert, gstreamer1.0-plugins-bad-dash, gstreamer1.0-plugins-bad-faad, gstreamer1.0-plugins-bad-hls, gstreamer1.0-plugins-bad-mpegpsdemux, gstreamer1.0-plugins-bad-mpegtsdemux, gstreamer1.0-plugins-bad-rtmp, gstreamer1.0-plugins-bad-smoothstreaming, gstreamer1.0-plugins-bad-videoparsersbad, gstreamer1.0-plugins-base-alsa, gstreamer1.0-plugins-base-app, gstreamer1.0-plugins-base-audioconvert, gstreamer1.0-plugins-base-audiorate, gstreamer1.0-plugins-base-audioresample, gstreamer1.0-plugins-base-ivorbisdec, gstreamer1.0-plugins-base-ogg, gstreamer1.0-plugins-base-playback, gstreamer1.0-plugins-base-rawparse, gstreamer1.0-plugins-base-subparse, gstreamer1.0-plugins-base-typefindfunctions, gstreamer1.0-plugins-base-videoconvertscale, gstreamer1.0-plugins-base-vorbis, gstreamer1.0-plugins-good-amrnb, gstreamer1.0-plugins-good-amrwbdec, gstreamer1.0-plugins-good-apetag, gstreamer1.0-plugins-good-audioparsers, gstreamer1.0-plugins-good-autodetect, gstreamer1.0-plugins-good-avi, gstreamer1.0-plugins-good-flac, gstreamer1.0-plugins-good-flv, gstreamer1.0-plugins-good-icydemux, gstreamer1.0-plugins-good-id3demux, gstreamer1.0-plugins-good-isomp4, gstreamer1.0-plugins-good-matroska, gstreamer1.0-plugins-good-rtp, gstreamer1.0-plugins-good-rtpmanager, gstreamer1.0-plugins-good-rtsp, gstreamer1.0-plugins-good-soup, gstreamer1.0-plugins-good-udp, gstreamer1.0-plugins-good-wavpack, gstreamer1.0-plugins-good-wavparse, gstreamer1.0-plugins-ugly-asf, gstreamer1.0-plugins-ugly-cdio, gstreamer1.0-plugins-ugly-dvdsub
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: e00b21208266f838341812bc77c04c04
+SHA256sum: e5ac951ccef129c8ed26d20781bda59f252365346b733a70b6a3a148cc809957
+Size: 824
+Filename: packagegroup-oea-multimedia_1.0-r0_all.ipk
+Source: packagegroup-oea-multimedia.bb
+Description: OE-Alliance Multimedia - GStreamer, codecs, and media players
+OE: packagegroup-oea-multimedia
+HomePage: https://images.teamblue.tech
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-network-core
+Version: 1.0-r0
+Depends: avahi-daemon, ca-certificates, iproute2, libcrypto-compat-0.9.7, libcrypto-compat-1.0.0, libxcrypt-compat, llmnrd, packagegroup-oea-network-ssh, vsftpd, wget
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 846a45bf7634aa81ed3d9d9d187f6a1f
+SHA256sum: dc0a05ad3927a2a3430ff0a35f2065caa09f849529a3163b2f4d38902e57d56c
+Size: 606
+Filename: packagegroup-oea-network-core_1.0-r0_all.ipk
+Source: packagegroup-oea-network-core.bb
+Description: OE-Alliance Network Core - basic networking
+OE: packagegroup-oea-network-core
+HomePage: https://images.teamblue.tech
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-network-server
+Version: 1.0-r0
+Depends: packagegroup-base-nfs, packagegroup-base-smbfs-client, packagegroup-base-smbfs-server
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 30a922b724b07213ceb6ad7eeae01665
+SHA256sum: 40d62daf9438b27d03061e38008a5d1e1450331db77e087d27b5118a54564664
+Size: 562
+Filename: packagegroup-oea-network-server_1.0-r0_all.ipk
+Source: packagegroup-oea-network-server.bb
+Description: OE-Alliance Network Server - server services and file sharing
+OE: packagegroup-oea-network-server
+HomePage: https://images.teamblue.tech
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-network-ssh
+Version: 1.0-r0
+Depends: dropbear, openssh-sftp-server
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: acbec2faeca332d6c435039e497d7850
+SHA256sum: 4f330901a2ccb5a3416bb89d94bb283c18594defe676d8dab036671b7f4e8b43
+Size: 584
+Filename: packagegroup-oea-network-ssh_1.0-r0_all.ipk
+Source: packagegroup-oea-network-ssh.bb
+Description: OE-Alliance SSH and SFTP services
+OE: packagegroup-oea-network-ssh
+HomePage: https://images.teamblue.tech
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-python-core
+Version: 1.0-r0
+Depends: python3-compat2, python3-compression, python3-future, python3-numbers, python3-pexpect, python3-pillow, python3-process, python3-puremagic, python3-requests, python3-service-identity, python3-six, python3-trio, python3-twisted-protocols
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 0002ee6a26f1f03c42d5534dabf549b7
+SHA256sum: 48ee2ff730ff7306a8aacd56f4197c024509bc05d1f8fd1a1ab319c1ab53545b
+Size: 634
+Filename: packagegroup-oea-python-core_1.0-r0_all.ipk
+Source: packagegroup-oea-python-core.bb
+Description: OE-Alliance Python Core - Python3 base modules for enigma2
+OE: packagegroup-oea-python-core
+HomePage: https://images.teamblue.tech
+License: MIT
+Priority: optional
+
+Package: picons-enigma2-meta
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: bac99d57dc7647cdf082d62269286852
+SHA256sum: da8f68087598b77295c9181afd0dc47d403588902dce2171761be0650218e114
+Size: 506
+Filename: picons-enigma2-meta_1.0-r0_all.ipk
+Source: picons-enigma2-meta.bb
+Description: picons-enigma2-meta version 1.0-r0
+OE: picons-enigma2-meta
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: python3-yt-dlp-ejs
+Version: 0.8.0-r0
+Depends: python3-core
+Section: devel/python
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 0cc4a957e8def1920571b36ffae24fe5
+SHA256sum: 3638579523ed80f66aa7285a2ea526e096c36a3ea76f32f60246e45086532443
+Size: 56082
+Filename: python3-yt-dlp-ejs_0.8.0-r0_all.ipk
+Source: python3-yt-dlp-ejs.bb
+Description: JavaScript challenge solver for yt-dlp
+OE: python3-yt-dlp-ejs
+HomePage: https://github.com/yt-dlp/ejs
+License: ISC AND MIT AND Unlicense
+Priority: optional
+
+Package: run-postinsts
+Version: 1.0-r0
+Depends: util-linux-flock
+Recommends: update-rc.d
+Section: devel
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: fdc479ea79368fb97a3b5e69a3ed52cf
+SHA256sum: 092f161858d8e0eff0501f18719216712e468e691c59eb1a50742d17f150055f
+Size: 1972
+Filename: run-postinsts_1.0-r0_all.ipk
+Source: run-postinsts_1.0.bb
+Description: Runs postinstall scripts on first boot of the target device
+OE: run-postinsts
+HomePage: https://images.teamblue.tech
+License: MIT
+Priority: optional
+
+Package: streamlinksrv
+Version: 1.8.4+git29+56249bc0+56249bcca8-r0
+Depends: python3-core, streamlink
+Section: devel/python
+Architecture: all
+Maintainer: SatDreamGR Billy2011
+MD5Sum: a8c78a809a87266199904ccf0bd64822
+SHA256sum: 952b64a7a35cec1fc5d88c0b537275b0c4325104ad77f4b337eed497413893e5
+Size: 92576
+Filename: streamlinksrv_1.8.4+git29+56249bc0+56249bcca8-r0_all.ipk
+Source: streamlinksrv.bb
+Description: streamlinksrv version 1.8.4+git-r0
+OE: streamlinksrv
+HomePage: www.satdreamgr.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: tbs-tuner-firmwares
+Version: 1.0-r1
+Recommends: firmware-cx231xx, firmware-dvb-demod-m88rs6060, firmware-dvb-demod-si2183, firmware-dvb-usb-tbs5520, firmware-dvb-usb-tbs5520se, firmware-dvb-usb-tbs5530, firmware-dvb-usb-tbs5580, firmware-dvb-usb-tbs5590, firmware-dvb-usb-tbs5881, firmware-dvb-usb-tbs5925, firmware-dvb-usb-tbs5927, firmware-dvb-usb-tbs5931, firmware-dvb-usb-tbs5980
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 78e385b75aab26fb0c8090d003fd49b5
+SHA256sum: 9a3f781dc3228fb2df2d1ee93ffe843d9b9df779ea4d56962630dd6890cf13bb
+Size: 616
+Filename: tbs-tuner-firmwares_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: tbs5927se-firmwares
+Version: 1.0.15-r0
+Recommends: firmware-dvb-demod-avl62x1, firmware-dvb-usb-tbs5927se
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 7d9cb4073bc2e9b3cfac70dab9afe262
+SHA256sum: 9923cae16aeaf1bae24f85d3394e16ee5760f5f6091acfd031c9b69e6e06c7ad
+Size: 606
+Filename: tbs5927se-firmwares_1.0.15-r0_all.ipk
+Source: tbs5927se-firmwares_1.0.15.bb
+Description: USB controller and demodulator firmware for the TBS5927SE
+OE: tbs5927se-firmwares
+HomePage: https://www.tbsdtv.com/download/index.html?id=218&path=4
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: teamblue-spinner
+Version: 8.0-r1
+Section: base
+Architecture: all
+Maintainer: teamBlue Team
+MD5Sum: 362443b7b620a049e0dba99c7c0f699e
+SHA256sum: cb3d908cce872e7bb443465b365f622a87369b730a458fcff19804a7e54e5cbd
+Size: 5240
+Filename: teamblue-spinner_8.0-r1_all.ipk
+Source: teamblue-spinner.bb
+Description: teamblue-spinner version 8.0-r1
+OE: teamblue-spinner
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: tuxbox-common
+Version: 1.0+git1043+c5a97f20+c5a97f26b2-r0
+Section: base
+Architecture: all
+Maintainer: OE-Alliance team
+MD5Sum: 6593f977bb73f55ecb0b853be93847c6
+SHA256sum: 719956399a182f1d2b77bbf8e0592b048c9f885de2daad0007cc8d712d5e02c4
+Size: 76392
+Filename: tuxbox-common_1.0+git1043+c5a97f20+c5a97f26b2-r0_all.ipk
+Source: tuxbox-common_0.1.1.bb
+Description: Tuxbox common files
+OE: tuxbox-common
+HomePage: https://images.teamblue.tech
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: tzdata-africa
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 95393864e17e5dfbfa75a0a42fd88f73
+SHA256sum: 4fef76094e173c1b2b4ba60d53417bab78543898f440e8429d3bd53427033806
+Size: 3928
+Filename: tzdata-africa_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-americas
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: a94508a3f1f24cd76d2bf07fc2c9c507
+SHA256sum: 9383a3104f4635222cbad4be911b8ab6655effd506a7542c787ea4f4fc22823f
+Size: 22044
+Filename: tzdata-americas_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-antarctica
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: f18f12ac944aa39ef6aa72965009e52a
+SHA256sum: 922d1089f31f92ae3ccb0c933ed5af517842542f162339e3eabfb69a077f6682
+Size: 2810
+Filename: tzdata-antarctica_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-arctic
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 0c666ab8349e141e1307115a5aac9d5f
+SHA256sum: 7eb158a708e347dfed2bed9161eb758551f9fcbd15c6f474c9dce1a2d876a60e
+Size: 1122
+Filename: tzdata-arctic_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-asia
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 91a8388cee42602f15df8a522772a291
+SHA256sum: f4f6662b470209db5e384bd74c36d9c61ccc92d69911cfe663327c0849c3e60f
+Size: 14020
+Filename: tzdata-asia_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-atlantic
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 223cd2fd4ceb2cc6b0c387615743ab5a
+SHA256sum: eaea4d4caae38152fa20a679c298ea302bc59200290b454fd107470407ecdb23
+Size: 3532
+Filename: tzdata-atlantic_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-australia
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: e52f28d3a479bb8499b95bbb370d40a3
+SHA256sum: b16cb8ac2dbbc94f4cd94eb323f2a882badad00c50949cbad04f8117d5c357ef
+Size: 2678
+Filename: tzdata-australia_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-core
+Version: 2026e-r1
+Depends: tzdata-europe
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: a47c186892a4fd947183ecb87deea170
+SHA256sum: 3aae0720c42ecef1d531940312d9c126e90ffee70fe4174870747b553385e4f9
+Size: 57582
+Filename: tzdata-core_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-europe
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: fd1582f8749c04d9e3fa0cc4265ebf6e
+SHA256sum: 1f9f1a4b131b360a0ed41f28d4e94da3faeea39a58cd9b70a290476e72eadda9
+Size: 8534
+Filename: tzdata-europe_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-misc
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 0b86e2bc164a6660909eabd17c68ebf8
+SHA256sum: da12f8815c5d77bf9ed6d2d3a8bacdd97936c0c84ee87efa3d85d2efde00df4d
+Size: 6868
+Filename: tzdata-misc_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-pacific
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: e5e90399e31f90d31e96213abd067636
+SHA256sum: 3dd2ddde95bc7ed4a63b876b47f4935eba14cc4cbc22866e2bd315496f73d0fc
+Size: 4654
+Filename: tzdata-pacific_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-posix
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: ef68ef3bf625c4f9e1396d447367e304
+SHA256sum: ccedbe3248f81ebd02617b6313d1259692cb4f5ab968092caedfadd55c88cc1c
+Size: 56940
+Filename: tzdata-posix_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-right
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 58fdb5981218ed636c6b5bbd0b510e81
+SHA256sum: 3a5c42a4418bbca9351bbc15e24dffcd1cbcfb6ebb4183fc42a45875310f72d4
+Size: 58416
+Filename: tzdata-right_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata
+Version: 2026e-r1
+Depends: tzdata-africa, tzdata-americas, tzdata-antarctica, tzdata-arctic, tzdata-asia, tzdata-atlantic, tzdata-australia, tzdata-core, tzdata-europe, tzdata-misc, tzdata-pacific
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 600592153e3a169f64fe83efb368b34e
+SHA256sum: 521732bce3fa07416612818be2f3fadb551797d5dfb811eff23a930bb9998e3d
+Size: 944
+Filename: tzdata_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: update-rc.d
+Version: 0.8+git0+b8f9501050-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 61d3c300be1a10c3de4967142bb73c7a
+SHA256sum: 5599fdb062594ebf71cac1ce53526cda937350180af3739d97b59b4c3637497c
+Size: 3142
+Filename: update-rc.d_0.8+git0+b8f9501050-r0_all.ipk
+Source: update-rc.d_0.8.bb
+Description: manage symlinks in /etc/rcN.d
+OE: update-rc.d
+HomePage: http://github.com/philb/update-rc.d/
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: usb-modeswitch-data
+Version: 20251207-r0
+Depends: usb-modeswitch (>= 2.4.0)
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: f389e34262cd757becb08af41dcc03d4
+SHA256sum: e672b1ea436725c36adcfe882ca7b7140dededbf3fa4d3cebdae4de4a879e02d
+Size: 21130
+Filename: usb-modeswitch-data_20251207-r0_all.ipk
+Source: usb-modeswitch-data_20251207.bb
+Description: Data files for usbmodeswitch
+OE: usb-modeswitch-data
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-only
+Priority: optional
+
+Package: volatile-media
+Version: 2.0-r0
+Section: base
+Architecture: all
+Maintainer: PLi team
+MD5Sum: e0ec69d2141378f4969a53067983c74d
+SHA256sum: 2e0fa631287837f316b7804089333d5b92c759b7af192074d63c40a5cd62cba9
+Size: 876
+Filename: volatile-media_2.0-r0_all.ipk
+Source: volatile-media.bb
+Description: Mounts and populates a tmpfs over /media
+OE: volatile-media
+HomePage: https://images.teamblue.tech
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: wayland-protocols
+Version: 1.49-r0
+Section: base
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 07846e44b17a0bc6cb6309eeaca5e8c7
+SHA256sum: 571ad62e72eb6f80485427a9682533bbf7dae7325d5e856f50313bb07f29dce7
+Size: 152422
+Filename: wayland-protocols_1.49-r0_all.ipk
+Source: wayland-protocols_1.49.bb
+Description: Collection of additional Wayland protocols
+OE: wayland-protocols
+HomePage: http://wayland.freedesktop.org
+License: MIT
+Priority: optional
+
+Package: wireless-regdb-static
+Version: 2026.09.03-r0
+Section: net
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: c39a26f56f56537ab47a2cc10ff2a2fd
+SHA256sum: a81673ea4a24f65baf6fe805c7f77aad11c494de5f9f7df58a4196e61319f66c
+Size: 4448
+Filename: wireless-regdb-static_2026.09.03-r0_all.ipk
+Source: wireless-regdb_2026.09.03.bb
+Description: Wireless Central Regulatory Domain Database
+OE: wireless-regdb
+HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
+License: ISC
+Priority: optional
+
+Package: wireless-regdb
+Version: 2026.09.03-r0
+Conflicts: wireless-regdb-static
+Suggests: crda
+Section: net
+Architecture: all
+Maintainer: TeamBlue
+MD5Sum: 924b46b53e14119ed60548148c17c741
+SHA256sum: 4a8a35ff289096ef56171832711223719f1a9a06091fcb2eebe2e25451343720
+Size: 4670
+Filename: wireless-regdb_2026.09.03-r0_all.ipk
+Source: wireless-regdb_2026.09.03.bb
+Description: Wireless Central Regulatory Domain Database
+OE: wireless-regdb
+HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
+License: ISC
+Priority: optional
+
