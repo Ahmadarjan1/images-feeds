@@ -7,6 +7,8 @@ Online package feeds for the Spider S905X3 receiver images.
 | `openbh/6.0/gtcombo/{all,aarch64,gtcombo}` | OpenBH 6.0 feed for MACHINE=gtcombo (own build; OpenBH serves no public feed for this machine). Debug, development, source, documentation and ptest packages are left out. |
 | `openbh/6.0/gtcombo/fix` | Fixes for the OpenBH 6.0 gtcombo image (a feed of its own; installed with the normal software update, `enigma2-plugin-fix-*` packages show as section fix). |
 | `openatv/8.0/gtcombo/fix` | Fixes for the openATV 8.0 gtcombo image. |
+| `openvix/6.9/gtcombo/{all,aarch64,gtcombo}` | OpenViX 6.9 feed for MACHINE=gtcombo (own build, same rules as OpenBH: no debug, development, source, documentation and ptest packages). |
+| `openvix/6.9/gtcombo/fix` | Fixes for the OpenViX 6.9 gtcombo image. |
 | `images/gtcombo.json` | Image library "Enigma 2X" (Flash Manager, OBH Image Manager, Enigma 2X Recovery): `{category: {file: {name, link}}}`, files in the GitHub releases. |
 
 opkg lines in an image:
@@ -16,4 +18,13 @@ src/gz openbh-all https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/mai
 src/gz openbh-aarch64 https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/openbh/6.0/gtcombo/aarch64
 src/gz openbh-gtcombo https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/openbh/6.0/gtcombo/gtcombo
 src/gz openbh-fix https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/openbh/6.0/gtcombo/fix
+```
+
+OpenViX 6.9:
+
+```
+src/gz openvix-all https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/openvix/6.9/gtcombo/all
+src/gz openvix-aarch64 https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/openvix/6.9/gtcombo/aarch64
+src/gz openvix-gtcombo https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/openvix/6.9/gtcombo/gtcombo
+src/gz openvix-fix https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/openvix/6.9/gtcombo/fix
 ```

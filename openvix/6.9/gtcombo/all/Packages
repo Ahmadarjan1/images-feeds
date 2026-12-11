@@ -1,0 +1,4662 @@
+Package: alsa-topology-conf
+Version: 1.2.5.1-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 8c9cbbe8d1e2daf135a7622352395bde
+SHA256sum: 00733fa589b1e87ed74bcbfbbe388b4cbacce98321aee0a6834ce39cb6b9ffb2
+Size: 15194
+Filename: alsa-topology-conf_1.2.5.1-r0_all.ipk
+Source: alsa-topology-conf_1.2.5.1.bb
+Description: ALSA topology configuration files
+OE: alsa-topology-conf
+HomePage: https://alsa-project.org
+License: BSD-3-Clause
+Priority: optional
+
+Package: alsa-ucm-conf
+Version: 1.2.16.1-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: db41c92c194318774b250573adffc4da
+SHA256sum: 0929d1e098d23c4a41e5ad2f50641415f1b34ecca97e58e62328be10975e6587
+Size: 123194
+Filename: alsa-ucm-conf_1.2.16.1-r0_all.ipk
+Source: alsa-ucm-conf_1.2.16.1.bb
+Description: ALSA Use Case Manager configuration
+OE: alsa-ucm-conf
+HomePage: https://alsa-project.org
+License: BSD-3-Clause
+Priority: optional
+
+Package: autoconf-archive
+Version: 2024.10.16-r0
+Section: devel
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: bf8c6f27ad5cbc99e6a01fb1afd6d596
+SHA256sum: d48916d37be37b52e02b7931061db219656c0e269b0740f6bc274a0972f3c3ae
+Size: 406958
+Filename: autoconf-archive_2024.10.16-r0_all.ipk
+Source: autoconf-archive_2024.10.16.bb
+Description: a collection of freely re-usable Autoconf macros
+OE: autoconf-archive
+HomePage: http://www.gnu.org/software/autoconf-archive/
+License: GPL-3.0-or-later WITH Autoconf-exception-3.0
+Priority: optional
+
+Package: bootlogos-enigma2-meta
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 7e2cd99b1a896f0d74db6d9fd2a9ecb6
+SHA256sum: 2e9b32659876958f05568f48296f2f985f2c515bcff152988fa5722b47235f9b
+Size: 516
+Filename: bootlogos-enigma2-meta_1.0-r0_all.ipk
+Source: bootlogos-enigma2-meta.bb
+Description: meta file for bootlogos
+OE: bootlogos-enigma2-meta
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: ca-certificates
+Version: 20260816-r0
+Depends: openssl, openssl-bin
+Section: libs/network
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 851a9ecc8dd35d97d5b449a14aa7beca
+SHA256sum: 3abec44dee83e01086b1da0930f4f2294aaaa051c6ddc4a75de5a6231f7a276d
+Size: 112360
+Filename: ca-certificates_20260816-r0_all.ipk
+Source: ca-certificates_20260816.bb
+Description: Common CA certificates
+OE: ca-certificates
+HomePage: http://packages.debian.org/sid/ca-certificates
+License: GPL-2.0-or-later AND MPL-2.0
+Priority: optional
+
+Package: dabstreamer
+Version: 0.1+git17+8d84fef0+8d84fef64b-r0
+Depends: eti-tools, python3-core, tsniv2ni
+Recommends: update-rc.d
+Section: devel/python
+Architecture: all
+Maintainer: SatDreamGR
+MD5Sum: 5654efe275ccdaf002910e172c7c8a86
+SHA256sum: 96176e10720111de1a57824c826e8704cd98ac495f2c7a11f85467c9def2e5cf
+Size: 3860
+Filename: dabstreamer_0.1+git17+8d84fef0+8d84fef64b-r0_all.ipk
+Source: dabstreamer.bb
+Description: dabstreamer version 0.1+git-r0
+OE: dabstreamer
+HomePage: www.satdreamgr.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dreamplex-skins-meta
+Version: 6.9-r0
+Depends: enigma2-plugin-skinpacks-dreamplex-plex-experience, enigma2-plugin-skinpacks-dreamplex-youplex-blue, enigma2-plugin-skinpacks-dreamplex-youplex-green, enigma2-plugin-skinpacks-dreamplex-youplex-purple, enigma2-plugin-skinpacks-dreamplex-youplex-red
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 3d3e55871a7ba5754def4557c8753874
+SHA256sum: 41a79756afd9f914906ba7d0ce3b55bb4d767c172fe3509290db5ff07df2ec78
+Size: 566
+Filename: dreamplex-skins-meta_6.9-r0_all.ipk
+Source: dreamplex-skins-meta.bb
+Description: Skins for Dreamplex
+OE: dreamplex-skins-meta
+HomePage: https://www.world-of-satellite.com
+License: MIT
+Priority: optional
+
+Package: easy-rsa
+Version: 2.3.0-r0
+Depends: openssl
+Section: console/network
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 27fbbb32bf9970ec66d59ee1930fecf4
+SHA256sum: 3714fffeafdb6a67a41b4c46158548bd810a1f0daddb61f7f4e5e0d59026a7cd
+Size: 11228
+Filename: easy-rsa_2.3.0-r0_all.ipk
+Source: easy-rsa_2.3.0.bb
+Description: Simple shell based CA utility
+OE: easy-rsa
+HomePage: https://community.openvpn.net/openvpn
+License: GPL-2.0-only
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-abstract
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 3fdd3fc6ae0c488774b361925c53684c
+SHA256sum: a308610e8ddded7b021c5aa3aec80f3a99afa63d5b148e61f237bfe48d774399
+Size: 242942
+Filename: enigma2-plugin-bootlogos-maxwells-abstract_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-abstract.bb
+Description: Maxwell abstract bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-abstract
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-aurora
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 72e832539f9b842e16da20a6a7d9d530
+SHA256sum: 593cd98bb8e345d9bc4c9cc07f486281dff77bd55519a13055e35b3c8d92f518
+Size: 323682
+Filename: enigma2-plugin-bootlogos-maxwells-aurora_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-aurora.bb
+Description: Maxwell aurora bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-aurora
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-blaze
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: ddfd2df064fe0ab634fa4185f71fc977
+SHA256sum: db7d355969e2612cdcf37048217ddb11691dc1ad06380e1d553ef2b942b7b8a3
+Size: 330064
+Filename: enigma2-plugin-bootlogos-maxwells-blaze_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-blaze.bb
+Description: Maxwell blaze bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-blaze
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-constellation
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 7c09b49669f89458ff121529d9695fd6
+SHA256sum: fa96e5ff383e7bd3a79c94cee53851aaecd5381be448082e922a9179196ce17f
+Size: 265996
+Filename: enigma2-plugin-bootlogos-maxwells-constellation_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-constellation.bb
+Description: Maxwell constellation bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-constellation
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-curves
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: d1734e6fe6728da57a9433e86b63885f
+SHA256sum: 7ff36609fcba3ee9cf06060acc73ab8cd0fea5a535bfad15139cf3effefe9fc2
+Size: 361922
+Filename: enigma2-plugin-bootlogos-maxwells-curves_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-curves.bb
+Description: Maxwell curves bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-curves
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-dark3d
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 4f9697973d3f4e12e484b17a7afddfeb
+SHA256sum: c2712ff84b46cf4cab88b2a51200b5f0953b5bf78d805edf87e2afb0658a2c9b
+Size: 331508
+Filename: enigma2-plugin-bootlogos-maxwells-dark3d_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-dark3d.bb
+Description: Maxwell dark 3d bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-dark3d
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-earth
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: aa92ca0098111ff5370267304ee3927d
+SHA256sum: 81214699203a4fbfe920b67d03f2bd46514175ae7d3b956634753d8d46183767
+Size: 522762
+Filename: enigma2-plugin-bootlogos-maxwells-earth_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-earth.bb
+Description: Maxwell earth bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-earth
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-firestick
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: babc948f9023d0774b0e55e6d0435b8b
+SHA256sum: 6337f4d9453ea7f3d00a41a15acd8ed57b364177820214872fc68b42462d385a
+Size: 117932
+Filename: enigma2-plugin-bootlogos-maxwells-firestick_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-firestick.bb
+Description: Maxwell fire stick bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-firestick
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-iceberg
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 4d0f321486a0c465bae1c26c392e7d2c
+SHA256sum: c71e238b934ebdfbacb074c189afa5b15bbb984a16c36c36cafa5b9a8920edfa
+Size: 437036
+Filename: enigma2-plugin-bootlogos-maxwells-iceberg_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-iceberg.bb
+Description: Maxwell iceberg bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-iceberg
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-leaves
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: d637ddf2ded40b5b6ceea86162050297
+SHA256sum: b18ee3e387af4bfae2c1c621dbe5858a2d8cf27a46fa1f3162ed7b852f016369
+Size: 742484
+Filename: enigma2-plugin-bootlogos-maxwells-leaves_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-leaves.bb
+Description: Maxwell leaves bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-leaves
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-purplewave
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 28cfbd9bdda2dfb4b50734cf0880b531
+SHA256sum: 07c8205891ffda3dd12e03651bf7fc94aed83b4254a27b5b7b126779890c7b4a
+Size: 175158
+Filename: enigma2-plugin-bootlogos-maxwells-purplewave_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-purplewave.bb
+Description: Maxwell purple wave bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-purplewave
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-ribbons
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: bfe55c2ee66a7ee218f7e4a6741f3cfa
+SHA256sum: 00254744c092614cf299b3ed873bb97878c1cd80f1c5cd0daddfe045cac989a5
+Size: 213246
+Filename: enigma2-plugin-bootlogos-maxwells-ribbons_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-ribbons.bb
+Description: Maxwell ribbons bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-ribbons
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-river
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: df1bb5a45df6543723cd7e3c8fe7f7f5
+SHA256sum: a49544b47d4738cfb929eee21101550a3d93b0c87741cf6c732eb65ec9ab9587
+Size: 231786
+Filename: enigma2-plugin-bootlogos-maxwells-river_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-river.bb
+Description: Maxwell river bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-river
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-smoke
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 96a448dfd14b74eea298aec16b525084
+SHA256sum: 613d05889e54f391da413402eec6e2677c774301b8a13cade290d6395e9da6a1
+Size: 194212
+Filename: enigma2-plugin-bootlogos-maxwells-smoke_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-smoke.bb
+Description: Maxwell smoke bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-smoke
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-sound
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 428a34341366dd978ba428e970eef486
+SHA256sum: f54f53beeb7b0cdd60d2161eb5ad92b82488dc779a25c43a916a47002b6ca8bf
+Size: 178426
+Filename: enigma2-plugin-bootlogos-maxwells-sound_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-sound.bb
+Description: Maxwell sound bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-sound
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-spectrum
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: f445b4d067d1f23eef5ea24775061e21
+SHA256sum: 67f812753290515e592ddd93e67d6267162215de6062ad65b238f11ae70c3334
+Size: 289942
+Filename: enigma2-plugin-bootlogos-maxwells-spectrum_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-spectrum.bb
+Description: Maxwell spectrum bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-spectrum
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-maxwells-variation
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 7511161e9fb01f20937326a0bce78f26
+SHA256sum: 7996f1b540df7ba030177e5a98e4d616a8e5d8047ee29084eab4d0c3eefc92a1
+Size: 280126
+Filename: enigma2-plugin-bootlogos-maxwells-variation_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-maxwells-variation.bb
+Description: Maxwell variation bootlogo
+OE: enigma2-plugin-bootlogos-maxwells-variation
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-avengers
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 446f6a6983e8fbd4ede75980b973ede2
+SHA256sum: a5965a87aa014c092fec22171e60e6e3d48027740cf2ba34a8f2cd593741aa51
+Size: 698624
+Filename: enigma2-plugin-bootlogos-mk-avengers_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-avengers.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-avengers
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-breakingbad
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: c281def1a8eabaf48b5a64058fb778f8
+SHA256sum: bc8bddc26c824b4511ff86c6211ce5f22880aca4bfda3114d32230c0cccfd65b
+Size: 621776
+Filename: enigma2-plugin-bootlogos-mk-breakingbad_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-breakingbad.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-breakingbad
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-duo2
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 4d73edc53b7406c819a9eee19b945a25
+SHA256sum: f570c7f2f0296606e5df15c25484a885adafd908b72771ee679dd8cab5b232ff
+Size: 293940
+Filename: enigma2-plugin-bootlogos-mk-duo2_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-duo2.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-duo2
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-frozen
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 9e7235bea042e4328903a56fafa7b3ae
+SHA256sum: ed33d53f81091166066d03aa2e31ed6cfdc1a6ede00101a5fddc036472597f12
+Size: 447958
+Filename: enigma2-plugin-bootlogos-mk-frozen_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-frozen.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-frozen
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-gameofthrones
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: f4e3f5c037341f0cba465c47f1511bf5
+SHA256sum: 461b58267f52201eb2f733c5a12e0903922286b59d34d99e1f2e2133e6172b04
+Size: 566658
+Filename: enigma2-plugin-bootlogos-mk-gameofthrones_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-gameofthrones.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-gameofthrones
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-godfather
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 1079adb2c772c853a5982b2423fc21cd
+SHA256sum: f6f48d57c2ebfc025b8d85de400d854917b623b7c76b70c4718dfc1a4267c7ee
+Size: 263342
+Filename: enigma2-plugin-bootlogos-mk-godfather_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-godfather.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-godfather
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-goldenplate
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 1c01665b7e420d3a2c690376591ebe7e
+SHA256sum: 299ddfd0ff27650385655a57e0015e260ac3b19b4a91fcb6515a48dd1fd6e122
+Size: 813368
+Filename: enigma2-plugin-bootlogos-mk-goldenplate_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-goldenplate.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-goldenplate
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-joker
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: aa54454cc9c7fd61a809eec3a2fc298b
+SHA256sum: 337b7b4a39f5d8cd9f24400715fe7248d2ee66ba9a4e962fda76e27e460cc7e3
+Size: 276450
+Filename: enigma2-plugin-bootlogos-mk-joker_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-joker.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-joker
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-lykanhypersport
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: bf074892f75656a2bcbd27f5f110d8d7
+SHA256sum: 2dcb26ab84cff4862b78594e70bb27b9d7178ede30014156c4d7bf86902f5c24
+Size: 397920
+Filename: enigma2-plugin-bootlogos-mk-lykanhypersport_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-lykanhypersport.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-lykanhypersport
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-minions
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b927a48348248a7c3361e06b24ed2362
+SHA256sum: ddc96d5f8fcdf7a96cf8604bb2e8d2a15430d2fe67d591e178bd4afe80c316b0
+Size: 415074
+Filename: enigma2-plugin-bootlogos-mk-minions_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-minions.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-minions
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-scarface
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 8834339169e5c94ebc39937bb5ebb7f1
+SHA256sum: e6f36175217e051d9b1f8f903db076cd455dc9ee8c9f38eeba7d657ebc8e53db
+Size: 274694
+Filename: enigma2-plugin-bootlogos-mk-scarface_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-scarface.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-scarface
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-snowleopard
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 9da90c5149d67ac014789002c3a3d889
+SHA256sum: 7231ca21937f12282dd2021ebe2630dadfe4f505cc4cc36345e2b27858b493e9
+Size: 380228
+Filename: enigma2-plugin-bootlogos-mk-snowleopard_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-snowleopard.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-snowleopard
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-terminatorgenisys
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: e754a56812aeffd88ebad71cc56118da
+SHA256sum: d090cfbb9d855a267470d0f3291a19877f8b2d5cab3187cc7a08b6e81b7edd3c
+Size: 535424
+Filename: enigma2-plugin-bootlogos-mk-terminatorgenisys_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-terminatorgenisys.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-terminatorgenisys
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-tiger
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: a29e8922d36f01976f73be15081a83de
+SHA256sum: 694881cac7dbcf171b26ba150f8ac9f03ca630fa669d5530ea1d557a630a7f50
+Size: 454886
+Filename: enigma2-plugin-bootlogos-mk-tiger_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-tiger.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-tiger
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-tigerglow
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 5ed16ab210c593e3764f16e304cc9363
+SHA256sum: 8f72595c628212e760483ee46a945620837c4b190b59a9351715dd748c45185c
+Size: 476130
+Filename: enigma2-plugin-bootlogos-mk-tigerglow_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-tigerglow.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-tigerglow
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-mk-vixsteel
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 6d0131f783ac4e459dcb1c4cb94eb85a
+SHA256sum: 212e0b30c0c23b39f2c0c6d8e73660c99f8fba4ed74cb6c5022b9db99878bdc9
+Size: 867928
+Filename: enigma2-plugin-bootlogos-mk-vixsteel_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-mk-vixsteel.bb
+Description: MK Bootlogo
+OE: enigma2-plugin-bootlogos-mk-vixsteel
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-openvix-helios2
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 3556a3686c799998ee260ec6788ef7a0
+SHA256sum: 2b17d79f41b2cf2243283877c6f52537614b5ba0358b63594747bd871237d672
+Size: 687162
+Filename: enigma2-plugin-bootlogos-openvix-helios2_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-openvix-helios2.bb
+Description: OpenViX bootlogo Helios pack2
+OE: enigma2-plugin-bootlogos-openvix-helios2
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-openvix-helios3
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 6ac96c2cad8ea589758da838fa621a57
+SHA256sum: 8a6cb7204e5473677beeaa6950353e2b5950dd51ed6607e18da44175ee6c6eeb
+Size: 1065052
+Filename: enigma2-plugin-bootlogos-openvix-helios3_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-openvix-helios3.bb
+Description: OpenViX bootlogo Helios pack3
+OE: enigma2-plugin-bootlogos-openvix-helios3
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-openvix-v3
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: dae0379a8b2a97f066a25a8d3f49bf9b
+SHA256sum: f1027169b733381159ab74141d602d3d59272964b4bb5206cb9a29cfdc3b5490
+Size: 392062
+Filename: enigma2-plugin-bootlogos-openvix-v3_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-openvix-v3.bb
+Description: OpenViX 3.0 bootlogo
+OE: enigma2-plugin-bootlogos-openvix-v3
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-openvix-zeus
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: a5dbee1f0b66388d98b66674b64ade4b
+SHA256sum: 30135b1feea2f31091a1093bf0cd441dc73291a864547d28bbcf614c57ac45b8
+Size: 323036
+Filename: enigma2-plugin-bootlogos-openvix-zeus_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-openvix-zeus.bb
+Description: OpenViX bootlogo Zeus
+OE: enigma2-plugin-bootlogos-openvix-zeus
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-rossi2000-openvix1-1080
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: ac6135fd74cbfd5310f7154d532d4ee4
+SHA256sum: ebd174daa1ab6c9fa713c0d88ea1a450e79ed8cb06d37546f281c5ef951da662
+Size: 335304
+Filename: enigma2-plugin-bootlogos-rossi2000-openvix1-1080_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-rossi2000-openvix1-1080.bb
+Description: 1080 bootlogo by rossi2000
+OE: enigma2-plugin-bootlogos-rossi2000-openvix1-1080
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-rossi2000-openvix2-1080
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: acd58907fa31b99f0216fcab4c488eb8
+SHA256sum: 3cc7f4e4e1e19aaf6cad023d688999b3596b6da69e714bca44408e3c9f4de202
+Size: 318852
+Filename: enigma2-plugin-bootlogos-rossi2000-openvix2-1080_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-rossi2000-openvix2-1080.bb
+Description: 1080 bootlogo by rossi2000
+OE: enigma2-plugin-bootlogos-rossi2000-openvix2-1080
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-rossi2000-openvix3-1080
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 4e669e4bb772624aae4be57c3def064c
+SHA256sum: 9ba472c53d27b0dbf4509db8b3ec60306239b296504a84f924204e11a5a851fc
+Size: 490648
+Filename: enigma2-plugin-bootlogos-rossi2000-openvix3-1080_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-rossi2000-openvix3-1080.bb
+Description: 1080 bootlogo by rossi2000
+OE: enigma2-plugin-bootlogos-rossi2000-openvix3-1080
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-rossi2000-openvix4-1080
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 726dec686abba75b7cf59712064b9394
+SHA256sum: 92c8aa93a363cca80ac8dc37a0a975170dcf3eddb7aa08c5c4c064b1cd636c1c
+Size: 254610
+Filename: enigma2-plugin-bootlogos-rossi2000-openvix4-1080_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-rossi2000-openvix4-1080.bb
+Description: 1080 bootlogo by rossi2000
+OE: enigma2-plugin-bootlogos-rossi2000-openvix4-1080
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-rossi2000-openvix5-1080
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 865875abb5ed4cc5348a8a506e878b47
+SHA256sum: a6ddc7f5494428eb19de179c92037dd5a4de68df064dbf7659a463c5d3216fee
+Size: 270366
+Filename: enigma2-plugin-bootlogos-rossi2000-openvix5-1080_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-rossi2000-openvix5-1080.bb
+Description: 1080 bootlogo by rossi2000
+OE: enigma2-plugin-bootlogos-rossi2000-openvix5-1080
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-rossi2000-openvix6-1080
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 00a55e2038b28df370e89a173bbd77bf
+SHA256sum: 8bcfe8efbe59b1a4a3ee1e10367885f3b3f53f16933844f767f1f335eea3c69e
+Size: 329032
+Filename: enigma2-plugin-bootlogos-rossi2000-openvix6-1080_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-rossi2000-openvix6-1080.bb
+Description: 1080 bootlogo by rossi2000
+OE: enigma2-plugin-bootlogos-rossi2000-openvix6-1080
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-rossi2000-openvix7-1080
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: fc7b64c15eafb845aa5fecb301690a37
+SHA256sum: dde06e8451ee5911605878e475c77a372f472cd52b76d509c0c4070ec5a9e925
+Size: 279580
+Filename: enigma2-plugin-bootlogos-rossi2000-openvix7-1080_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-rossi2000-openvix7-1080.bb
+Description: 1080 bootlogo by rossi2000
+OE: enigma2-plugin-bootlogos-rossi2000-openvix7-1080
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-bootlogos-rossi2000-youvix-1080
+Version: 6.9-r0
+Depends: showiframe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 344ac6a228ffa07d481899437477dec2
+SHA256sum: 82837b3dc0239fd4d6c5bc1fe2bea79a8a0491db485c5a1f463270cf2b00b584
+Size: 58406
+Filename: enigma2-plugin-bootlogos-rossi2000-youvix-1080_6.9-r0_all.ipk
+Source: enigma2-plugin-bootlogos-rossi2000-youvix-1080.bb
+Description: 1080 bootlogo by rossi2000
+OE: enigma2-plugin-bootlogos-rossi2000-youvix-1080
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-atsc-950q-usb-hauppauge
+Version: 1.0-r0
+Recommends: firmware-xc5000c, kernel-module-au0828, kernel-module-au8522, kernel-module-au8522-common, kernel-module-au8522-dig, kernel-module-tveeprom, kernel-module-xc5000
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: fca280ecc4db69e52aa259317d428053
+SHA256sum: a2b94b3a00686bff2dac0ce083c16dc3a195d4be5d42310783a753281b2632a1
+Size: 630
+Filename: enigma2-plugin-drivers-atsc-950q-usb-hauppauge_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-atsc-950q-usb-hauppauge.bb
+Description: USB ATSC driver for Hauppauge 950Q WinTV-HVR Tuners
+OE: enigma2-plugin-drivers-atsc-950q-usb-hauppauge
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-atsc-955q-usb-hauppauge
+Version: 1.0-r0
+Recommends: firmware-cx231xx, kernel-module-cx231xx, kernel-module-cx231xx-dvb, kernel-module-cx25840, kernel-module-lgdt3306a, kernel-module-si2157, kernel-module-tveeprom
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: c11e52c2b2abdb173cf25109e2857cce
+SHA256sum: c6ae39346e78d2f373e9f507538e8ae08acdb69f38f34834153cf4c91cc543be
+Size: 628
+Filename: enigma2-plugin-drivers-atsc-955q-usb-hauppauge_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-atsc-955q-usb-hauppauge.bb
+Description: USB ATSC driver for Hauppauge 955Q WinTV-HVR Tuners
+OE: enigma2-plugin-drivers-atsc-955q-usb-hauppauge
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-atsc-usb-hauppauge
+Version: 1.1-r0
+Recommends: firmware-xc5000, kernel-module-au0828, kernel-module-au8522, kernel-module-au8522-common, kernel-module-au8522-decoder, kernel-module-au8522-dig, kernel-module-cx231xx, kernel-module-cx231xx-alsa, kernel-module-cx231xx-dvb, kernel-module-cx2341x, kernel-module-em28xx, kernel-module-lgdt3305, kernel-module-tda18271, kernel-module-tda18271c2dd, kernel-module-tveeprom, kernel-module-xc5000
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b3f5280cc43362acf7f7b61c0d8e7c67
+SHA256sum: a5b30ff2733e7d5823eaa69615bd29fcb6b0ee8257599bde6dfe414caf3e1259
+Size: 672
+Filename: enigma2-plugin-drivers-atsc-usb-hauppauge_1.1-r0_all.ipk
+Source: enigma2-plugin-drivers-atsc-usb-hauppauge.bb
+Description: USB ATSC driver for Hauppauge WinTV-HVR Tuners
+OE: enigma2-plugin-drivers-atsc-usb-hauppauge
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-dualhd
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-em28xx, kernel-module-em28xx-dvb, kernel-module-si2157, kernel-module-si2168, kernel-module-tveeprom
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: fdab91e488ca49498e1575b524eb5549
+SHA256sum: 7ed8171cb3c00af72293e4c39c174110e9646032e7807dd71d5b6583e6bb6b2d
+Size: 614
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-dualhd_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-dualhd.bb
+Description: USB driver for Hauppauge WinTV-DualHD Tuner
+OE: enigma2-plugin-drivers-ct2-dvb-usb-dualhd
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230
+Version: 1.0-r1
+Recommends: firmware-dvb-fe-si2168, kernel-module-dvb-usb-cxusb, kernel-module-dvb-usb-dvbsky, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 4aa3f0055da52d1255446cae3fcd7ae0
+SHA256sum: 68e44e25db216fffa208cebf1cd9bc2b9ca10c2e0b8e8ab9c3a68f4dcec7de8e
+Size: 600
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230.bb
+Description: USB geniatech driver for T230
+OE: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e
+Version: 2.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-em28xx, kernel-module-em28xx-dvb, kernel-module-em28xx-rc, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b0c1064112e9ec340733e4b0bb8aa693
+SHA256sum: c6a265293c551f0711333df7c19d8a2e4796963b1802ec3347277e846025fbd8
+Size: 592
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e.bb
+Description: pctv 292e tripleStick
+OE: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-t330
+Version: 2.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-dvb-usb-dvbsky, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: fd80592327f67c0959433e5d608a42e1
+SHA256sum: 185012aa44fecd424b761962d924242babde0f06e003bdad71173e823cc570c7
+Size: 598
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-t330_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-t330.bb
+Description: OPTI-Combo DVB-T2/C USB Stick
+OE: enigma2-plugin-drivers-ct2-dvb-usb-t330
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-a867
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9035-02, kernel-module-dvb-usb-a867
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 15a23915781c11b849fc073609de98e9
+SHA256sum: 69004e051f4d183bf4b46a1bc8eba1bebe853d048526bf3c9e1f2c662ba5ef8d
+Size: 582
+Filename: enigma2-plugin-drivers-dvb-usb-a867_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-a867.bb
+Description: USB DVB driver for Afatech 867 chipset
+OE: enigma2-plugin-drivers-dvb-usb-a867
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-af9015
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-af9013, firmware-dvb-usb-af9015, kernel-module-af9013, kernel-module-dvb-pll, kernel-module-dvb-usb, kernel-module-dvb-usb-af9015, kernel-module-mc44s803, kernel-module-mt2060, kernel-module-mxl5005s, kernel-module-mxl5007t, kernel-module-qt1010, kernel-module-tda18218, kernel-module-tda18271
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 85bbc840d4e80ddb515835c04ae38269
+SHA256sum: 380628855c46c5f40aa4a92d8a836595e597ff566312cc11b2b5942412456639
+Size: 642
+Filename: enigma2-plugin-drivers-dvb-usb-af9015_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-af9015.bb
+Description: USB DVB driver for Afatech 9015 chipset
+OE: enigma2-plugin-drivers-dvb-usb-af9015
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-af9035
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9035-01, firmware-dvb-usb-af9035-02, firmware-dvb-usb-it913x, kernel-module-af9033, kernel-module-dvb-usb-af9035, kernel-module-dvb-usb-v2, kernel-module-fc0011, kernel-module-fc0012, kernel-module-fc2580, kernel-module-it913x, kernel-module-mxl5007t, kernel-module-tda18218, kernel-module-tua9001
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 376ce9f56832d0e8eae2ef6798bb3389
+SHA256sum: e5bebf1efef1e3d3820e8edab48e4cb5995ec1f18c477595af554cb09ccccf4c
+Size: 638
+Filename: enigma2-plugin-drivers-dvb-usb-af9035_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-af9035.bb
+Description: USB DVB driver for Afatech 9035 chipset
+OE: enigma2-plugin-drivers-dvb-usb-af9035
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-as102
+Version: 1.0-r0
+Recommends: firmware-as102-data1-st, firmware-as102-data2-st, kernel-module-as102-fe, kernel-module-dvb-as102
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 5360955c5af4fa139db685bc4499ecb7
+SHA256sum: 852dedd4c1595154e3d52b27448657e018c851e2b27e5669a24b96e82edb9c48
+Size: 586
+Filename: enigma2-plugin-drivers-dvb-usb-as102_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-as102.bb
+Description: USB DVB driver for AS102 chipset
+OE: enigma2-plugin-drivers-dvb-usb-as102
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-dib0700
+Version: 1.0-r1
+Recommends: firmware-dvb-usb-dib0700-1.20, firmware-dvb-usb-dibusb-5.0.0.11, firmware-dvb-usb-dibusb-6.0.0.8, firmware-dvb-usb-dibusb-an2235-01, firmware-mn8847x, firmware-xc3028-v27, firmware-xc3028l-v36, kernel-module-dib0070, kernel-module-dib0090, kernel-module-dib3000mb, kernel-module-dib3000mc, kernel-module-dib7000m, kernel-module-dib7000p, kernel-module-dib8000, kernel-module-dibx000-common, kernel-module-dvb-usb, kernel-module-dvb-usb-dib0700, kernel-module-dvb-usb-dibusb-common, kernel-module-dvb-usb-dibusb-mc, kernel-module-fc0013, kernel-module-mn88472, kernel-module-mt2060, kernel-module-mt2266, kernel-module-tda18250, kernel-module-tuner-xc2028
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: c88569902632febee55d7698cc40412d
+SHA256sum: 7bce87ceb0ec07c04c8dfd41e15cead3162874fde1aa9d0788a539aea65b01c9
+Size: 716
+Filename: enigma2-plugin-drivers-dvb-usb-dib0700_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-dib0700.bb
+Description: USB DVB driver for dib0700 chipset
+OE: enigma2-plugin-drivers-dvb-usb-dib0700
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-dtt200u
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-dtt200u-01, firmware-dvb-usb-wt220u-02, firmware-dvb-usb-wt220u-fc03, firmware-dvb-usb-wt220u-miglia-01, firmware-dvb-usb-wt220u-zl0353-01, kernel-module-dvb-usb-dtt200u
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 8273213981a9362b909f0523f1831071
+SHA256sum: e29c61cf2f3c0a01c3e7d44ebd4c268242fbb29bb72f3cc7221c904fee2ccd58
+Size: 600
+Filename: enigma2-plugin-drivers-dvb-usb-dtt200u_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-dtt200u.bb
+Description: USB DVB driver for dtt200u chipsets
+OE: enigma2-plugin-drivers-dvb-usb-dtt200u
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-dw2102
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-ds3000, firmware-dvb-fe-ds3xxx, firmware-dvb-usb-s660, kernel-module-dvb-usb-dw2102, kernel-module-stb6100, kernel-module-stv090x
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b7d61e9892d8d6ad32d7a039f2874977
+SHA256sum: bc20b49c61b202dbe115e259d6b129a077d0124244a2cf85f7e1d85a8c47708a
+Size: 610
+Filename: enigma2-plugin-drivers-dvb-usb-dw2102_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-dw2102.bb
+Description: USB DVB driver for DW210x/DW310x chipset
+OE: enigma2-plugin-drivers-dvb-usb-dw2102
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-em28xx
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-tda10071, kernel-module-cxd2820r, kernel-module-em28xx-dvb, kernel-module-tda10071
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 89643cecdbb07a75ee64398850b87cba
+SHA256sum: 7c01b6d665c917c9dc6d38a2d09e482efd9e582678920964391e397b2b4c597f
+Size: 598
+Filename: enigma2-plugin-drivers-dvb-usb-em28xx_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-em28xx.bb
+Description: USB DVB driver for EM28xx chipset
+OE: enigma2-plugin-drivers-dvb-usb-em28xx
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-it913x
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9035-01, firmware-dvb-usb-af9035-02, firmware-dvb-usb-it913x, kernel-module-af9033, kernel-module-dvb-usb-af9035, kernel-module-dvb-usb-it913x, kernel-module-it913x, kernel-module-it913x-fe
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 3897511f92788b3c054bd4ac7ed18f36
+SHA256sum: d1b55e1f3e169b1aeba4f42933afa3d7f589cfd093426c5f5ce1fb94028aaae3
+Size: 602
+Filename: enigma2-plugin-drivers-dvb-usb-it913x_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-it913x.bb
+Description: USB DVB driver for it913x chipsets
+OE: enigma2-plugin-drivers-dvb-usb-it913x
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-mn8847x
+Version: 1.0-r0
+Recommends: firmware-mn8847x, kernel-module-mn88472, kernel-module-mn88473
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 179abe280239de81d1218ff8e2965f25
+SHA256sum: 3c3058a3652bff35203d7f6da8ac9fa01e177e127265348e853f86c2c1832de8
+Size: 586
+Filename: enigma2-plugin-drivers-dvb-usb-mn8847x_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-mn8847x.bb
+Description: USB DVB driver for Panasonic mn88472/3 chipsets
+OE: enigma2-plugin-drivers-dvb-usb-mn8847x
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-opticombo
+Version: 2.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-dvb-usb-dvbsky, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 4e3a55a9d6842172f726f640c5276dcf
+SHA256sum: 18b76116860f63f60f930ebc29263c2f8bdc5cb95cf82ce82eba52f665058599
+Size: 598
+Filename: enigma2-plugin-drivers-dvb-usb-opticombo_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-opticombo.bb
+Description: OPTI-Combo DVB-T2/C USB Stick
+OE: enigma2-plugin-drivers-dvb-usb-opticombo
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-pctv452e
+Version: 1.0-r0
+Recommends: kernel-module-dvb-usb-pctv452e
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 0977416dcf37cf773d62c83d122a2860
+SHA256sum: 611f1e35dfc47ad54995514f8b78412d207c54d8e9cc8912db21eabe0107d9b1
+Size: 562
+Filename: enigma2-plugin-drivers-dvb-usb-pctv452e_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-pctv452e.bb
+Description: USB DVB driver for pctv452e chipsets
+OE: enigma2-plugin-drivers-dvb-usb-pctv452e
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-rtl2832
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9015, firmware-dvb-usb-af9035-01, firmware-dvb-usb-af9035-02, kernel-module-dvb-usb-rtl2832, kernel-module-dvb-usb-rtl28xxu, kernel-module-e4000, kernel-module-fc0012, kernel-module-fc0013, kernel-module-mt2266, kernel-module-r820t, kernel-module-rtl2832
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: d29d2f33bebf86d5c9b1cc325b771e69
+SHA256sum: 5c9674f52b71a37564f91b1946dcb6c0c30e159ecdce292c095c5a8b01e27eab
+Size: 634
+Filename: enigma2-plugin-drivers-dvb-usb-rtl2832_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-rtl2832.bb
+Description: USB DVB driver for Realtek RTL2832 chipset
+OE: enigma2-plugin-drivers-dvb-usb-rtl2832
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5520
+Version: 1.0-r1
+Recommends: firmware-avl6882, firmware-dvb-usb-tbs5520, kernel-module-avl6882, kernel-module-dvb-usb-tbs5520, kernel-module-r848
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 725426066fb2ed7749a7da591f426f32
+SHA256sum: 595a7b2cc6ff3b006d6ead364a416d830ced21df35b8ad3f36c79e56ece41831
+Size: 638
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5520_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5520.bb
+Description: Legacy USB DVB driver package for the TBS5520 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5520
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5520se
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5520se
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 468192f66e2e16416e74d0a8e94958b9
+SHA256sum: c16986c21026919500fb01dc1f5e3417e55c5350a26f903279f9e9c3eb0a863e
+Size: 568
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5520se_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5520se.bb
+Description: USB DVB driver package for the TBS5520SE tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5520se
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5530
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5530
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 0fce6a2fe2c8513589574c9f4c6149b6
+SHA256sum: 84910fd098cf11029daea5d5282c1b6a243eb2d634b4806430182d82d5a5cbc3
+Size: 566
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5530_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5530.bb
+Description: USB DVB driver package for the TBS5530 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5530
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5580
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5580
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 2e703d934a98228d94ee7666fbccb7d8
+SHA256sum: 1181020b88184e5f11b8a63211e889c9154f9d7fddf2920fc9a6b7e990b5e311
+Size: 566
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5580_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5580.bb
+Description: USB DVB driver package for the TBS5580 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5580
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5590-v2
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5590-v2
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 92116cf5a08683da361212c48f1ecac5
+SHA256sum: 3f61e462e7a67fadf42f92dc3d4950b7682f7d97d90d695a19f282b9f444b0f3
+Size: 572
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5590-v2_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5590-v2.bb
+Description: USB DVB driver package for the TBS5590 V2 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5590-v2
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5881
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5881
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 9d0402db2326801f9c53d6eb2d6483a3
+SHA256sum: addfc0fc493fef24a127e6012d7cf69f02199424c84c8944c7ea283f7772c946
+Size: 566
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5881_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5881.bb
+Description: USB DVB driver package for the TBS5881 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5881
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5925
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5925
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 82c0b29c6bcb35e82c62a8e66555d95d
+SHA256sum: cace2d23a939ed42ce22170314e9bf3bb4437824be28713e50b9967c7b0c1e0b
+Size: 566
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5925_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5925.bb
+Description: USB DVB driver package for the TBS5925 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5925
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5927
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5927
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 2de79b7161db92ecacd3fcb6223df005
+SHA256sum: b570666fd051930f80ae36ea2fcaef60d799e8ea357232d7ae439b415415848c
+Size: 566
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5927_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5927.bb
+Description: USB DVB driver package for the TBS5927 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5927
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5927se
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5927se
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 1682198bea722cedf1a0e68ec26ecf85
+SHA256sum: 0b02a70c97a3b8e1962154406e9196be842b9be1b76c2be53a2b4ad3e4bcb7d4
+Size: 568
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5927se_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5927se.bb
+Description: USB DVB driver package for the TBS5927SE tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5927se
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5930-lite
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5930-lite
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 0177c180739474f85d1d4bf9a89f4628
+SHA256sum: dc5605ab87e894557ca8215c9dae82319bce34229515737217758dad299084a8
+Size: 574
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5930-lite_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5930-lite.bb
+Description: USB DVB driver package for the TBS5930 Lite tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5930-lite
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5980
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5980
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 06c85962c6faae9e09ec453a5ef7c5ad
+SHA256sum: 30e5bb5e5afcc5409ec8c3164c7f6b2dacfc32d4d79af7901996f60fa212ce0e
+Size: 566
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5980_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5980.bb
+Description: USB DVB driver package for the TBS5980 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5980
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5990
+Version: 2.0-r0
+Recommends: tbs-cx231xx-stack
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 3ef41937d4f987fbff7b87af1b092fab
+SHA256sum: 6441d00d38da4ad792c603426cd31c01bf9b1d9d3a25bbf67f15d6f0d8da0b3f
+Size: 574
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5990_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5990.bb
+Description: USB DVB driver package for the TBS5990 dual tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5990
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-extrahw-bluetooth
+Version: 1.0-r0
+Recommends: kernel-module-bluetooth, kernel-module-btbcm, kernel-module-btintel, kernel-module-btrtl, kernel-module-btusb, kernel-module-hidp
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: dd6c35ceaaf27ff2950ca9946aae3ee7
+SHA256sum: 730beafaefc1143c82502b3228591beb015658db0d66cd0c5466c63f88d73e2e
+Size: 582
+Filename: enigma2-plugin-drivers-extrahw-bluetooth_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-extrahw-bluetooth.bb
+Description: Collection of bluetooth drivers
+OE: enigma2-plugin-drivers-extrahw-bluetooth
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-extrahw-cardreader
+Version: 1.0-r0
+Recommends: kernel-module-belkin-sa, kernel-module-ch341, kernel-module-cp210x, kernel-module-ftdi-sio, kernel-module-iuu-phoenix, kernel-module-keyspan, kernel-module-pl2303, kernel-module-usbserial, pcsc-lite, pcsc-tools
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 11563184284f29b3893be1a671b02bc9
+SHA256sum: 6d78b708dbb8e832f01a0d5c72a047780829328fb848eb6f74e89f5aff4c4e16
+Size: 626
+Filename: enigma2-plugin-drivers-extrahw-cardreader_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-extrahw-cardreader.bb
+Description: Collection of card reader drivers
+OE: enigma2-plugin-drivers-extrahw-cardreader
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-extrahw-keyboard
+Version: 1.0-r0
+Recommends: kernel-module-hid, kernel-module-hid-a4tech, kernel-module-hid-belkin, kernel-module-hid-ezkey, kernel-module-hid-generic, kernel-module-hid-logitech, kernel-module-hid-microsoft, kernel-module-usbhid
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 242fa171d910e54e0947fdf299ebb788
+SHA256sum: c146c2fb9e46189c52f82dbb08a0de588b3833ca2ad4c5aadaf60022c6f740ff
+Size: 602
+Filename: enigma2-plugin-drivers-extrahw-keyboard_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-extrahw-keyboard.bb
+Description: Collection of keyboard drivers
+OE: enigma2-plugin-drivers-extrahw-keyboard
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-asix
+Version: 1.0-r0
+Recommends: kernel-module-asix, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: bb69ca76678d6324923ee4203ff3352e
+SHA256sum: 847a12b6fe7c4ba633ad0aa2bdd12f26f0cabf4650123e6041019e3e61585531
+Size: 582
+Filename: enigma2-plugin-drivers-network-usb-asix_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-asix.bb
+Description: ASIX AX8817X based USB 2.0 Ethernet Devices
+OE: enigma2-plugin-drivers-network-usb-asix
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-ath9k-htc
+Version: 1.0-r0
+Recommends: firmware-htc7010, firmware-htc9271, kernel-module-ath9k-htc
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 07e26d0fa5826c0fe0f1628fd806a3ce
+SHA256sum: 78cc83676d394c8b4cc116332a71e9c3f90a3807e5e3dbfe87c142ddd67b0b5b
+Size: 598
+Filename: enigma2-plugin-drivers-network-usb-ath9k-htc_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-ath9k-htc.bb
+Description: WiFi devices for for Atheros AR9001 and AR9002 devices.
+OE: enigma2-plugin-drivers-network-usb-ath9k-htc
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-carl9170
+Version: 1.0-r0
+Recommends: firmware-carl9170, kernel-module-carl9170
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: d1673434ec832216c7465860b77dd11d
+SHA256sum: b3437e1d2934757e6c003f300940142a33f81d1531a2f7cc94961553be96ef52
+Size: 580
+Filename: enigma2-plugin-drivers-network-usb-carl9170_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-carl9170.bb
+Description: WiFi devices for Atheros AR9170 devices.
+OE: enigma2-plugin-drivers-network-usb-carl9170
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-lan78xx
+Version: 1.0-r0
+Recommends: kernel-module-lan78xx, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: cb1fd031888b1f231aa10c7f18813fe8
+SHA256sum: 819d6af4197d2ccd31fa2ab3eebbca8021b0b969c92bba971be42ab5e825214c
+Size: 596
+Filename: enigma2-plugin-drivers-network-usb-lan78xx_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-lan78xx.bb
+Description: Microchip LAN78XX based USB 2/3 10/100/1000 Ethernet adapters
+OE: enigma2-plugin-drivers-network-usb-lan78xx
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-r8188eu
+Version: 1.0-r0
+Recommends: firmware-rtl8188eu, kernel-module-r8188eu
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 5b65611e6a11524923b5a383c26623d5
+SHA256sum: c9d1ef92d335c33fd5ca0743a92f3376c030dbf8f2b0c5833f611f95529f8ccf
+Size: 612
+Filename: enigma2-plugin-drivers-network-usb-r8188eu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-r8188eu.bb
+Description: Single-Chip IEEE 802.11b/g/n 2T2R WLAN Controller with USB 2.0 Interface
+OE: enigma2-plugin-drivers-network-usb-r8188eu
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rt2500
+Version: 1.0-r0
+Recommends: kernel-module-rt2500usb
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 581a831cbf667bcd572690914e5db775
+SHA256sum: 3a5a4e8b1a7af7e1b54c0b455227f400a344acd97f52d9b0460a8a7f5ef144f8
+Size: 574
+Filename: enigma2-plugin-drivers-network-usb-rt2500_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rt2500.bb
+Description: WiFi devices for Ralink RT2500USB/RT2571 devices.
+OE: enigma2-plugin-drivers-network-usb-rt2500
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rt2800
+Version: 1.0-r0
+Recommends: firmware-rt2870, kernel-module-rt2800usb
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 0abe1d8bdbba74991e35049c2d54338c
+SHA256sum: 3fed955616eb6324b08a9365c73a338d04797dfcaa4d6a3bbf7e4c8c986b0df4
+Size: 592
+Filename: enigma2-plugin-drivers-network-usb-rt2800_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rt2800.bb
+Description: WiFi devices based on Ralink 802.11n USB chipsets.
+OE: enigma2-plugin-drivers-network-usb-rt2800
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rt8723bs
+Version: 1.0-r2
+Recommends: rt8723bs
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 51efa59874c7b667e8234e36c93ec492
+SHA256sum: 5f33abcd1d949a74b71d9112beb2364c879293a7505758226973cf5f3245ca96
+Size: 560
+Filename: enigma2-plugin-drivers-network-usb-rt8723bs_1.0-r2_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rt8723bs.bb
+Description: WiFi devices for Realtek 8723bs chipsets.
+OE: enigma2-plugin-drivers-network-usb-rt8723bs
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8152
+Version: 1.0-r0
+Recommends: kernel-module-r8152, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 91410e3d3fbe9cf92a29122f00ef3ea7
+SHA256sum: 5e8b0778249c88350e560c611b65e420712b165c86f81aa39d928ebc95220156
+Size: 598
+Filename: enigma2-plugin-drivers-network-usb-rtl8152_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8152.bb
+Description: Realtek RTL8152/RTL8153 USB 3.0/2.0 Gigabit Ethernet Network Adapter
+OE: enigma2-plugin-drivers-network-usb-rtl8152
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8156
+Version: 1.0-r0
+Recommends: kernel-module-r8156, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 36c0503dc7b014916e2e917ebb7eb8ab
+SHA256sum: 30602616ad5c0a1d74e517c5df537dac618249bf50ffbf4ea648805cb807112c
+Size: 608
+Filename: enigma2-plugin-drivers-network-usb-rtl8156_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8156.bb
+Description: Realtek RTL8152/RTL8153/RTL8156 USB 3.0 10/100/1GB/2.5GB Ethernet Network Adapter
+OE: enigma2-plugin-drivers-network-usb-rtl8156
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8187
+Version: 1.0-r0
+Recommends: kernel-module-rtl8187
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b1f72c1c3d350123cc48405f06158d4b
+SHA256sum: 0009e63d998fd6ac1bcf49f5083c2dd95409d34fa6c0024ba794303c162db031
+Size: 572
+Filename: enigma2-plugin-drivers-network-usb-rtl8187_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8187.bb
+Description: WiFi devices for Realtek 802.11a/bg chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8187
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8188fu
+Version: 1.0-r1
+Recommends: firmware-rt8188fu, rt8188fu
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 649ef07b0babdbfcb96f5c451025d55c
+SHA256sum: a9489e7c55c43ab564ab2f9b990d1ea8493e66905aaf1d9ca00ab0227917e865
+Size: 572
+Filename: enigma2-plugin-drivers-network-usb-rtl8188fu_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8188fu.bb
+Description: WiFi devices for Realtek 8188fu chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8188fu
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8192ce
+Version: 1.0-r2
+Recommends: firmware-rtl8192cu, firmware-rtl8192cufw, firmware-rtl8712u, kernel-module-rtl8192ce
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 26a41f9d1aeee65f8dfa2277678f8e1f
+SHA256sum: d33a70519c67539e29ae1de1a685ba8a993d62458ae580048e0bdb21531448de
+Size: 618
+Filename: enigma2-plugin-drivers-network-usb-rtl8192ce_1.0-r2_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8192ce.bb
+Description: Single-Chip IEEE 802.11b/g/n 2T2R WLAN Controller with PCIe Interface
+OE: enigma2-plugin-drivers-network-usb-rtl8192ce
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8192fu
+Version: 1.0-r0
+Recommends: rtl8192fu
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b0a9e44be1ff1e5706adc6a74a1aab1c
+SHA256sum: 3c4805c83ac12a2912a85267186821041b1fe8809287aa883e9ac2e469e141e1
+Size: 562
+Filename: enigma2-plugin-drivers-network-usb-rtl8192fu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8192fu.bb
+Description: WiFi devices for Realtek 8192FU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8192fu
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8812au
+Version: 1.0-r1
+Recommends: rtl8821au, rtl88xxau
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 6482d9b3a5734cb69456bce681174ccc
+SHA256sum: a5d66720c61666e912c6cbdf2f5eb20c10685606f0d50e7e0dd4c4751e240924
+Size: 580
+Filename: enigma2-plugin-drivers-network-usb-rtl8812au_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8812au.bb
+Description: WiFi devices for Realtek 8812AU/8821AU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8812au
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8814au
+Version: 1.0-r0
+Recommends: rt8814au
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 457c88fa64384bfedaa8f8075440ef56
+SHA256sum: 9d97155a452a7c67f073cd625b520593d964e5a3532ad5587852919677594efe
+Size: 564
+Filename: enigma2-plugin-drivers-network-usb-rtl8814au_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8814au.bb
+Description: WiFi devices for Realtek 8814AU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8814au
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8821au
+Version: 1.0-r0
+Recommends: rtl8821au
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: c0b975c5030c47f06c40e7516d472a35
+SHA256sum: 3d498b53e3bad6d0034bd03b5e324e04ae340e367bf751731dbc093e9b47cf01
+Size: 572
+Filename: enigma2-plugin-drivers-network-usb-rtl8821au_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8821au.bb
+Description: WiFi devices for Realtek 8811AU and 8821AU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8821au
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8822bu
+Version: 1.0-r2
+Recommends: firmware-rtl8192eu, rtl88x2bu
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 02cd1f9517d849d10197893e2ac218ef
+SHA256sum: ef70bfacd035d13eefe0b6d4cd259150ff81b88057a65c7b3eeb6fd00a812e07
+Size: 582
+Filename: enigma2-plugin-drivers-network-usb-rtl8822bu_1.0-r2_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8822bu.bb
+Description: WiFi devices for Realtek 88x2BU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8822bu
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8852bu
+Version: 1.0-r0
+Recommends: rtl8852bu
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: a29019e796dacb709e47d0b08f45bd7a
+SHA256sum: 8ba67fe60949ac6d75c94b2039b32eb8f06fbba55ccc5c02d0894ac837aa61f2
+Size: 570
+Filename: enigma2-plugin-drivers-network-usb-rtl8852bu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8852bu.bb
+Description: WiFi devices for Realtek 8832BU/8852BU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8852bu
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8852cu
+Version: 1.0-r0
+Recommends: rtl8852cu
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 3c2514e2a2fa9aff7b36b08b4f46f1a8
+SHA256sum: dbdbabceb4bd8fc8a5275dc53e1ee2840e1ceb62af0ba13b04cd37fbcdb3e71c
+Size: 562
+Filename: enigma2-plugin-drivers-network-usb-rtl8852cu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8852cu.bb
+Description: WiFi devices for Realtek 8852CU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8852cu
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-smsc75xx
+Version: 1.0-r0
+Recommends: kernel-module-smsc75xx, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: a7db98a6d670a66ebada860b7622d441
+SHA256sum: fb65a437a9165bf104fa822cfa80cc17289d672795860b055ca820c3433f25c1
+Size: 586
+Filename: enigma2-plugin-drivers-network-usb-smsc75xx_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-smsc75xx.bb
+Description: SMSC75XX USB 2.0 Gigabit Ethernet Devices
+OE: enigma2-plugin-drivers-network-usb-smsc75xx
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-zd1211rw
+Version: 1.0-r0
+Recommends: firmware-zd1211, kernel-module-zd1211rw
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: f62993a5921ee3eecb5b00b63bb7a5a7
+SHA256sum: b59cd330b664385162cb6b68d90d7a03475893f473b2ac13be032f7544a7a55a
+Size: 592
+Filename: enigma2-plugin-drivers-network-usb-zd1211rw_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-zd1211rw.bb
+Description: Driver for ZyDAS ZD1211, ZyDAS ZD1211B, Atheros AR5007UG
+OE: enigma2-plugin-drivers-network-usb-zd1211rw
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-s2-dvb-usb-s960
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-ds3000, firmware-dvb-fe-ds3xxx, kernel-module-dvb-usb-dvbsky, kernel-module-ts2020
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: d319c3f1410a6207f7a9d8c1544dd892
+SHA256sum: 1257b555f07378fb950580ba8f129d9d00fc8edcf1165f07aad409b1a862dc3e
+Size: 600
+Filename: enigma2-plugin-drivers-s2-dvb-usb-s960_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-s2-dvb-usb-s960.bb
+Description: OPTI-Combo DVB-T2/C USB Stick
+OE: enigma2-plugin-drivers-s2-dvb-usb-s960
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-bouquetcleanup
+Version: 1.0+git6+7fa71da0+7fa71da598-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: 9ec781a97f59c9b77fc7bf72f76dc39a
+SHA256sum: fa3bf5c9b74152563ca0caa5d8429a747499435c18c8e7ea874ab8c618ff07cd
+Size: 11100
+Filename: enigma2-plugin-extensions-bouquetcleanup_1.0+git6+7fa71da0+7fa71da598-r0_all.ipk
+Source: enigma2-plugin-extensions-bouquetcleanup.bb
+Description: enigma2-plugin-extensions-bouquetcleanup version 1.0+git-r0
+OE: enigma2-plugin-extensions-bouquetcleanup
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-bouquetmakerxtream
+Version: 1.82-20261108-git234+cad9baa0+cad9baaaf6-r6
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: df17e35af28957f2d2e89a87c3399002
+SHA256sum: dd92b8c60a4d61a6f551cb15167e1ba640bfa48a9a97c5589b26dd3efbba0c55
+Size: 4240752
+Filename: enigma2-plugin-extensions-bouquetmakerxtream_1.82-20261108-git234+cad9baa0+cad9baaaf6-r6_all.ipk
+Source: enigma2-plugin-extensions-bouquetmakerxtream.bb
+Description: IPTV bouquet maker
+OE: enigma2-plugin-extensions-bouquetmakerxtream
+HomePage: https://github.com/kiddac/Bouquet_Maker_Xtream
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-e2embyclient
+Version: 1.0+git172+7310dd70+7310dd7c8c-r0
+Depends: python3-core, python3-pillow, python3-requests, python3-yt-dlp
+Section: base
+Architecture: all
+Maintainer: DimitarCC
+MD5Sum: 765c50ab92178dd7b143d95b317073da
+SHA256sum: 824d925984c0b31584fc04974d22ec15458cacbb3db8671754ded09e3eddc9d0
+Size: 325646
+Filename: enigma2-plugin-extensions-e2embyclient_1.0+git172+7310dd70+7310dd7c8c-r0_all.ipk
+Source: enigma2-plugin-extensions-e2embyclient.bb
+Description: enigma2-plugin-extensions-e2embyclient version 1.0+git-r0
+OE: enigma2-plugin-extensions-e2embyclient
+HomePage: https://github.com/DimitarCC/e2-emby-client
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-extensions-e2piconizer
+Version: 1.29-20260720-git65+bcbdb6e0+bcbdb6ede5-r0
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 57791329f2c407b2afbcfdb294f3503b
+SHA256sum: 9087eca28b7ed6df3546f5eface85ba3b0d9c20a801482197ee129cda8df0f8b
+Size: 1976780
+Filename: enigma2-plugin-extensions-e2piconizer_1.29-20260720-git65+bcbdb6e0+bcbdb6ede5-r0_all.ipk
+Source: enigma2-plugin-extensions-e2piconizer.bb
+Description: enigma2-plugin-extensions-e2piconizer version git-r0
+OE: enigma2-plugin-extensions-e2piconizer
+HomePage: https://github.com/kiddac/E2_Piconizer
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-enigmawelt
+Version: 1.5.0-git121+9f073310+9f0733197f-r0
+Section: base
+Architecture: all
+Maintainer: enigmawelt jbleyel CommanderData2338
+MD5Sum: f8439cf65477201a19136fdd8f072b0f
+SHA256sum: d5a4744a856780b65c98e808957c02a8891e9ede8f5a8612f2ee827f71d87aa9
+Size: 349032
+Filename: enigma2-plugin-extensions-enigmawelt_1.5.0-git121+9f073310+9f0733197f-r0_all.ipk
+Source: enigma2-plugin-extensions-enigmawelt.bb
+Description: The biggest DreamOS/Enigma2 Video Blog
+OE: enigma2-plugin-extensions-enigmawelt
+HomePage: https://enigmawelt.de
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-estalker
+Version: 1.55-20261024-git72+f5bc2040+f5bc204b9e-r0
+Depends: enigma2-plugin-systemplugins-serviceapp, gstplayer, gstplayer2, python3-multiprocessing, python3-pillow, python3-requests
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 6c6b9be6d51a72929d25f24ab1a3d71b
+SHA256sum: 64ba29ed329ff922e3e0873225869fc7351c9853ca8388d666198e53f7d1dd38
+Size: 3401720
+Filename: enigma2-plugin-extensions-estalker_1.55-20261024-git72+f5bc2040+f5bc204b9e-r0_all.ipk
+Source: enigma2-plugin-extensions-estalker.bb
+Description: IPTV Ministra stalker player by KiddaC
+OE: enigma2-plugin-extensions-estalker
+HomePage: https://www.linuxsat-support.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-iptv-org-playlists
+Version: 1.0+git13+87e5d690+87e5d699b9-r0
+Depends: python3-requests
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: 4e9b68804b215604eaee24ec4e74b1c1
+SHA256sum: 274586bae5f4d1e23e650828947b1feaefca908a37b081042c7beb53498ada6e
+Size: 24416
+Filename: enigma2-plugin-extensions-iptv-org-playlists_1.0+git13+87e5d690+87e5d699b9-r0_all.ipk
+Source: enigma2-plugin-extensions-iptv-org-playlists.bb
+Description: enigma2-plugin-extensions-iptv-org-playlists version 1.0+git-r0
+OE: enigma2-plugin-extensions-iptv-org-playlists
+HomePage: https://github.com/Huevos/iptv-org-playlists-plugin-for-enigma2
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-jediepgxtream
+Version: 2.15-20251011-git25+7cf0d7d0+7cf0d7db6c-r3
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 1648d6432e06327a8fdd5af22d27bc18
+SHA256sum: 4a3f753e9c845548a12bc1863eee8cc432328160e65658581f2bbc3678be8775
+Size: 271398
+Filename: enigma2-plugin-extensions-jediepgxtream_2.15-20251011-git25+7cf0d7d0+7cf0d7db6c-r3_all.ipk
+Source: enigma2-plugin-extensions-jediepgxtream.bb
+Description: enigma2-plugin-extensions-jediepgxtream version git-r3
+OE: enigma2-plugin-extensions-jediepgxtream
+HomePage: https://github.com/kiddac/Jedi-EPG-XStream
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-lamedbmerger
+Version: 1.0+git7+16be3870+16be387903-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: eaab00137d0fa6ed0507b3721edbad8a
+SHA256sum: ae51857a5ce50288a905eb58c1fc693f84eb4f9dedee92e9707f2592df5649ce
+Size: 14732
+Filename: enigma2-plugin-extensions-lamedbmerger_1.0+git7+16be3870+16be387903-r0_all.ipk
+Source: enigma2-plugin-extensions-lamedbmerger.bb
+Description: enigma2-plugin-extensions-lamedbmerger version 1.0+git-r0
+OE: enigma2-plugin-extensions-lamedbmerger
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-mediaplayer3
+Version: 1.0+git20+781d1e40+781d1e49c5-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 5474445f4159bde58c3dd5875ec78c00
+SHA256sum: 01bb37603e52c648b02b1034dc997f5878d92babc331713f7848fa36a8d560bc
+Size: 8848812
+Filename: enigma2-plugin-extensions-mediaplayer3_1.0+git20+781d1e40+781d1e49c5-r0_all.ipk
+Source: enigma2-plugin-extensions-mediaplayer3.bb
+Description: MediaPlayer3 - A modern audio player for Enigma2 receivers
+OE: enigma2-plugin-extensions-mediaplayer3
+HomePage: https://github.com/onni-k/mediaplayer3
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-movieorganisor
+Version: V3.99-git15+e24a88c0+e24a88cd25-r0
+Depends: python3-core
+Section: base
+Architecture: all
+Maintainer: TwolDE2
+MD5Sum: 176d6674c9ab42edc28acac445cd831a
+SHA256sum: a6f5cbb0ea4cf6b605149909bbfb25e3d48c679579efa0b1111e2039532dac23
+Size: 17974
+Filename: enigma2-plugin-extensions-movieorganisor_V3.99-git15+e24a88c0+e24a88cd25-r0_all.ipk
+Source: enigma2-plugin-extensions-movieorganisor.bb
+Description: Movie Organiser plugin by Grog68
+OE: enigma2-plugin-extensions-movieorganisor
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-piconsmissing
+Version: 1.0+git27+5f317480+5f3174828b-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: d359581bf8671269c6be5400587ecc56
+SHA256sum: 131bc1a75c05256db083f388756d01449fe3ed1b5faf741b87463c06530158e7
+Size: 20110
+Filename: enigma2-plugin-extensions-piconsmissing_1.0+git27+5f317480+5f3174828b-r0_all.ipk
+Source: enigma2-plugin-extensions-piconsmissing.bb
+Description: enigma2-plugin-extensions-piconsmissing version 1.0+git-r0
+OE: enigma2-plugin-extensions-piconsmissing
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-plutotv-vix
+Version: 1.0+git123+44da6540+44da654055-r0
+Depends: python3-core, python3-requests
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 87efa6aa177c91b895f948f89460b41e
+SHA256sum: 4670e41977dcf6dee95b31bf2f18026927bd954c73bdd3a1611081dcf6ee042f
+Size: 168686
+Filename: enigma2-plugin-extensions-plutotv-vix_1.0+git123+44da6540+44da654055-r0_all.ipk
+Source: enigma2-plugin-extensions-plutotv-vix.bb
+Description: enigma2-plugin-extensions-plutotv-vix version 1.0+git-r0
+OE: enigma2-plugin-extensions-plutotv-vix
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: enigma2-plugin-extensions-serienrecorder
+Version: 4.8.0-git611+1067f660+1067f66c25-r0
+Depends: python3-email, python3-json, python3-sqlite3, python3-xmlrpc
+Section: extra
+Architecture: all
+Maintainer: einfall & w22754 & egn & MacDisein
+MD5Sum: 49fa0900ea78ecb396b4d3428804b6f8
+SHA256sum: 6d92ffe53ce12de5386ce08d12e58ccbb0f5cca3921b319063c81747d9d9166b
+Size: 843798
+Filename: enigma2-plugin-extensions-serienrecorder_4.8.0-git611+1067f660+1067f66c25-r0_all.ipk
+Source: enigma2-plugin-extensions-serienrecorder.bb
+Description: Erstellt automatisiert Timer fuer deine Lieblings-Serien - nie mehr eine Folge verpassen!
+OE: enigma2-plugin-extensions-serienrecorder
+HomePage: http://www.serienserver.de
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-xstreamity
+Version: 5.76-20261208-git650+987bfec0+987bfecf19-r1
+Depends: python3-multiprocessing, python3-pillow, python3-requests
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 89b47ea8134b758ab506077143410b14
+SHA256sum: e66b1debf4bf112bc5dd713342ca4f7b70f54c300bab0fed80a368fafc61bd6b
+Size: 8850864
+Filename: enigma2-plugin-extensions-xstreamity_5.76-20261208-git650+987bfec0+987bfecf19-r1_all.ipk
+Source: enigma2-plugin-extensions-xstreamity.bb
+Description: IPTV Xtream Codes playlists player by KiddaC
+OE: enigma2-plugin-extensions-xstreamity
+HomePage: https://www.linuxsat-support.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-picons-tv-australia
+Version: 3.0+git500+cee51200+cee512043a-r1
+Section: base
+Architecture: all
+Maintainer: Beyonwiz
+MD5Sum: eaba2a01cd450fd4a41b44ac91c62c85
+SHA256sum: 843ce162451e3ffa6ddf7b39da030f6caee1929a6f4d717b44ff44f7dedefa85
+Size: 507402
+Filename: enigma2-plugin-picons-tv-australia_3.0+git500+cee51200+cee512043a-r1_all.ipk
+Source: enigma2-plugin-picons-tv-australia.bb
+Description: Australia Picons
+OE: enigma2-plugin-picons-tv-australia
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: required
+
+Package: enigma2-plugin-settings-defaultsat
+Version: 6.9+git137+6b809e40+6b809e4e4d-r0
+Section: base
+Architecture: all
+Maintainer: openATV Team
+MD5Sum: 1a837ab598c1d412a8c7bb05374e556b
+SHA256sum: 52cfb1bd9bf880a3cd27eaba99c31ad7ab066fb0ffad17d960ef85bbefd60e70
+Size: 48260
+Filename: enigma2-plugin-settings-defaultsat_6.9+git137+6b809e40+6b809e4e4d-r0_all.ipk
+Source: enigma2-plugin-settings-defaultsat.bb
+Description: openATV default SAT Settings Archiv
+OE: enigma2-plugin-settings-defaultsat
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-plex-experience
+Version: 6.9+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 3bd27d2b412bfb1aa3b5993f9faea41b
+SHA256sum: 94da7b3b8fdbc3dc694857b8378b6af9a69c9bae56ed3872f9f77558225675c9
+Size: 10470010
+Filename: enigma2-plugin-skinpacks-dreamplex-plex-experience_6.9+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-blue
+Version: 6.9+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 713dbba1828b26e8978eaaf4435a9ab5
+SHA256sum: 51267555c36f36de32984487622d6bbfd06572a392bb310b0c4639f85b0754b8
+Size: 456560
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-blue_6.9+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-green
+Version: 6.9+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 264bb5154c80a1c8fb7072c45a9efbb1
+SHA256sum: d2bf83bdbeb916c78eb9411ec9317ac87010841577abdb0e2479424dd5afa7ef
+Size: 456570
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-green_6.9+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-purple
+Version: 6.9+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 5cfc0b68d0129681d91a05c0c56e29e6
+SHA256sum: aa6c9468e07ccb3183817f89a7c733766bf596ce093bd18237157621bff8fd39
+Size: 456950
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-purple_6.9+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-red
+Version: 6.9+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 1d02c0723ed26f07003fc3eccbf49aa8
+SHA256sum: 2e23c17fde38451b4249712186cc7346caf7534cf25569367cc1ecd04f432baf
+Size: 455858
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-red_6.9+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-e2-darkos
+Version: 1.1+git310+25e85da0+25e85daf2f-r0
+Recommends: enigma2-boxlogos
+Section: base
+Architecture: all
+Maintainer: DimitarCC
+MD5Sum: 82350f23eab474d1556fa1c3157e4d7f
+SHA256sum: d2502c06a4b75847e9daa075231554810feab6de5e836c6c4d6c32c0807b3e98
+Size: 3318604
+Filename: enigma2-plugin-skins-e2-darkos_1.1+git310+25e85da0+25e85daf2f-r0_all.ipk
+Source: enigma2-plugin-skins-e2-darkos.bb
+Description: enigma2-plugin-skins-e2-darkos version 1.1+git-r0
+OE: enigma2-plugin-skins-e2-darkos
+HomePage: https://www.world-of-satellite.com
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-blue-hd
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: c04283125422dd5b426c8b5e3fa8401b
+SHA256sum: 178cccac547ba9f1c797911b785ef0ff7f8f921979e71ae0bd4cbd068dcf3acf
+Size: 1551422
+Filename: enigma2-plugin-skins-openvix-blue-hd_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: blue-hd
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-default1080
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 24d666d3c654160a8287db058a2a9a6a
+SHA256sum: 98945512997b2f33f28bf976699848743e7bab9e9c2ba0af2f2cb435e263c3fb
+Size: 157658
+Filename: enigma2-plugin-skins-openvix-default1080_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: default1080
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-halo
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 4f370345bcbe25c317cab6e14ffd805e
+SHA256sum: 281c2891c51eae69b734b99e734d7b2caf05f6110fa192a023bcf6a11ba5737e
+Size: 6496886
+Filename: enigma2-plugin-skins-openvix-halo_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: halo
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-iskin-common
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 02cc5475c393a140bb4f518749114cd1
+SHA256sum: 62e09116011fd7598856741cab608302dbee446939f1e7d9c2103ede3a4351ee
+Size: 7120034
+Filename: enigma2-plugin-skins-openvix-iskin-common_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: iskin-common
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-iskin-dark
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-iskin-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 9e49b9b63df4f081ee5ec1afafe4a869
+SHA256sum: 8b914106298a495e316861964f088612f8a7ee414a3592bc4711821b40ebec52
+Size: 692140
+Filename: enigma2-plugin-skins-openvix-iskin-dark_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: iskin-dark
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-iskin-light
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-iskin-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: c7831f4fa44c2ffd5b1a5852ca63b40c
+SHA256sum: 3c5e1cef7fb1f80222821068e9997f0b65039283923d7412301ea240c04e380c
+Size: 623758
+Filename: enigma2-plugin-skins-openvix-iskin-light_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: iskin-light
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-magic-fhd
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 3a5ed84838af5703812a08551f2be5d8
+SHA256sum: b86f39fa6e24e29e2fb3558255ca3744f73400de475b40a40e3115ea8b99f375
+Size: 1706412
+Filename: enigma2-plugin-skins-openvix-magic-fhd_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: magic-fhd
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-magic-hd-night
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-mhd-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 618cc81d4b9134cffc6bcc9af45010c5
+SHA256sum: dc08f3797bbd498371c56060323e6c72ec7d87011e0050311763ebb3d293ad5a
+Size: 91706
+Filename: enigma2-plugin-skins-openvix-magic-hd-night_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: magic-hd-night
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-magic-hd-noire
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-mhd-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 6d803c73ca70ff635588af1d09c0b01c
+SHA256sum: 73e61f09dd986fd4a55b7af0dfb4ba23cfb5f3c14c97992e45227a12f05b3beb
+Size: 91686
+Filename: enigma2-plugin-skins-openvix-magic-hd-noire_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: magic-hd-noire
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-mhd-common
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 44713d1e3005cdcf7d651e4490c06996
+SHA256sum: 311b7178490783eb8871709a143062f5bce26ae85c7b4ca6aec6fe6dae14a106
+Size: 618324
+Filename: enigma2-plugin-skins-openvix-mhd-common_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: mhd-common
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-pli-hd-night
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 9bc9b4df8db98c94bad3ea9fae0d779a
+SHA256sum: 2bb6b03c4f52fdad3f1b842de6f89daffef3bfc49254a5de688ed50da85fadd3
+Size: 345488
+Filename: enigma2-plugin-skins-openvix-pli-hd-night_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: pli-hd-night
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-red-hd
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 9a653b735ecbe33409a42c4dd62e8c6b
+SHA256sum: 5cde8d43c3e2250e8b4cabb3bb4c018b5eddab9ceb3be46212d00af9c4af8bf4
+Size: 1396488
+Filename: enigma2-plugin-skins-openvix-red-hd_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: red-hd
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-simple-ten-eighty
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 20d3653d666105b2af307669995fee87
+SHA256sum: 49069264206082aded2b97d16196a214e80f1ade78f2fa48e94f30781244a3b0
+Size: 1073132
+Filename: enigma2-plugin-skins-openvix-simple-ten-eighty_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: simple-ten-eighty
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vix-common
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 913f4f9b6eef77996ef7a83c451b933e
+SHA256sum: c90073ae3081d637d2ccca3fda91667fd6949b741f2781c4d9d70de870abc235
+Size: 85298
+Filename: enigma2-plugin-skins-openvix-vix-common_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vix-common
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vix-day-hd
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-vix-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 4d0f96e8b14335ccab9e26fac4eee755
+SHA256sum: da463bf4e3a92dc25ba5a0513a107a7723b0855becdafd4f08208c0bbe629483
+Size: 131348
+Filename: enigma2-plugin-skins-openvix-vix-day-hd_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vix-day-hd
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vix-night-hd
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-vix-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: f34df438a6af888251250bb8c884c691
+SHA256sum: 137f3597877870977b265bf9c4957f3857d96b096eb58347989f5f43b40f84bd
+Size: 97100
+Filename: enigma2-plugin-skins-openvix-vix-night-hd_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vix-night-hd
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-1080-bello
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-vixbmc-1080-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: a1b3e9b0367ce6851da0296126a54cd3
+SHA256sum: a179c9cf6929ada817a3620e80851451470a1744e7f3b990d65b2bd78834848f
+Size: 4681268
+Filename: enigma2-plugin-skins-openvix-vixbmc-1080-bello_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-1080-bello
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-1080-common
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 562069d7a1b116636efc8ba0374ef0c8
+SHA256sum: 069227e89efb9219b5a75a002951b3e77412f94d5966458c924cc5a27a494910
+Size: 1271110
+Filename: enigma2-plugin-skins-openvix-vixbmc-1080-common_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-1080-common
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-1080-confluence
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-vixbmc-1080-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 121d14c23788651fda5065e59b2bd200
+SHA256sum: 269c4b15881da1b5ca6c58cc98eb83100e872e88270233a9b29a57bd1f48c366
+Size: 2450046
+Filename: enigma2-plugin-skins-openvix-vixbmc-1080-confluence_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-1080-confluence
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-1080
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 844763b34a75e61d460c0bba44e424f9
+SHA256sum: 05e2d71b0f2880da9e99c6230bd0088c97a6e838aab02337d440c47464ddcbfc
+Size: 2545026
+Filename: enigma2-plugin-skins-openvix-vixbmc-1080_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-1080
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-hd-common
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: c29051ed6fc4f6d1793b36d6ada667ed
+SHA256sum: de330eb9666d36cf9912896fce5d5b20ed492dd9733e40a2881b2960c67a4455
+Size: 3945688
+Filename: enigma2-plugin-skins-openvix-vixbmc-hd-common_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-hd-common
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-hd-night
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-vixbmc-hd-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: b28d5e490e70a3482469a1060cf521cf
+SHA256sum: dff2be05e49a403afd03a108e4f3087833202c37f5c71177115d551959988311
+Size: 66698
+Filename: enigma2-plugin-skins-openvix-vixbmc-hd-night_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-hd-night
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-hd-slim
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-vixbmc-hd-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 89130976e6cdd21cc245064d5927eb21
+SHA256sum: 09912c187da6c10a9eeb5fff9d018b608a1d7ca0084877accf76418fbb3448dd
+Size: 97004
+Filename: enigma2-plugin-skins-openvix-vixbmc-hd-slim_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-hd-slim
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-vixbmc-metropolis
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-vixbmc-hd-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 22ed25fcb236f6fee7aca487d6eec5db
+SHA256sum: e4c341fb805c096d4e1d206094c0d2483c5414ac375059cd92981994f10d4127
+Size: 7927878
+Filename: enigma2-plugin-skins-openvix-vixbmc-metropolis_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: vixbmc-metropolis
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-youvix-blue-mod
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 6272858e814e23a90e68cda47dcdaa17
+SHA256sum: 5b54c887b129738571f9ea041745b74d20b92429a97f5e7648c6b7675d1c17b4
+Size: 4128546
+Filename: enigma2-plugin-skins-openvix-youvix-blue-mod_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: youvix-blue-mod
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-youvix-blue
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-youvix-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 5ed08acdd50398edca794c5762f8696e
+SHA256sum: 46a328a764f002adb1ba99593b118263c615b36dd4c94a52a7d2541567736871
+Size: 703238
+Filename: enigma2-plugin-skins-openvix-youvix-blue_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: youvix-blue
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-youvix-common
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: a933c7304b528383ab9a02d59001f9c4
+SHA256sum: 6bf484929ea852d00c809b46016c986665aea017d93adead0dc7f304a3f8030c
+Size: 852462
+Filename: enigma2-plugin-skins-openvix-youvix-common_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: youvix-common
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-youvix-green
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-youvix-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 53caa13816adfafd236501b8e5f1fc6b
+SHA256sum: 7441d1e16b3905d3c254c9a9e66f269e606fe8cc8af07610e93a6d2b454acbd6
+Size: 774356
+Filename: enigma2-plugin-skins-openvix-youvix-green_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: youvix-green
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-youvix-purple
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-youvix-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: dccbe988e1e30c51e1bee8851109cefd
+SHA256sum: f0c1ec04f33b53db975d9269f6228e6ad385e5d290b75e438373c0e635562f86
+Size: 743696
+Filename: enigma2-plugin-skins-openvix-youvix-purple_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: youvix-purple
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-openvix-youvix-red
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Depends: enigma2-plugin-skins-openvix-youvix-common
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: ae5b8b7f96d567d7df1b0dddedcc370d
+SHA256sum: 6f15447fa554570b71b8861d7c023d1ee60e51aaadbd7914ee05789c689b1027
+Size: 753942
+Filename: enigma2-plugin-skins-openvix-youvix-red_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Enigma2 Skin Pack: youvix-red
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-simple-gray
+Version: 1.0+git278+3bf476a0+3bf476a458-r0
+Section: base
+Architecture: all
+Maintainer: Taapat
+MD5Sum: b24072ef0d766807813a93ab772460e6
+SHA256sum: f91835726c5d75f21ba7aa45e2e0f0630e00ebd3bbfc3b0d44776693b1833d0b
+Size: 403726
+Filename: enigma2-plugin-skins-simple-gray_1.0+git278+3bf476a0+3bf476a458-r0_all.ipk
+Source: enigma2-plugin-skins-simple-gray.bb
+Description: enigma2-plugin-skins-simple-gray version 1.0+git-r0
+OE: enigma2-plugin-skins-simple-gray
+HomePage: https://www.world-of-satellite.com
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-automaticvolumeadjustment
+Version: 1.0+git7+80bacf00+80bacf0910-r0
+Depends: python3-core
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: e39cd32046760084d88a41476ec02e11
+SHA256sum: 7fc92656a1ed8780a82eb9f1816d586a7602f8bc919bc97da913fc757c0bd5fa
+Size: 24090
+Filename: enigma2-plugin-systemplugins-automaticvolumeadjustment_1.0+git7+80bacf00+80bacf0910-r0_all.ipk
+Source: enigma2-plugin-systemplugins-automaticvolumeadjustment.bb
+Description: enigma2-plugin-systemplugins-automaticvolumeadjustment version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-automaticvolumeadjustment
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-eitconfig
+Version: 1.0+git13+1ba37540+1ba37548ad-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: 4b589dded7e0370a265afb5b2a71dfb6
+SHA256sum: e587360299966a738fddb165af14a9e5606a066a772bb738956c8731bf8b85fc
+Size: 19338
+Filename: enigma2-plugin-systemplugins-eitconfig_1.0+git13+1ba37540+1ba37548ad-r0_all.ipk
+Source: enigma2-plugin-systemplugins-eitconfig.bb
+Description: enigma2-plugin-systemplugins-eitconfig version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-eitconfig
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-m3uiptv
+Version: 1.0+git528+4f19f260+4f19f265bd-r0
+Depends: python3-multiprocessing, python3-requests, python3-zoneinfo
+Section: base
+Architecture: all
+Maintainer: DimitarCC
+MD5Sum: 397fabe04af0ad3d06e0bc5b55ed8b30
+SHA256sum: 85821481d5efdc499006ad2d0db61e011d09ecb70a252135846df47cae313b62
+Size: 298330
+Filename: enigma2-plugin-systemplugins-m3uiptv_1.0+git528+4f19f260+4f19f265bd-r0_all.ipk
+Source: enigma2-plugin-systemplugins-m3uiptv.bb
+Description: enigma2-plugin-systemplugins-m3uiptv version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-m3uiptv
+HomePage: https://github.com/DimitarCC
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-remotecontrolselection
+Version: 1.0+git22+2bb40440+2bb40447d6-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: d5a022609be2c18728f668974a105f70
+SHA256sum: 4a2c44dfc1ae49b83fcf1da6bb929f30696c838af4a6f0b6a45438144a6cd4a0
+Size: 9610
+Filename: enigma2-plugin-systemplugins-remotecontrolselection_1.0+git22+2bb40440+2bb40447d6-r0_all.ipk
+Source: enigma2-plugin-systemplugins-remotecontrolselection.bb
+Description: enigma2-plugin-systemplugins-remotecontrolselection version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-remotecontrolselection
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-terrestrialbouquet
+Version: 1.0+git13+e59b0cd0+e59b0cd374-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: cb5fce4ac22bdbd86bacf17f37b062e1
+SHA256sum: e963bb6d84652e12257b20b672cd41241c77774e1c535956be44c1e0756f3d6d
+Size: 14174
+Filename: enigma2-plugin-systemplugins-terrestrialbouquet_1.0+git13+e59b0cd0+e59b0cd374-r0_all.ipk
+Source: enigma2-plugin-systemplugins-terrestrialbouquet.bb
+Description: enigma2-plugin-systemplugins-terrestrialbouquet version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-terrestrialbouquet
+HomePage: https://github.com/Huevos/TerrestrialBouquet
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-wanip
+Version: 1.0+git4+e4902be0+e4902befe9-r0
+Depends: python3-requests
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: ec79261b1d61f2e77c2745dcee380e0f
+SHA256sum: 5a7797626fda276e57ae5d9faf0a97d7e2f622d2b1e1ad2d1501f2f4ce837f12
+Size: 3380
+Filename: enigma2-plugin-systemplugins-wanip_1.0+git4+e4902be0+e4902befe9-r0_all.ipk
+Source: enigma2-plugin-systemplugins-wanip.bb
+Description: enigma2-plugin-systemplugins-wanip version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-wanip
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-skindefault
+Version: 1.0+git317+58b4e9a0+58b4e9a167-r3
+Depends: font-roboto-enigma
+Section: base
+Architecture: all
+Maintainer: OE-Alliance
+MD5Sum: d458041792c7a251cff98c40e0b02887
+SHA256sum: c1045bcf7993da956d799ac15f8d7089c679acc5bf3ce7294ed6d3afdf7647fc
+Size: 749418
+Filename: enigma2-skindefault_1.0+git317+58b4e9a0+58b4e9a167-r3_all.ipk
+Source: enigma2-skindefault-master.bb
+Description: A default skin for Enigma2.
+OE: enigma2-skindefault-master
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: enigma2-skins-openvix-meta
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: e02ad16bdcdb1eafe0ed7ee9237c7c32
+SHA256sum: dda6a9b9beac982ede88831f4f2472fc5f0fa7393b15a1ec086faf80642a11b7
+Size: 2202
+Filename: enigma2-skins-openvix-meta_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Custom Skins for Enigma2
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-skins-openvix
+Version: 6.9+git4293+0e018da0+0e018da4e1-r8
+Section: base
+Architecture: all
+Maintainer: openvix
+MD5Sum: 36d373ed4b486098c8d1202ab019ce9d
+SHA256sum: e106b65ceed57e19b0afbaaab483cf67c328585aa0bec4729b5eadc534991b56
+Size: 540
+Filename: enigma2-skins-openvix_6.9+git4293+0e018da0+0e018da4e1-r8_all.ipk
+Source: enigma2-skins-openvix.bb
+Description: Custom Skins for Enigma2
+OE: enigma2-skins-openvix
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: epgimport-sources
+Version: 20260415-git12+4eaaa700+4eaaa70fca-r0
+Provides: epgimport-rytec
+Replaces: epgimport-rytec
+Conflicts: epgimport-rytec
+Section: base
+Architecture: all
+Maintainer: oe-alliance
+MD5Sum: 3672519e0a167005113e3b94fca2a602
+SHA256sum: f4afdbda0eb4132750a7cc305186d60605e33aeb770a2814043d895859138f6e
+Size: 4234
+Filename: epgimport-sources_20260415-git12+4eaaa700+4eaaa70fca-r0_all.ipk
+Source: epgimport-sources.bb
+Description: enigma2 sources and channels for the EPG importer
+OE: epgimport-sources
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: extrahw-drivers-meta
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 7798a4a452a5b819c28bf1f5e28bad20
+SHA256sum: 76b62acefd5001ec384e8eb9fdb02db1102d08b9c6da3a738ca44390a17fe95a
+Size: 524
+Filename: extrahw-drivers-meta_1.0-r0_all.ipk
+Source: extrahw-drivers-meta.bb
+Description: meta file for extra hardware drivers
+OE: extrahw-drivers-meta
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: firmware-as102-data1-st
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: f6a726853e3913c8542d71cfd30a8190
+SHA256sum: 20d42b47566cf3a6a00a9f8e2e2bbbeb55c0e4e2ccddd9612ab6b4a6ad764eeb
+Size: 37670
+Filename: firmware-as102-data1-st_1.0-r0_all.ipk
+Source: firmware-as102-data1-st.bb
+Description: Firmware for as102_data1_st
+OE: firmware-as102-data1-st
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-as102-data2-st
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b96dc44e65ebe0856bdf4d1a1e141cd1
+SHA256sum: 002f583d40608d2d5e0d52b4556863d28a7ae9259105698242a826c3e8a1f1cb
+Size: 25888
+Filename: firmware-as102-data2-st_1.0-r0_all.ipk
+Source: firmware-as102-data2-st.bb
+Description: Firmware for as102_data2_st
+OE: firmware-as102-data2-st
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-avl6882
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: e3893064b709520714a6098e7b34a4d0
+SHA256sum: 586e0ccd94bb8b0a1c7edfceae44846982d8573f5d0feb764da84f52527a8b40
+Size: 76330
+Filename: firmware-avl6882_1.0-r0_all.ipk
+Source: firmware-avl6882.bb
+Description: Firmware files for avl6882
+OE: firmware-avl6882
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-carl9170
+Version: 1.9.5-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: c24390b09aaf089ca91a6dd989e21ed4
+SHA256sum: 187b1815b4b4bce34beaae738e1794566a82c1d928461fb63f511d3174d29e6f
+Size: 10494
+Filename: firmware-carl9170_1.9.5-r0_all.ipk
+Source: firmware-carl9170_1.9.5.bb
+Description: Firmware for CARL9170
+OE: firmware-carl9170
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-cx231xx
+Version: 1.0-r1
+Provides: firmware-tbs-cx231xx
+Replaces: firmware-tbs-cx231xx
+Conflicts: firmware-tbs-cx231xx
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: ddd9c7541ca07a49c748e2ddc31538dd
+SHA256sum: 98fb98b9d80e8efb85ca071590c9de5ccd88b9a661d6bd62da8ca1cc3fd0c716
+Size: 9634
+Filename: firmware-cx231xx_1.0-r1_all.ipk
+Source: firmware-cx231xx.bb
+Description: Firmware for cx231xx
+OE: firmware-cx231xx
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-demod-avl62x1
+Version: 1.0.15-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: ddbc7409cda644a5c7f3e76d67c4db7f
+SHA256sum: 312b44f8986a3e2bec91f33d8a53027888ef9a8dbcb3415c0fb5ab38edbb340b
+Size: 49542
+Filename: firmware-dvb-demod-avl62x1_1.0.15-r0_all.ipk
+Source: tbs5927se-firmwares_1.0.15.bb
+Description: USB controller and demodulator firmware for the TBS5927SE
+OE: tbs5927se-firmwares
+HomePage: https://www.tbsdtv.com/download/index.html?id=218&path=4
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-demod-m88rs6060
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 8d0be0c26be0dac7b9249ba7e42584a8
+SHA256sum: 4b8588a480495f4220995b59509ff593bf73228d3f5182a51908f545adf948c5
+Size: 7494
+Filename: firmware-dvb-demod-m88rs6060_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-demod-si2183
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: f8235895b716509aae47e010e658d8b8
+SHA256sum: ac287a33f716ed795e46469635229de51c7bbf9428478c1bceadec94b254ec5b
+Size: 3012
+Filename: firmware-dvb-demod-si2183_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-af9013
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 6dc1f2e99c0c195cbf407787c4efe648
+SHA256sum: 3c79a31cadf4630398fe542bd6312d85e3e5a59b3abbf9ae023897e211fab07b
+Size: 7526
+Filename: firmware-dvb-fe-af9013_1.0-r0_all.ipk
+Source: firmware-dvb-fe-af9013.bb
+Description: Firmware for dvb-fe-af9013
+OE: firmware-dvb-fe-af9013
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-ds3000
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 6eac84163d150c9d376ff30d97776b6a
+SHA256sum: d76366219eb379cb8bdc06e0129a86e5333932380afe86a730ac645880113f08
+Size: 4574
+Filename: firmware-dvb-fe-ds3000_1.0-r0_all.ipk
+Source: firmware-dvb-fe-ds3000.bb
+Description: Firmware for ds3000 dvb frontend
+OE: firmware-dvb-fe-ds3000
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-ds3xxx
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 83fd780fa989d8d55172638a4d9c24cb
+SHA256sum: 138297fb2b819f6ef5355b06cb35af4b2a2a63652d6eb9fe8d24794aa04af49a
+Size: 8342
+Filename: firmware-dvb-fe-ds3xxx_1.0-r0_all.ipk
+Source: firmware-dvb-fe-ds3xxx.bb
+Description: Firmware for ds3xxx dvb frontend
+OE: firmware-dvb-fe-ds3xxx
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-si2168
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 23b45edd505249f84df11ae801097558
+SHA256sum: 07d2c812e48e1b1991a9b809566c8d5783ab58d34a314ffd8ef37d7b7d3f43da
+Size: 66910
+Filename: firmware-dvb-fe-si2168_1.0-r0_all.ipk
+Source: firmware-dvb-fe-si2168.bb
+Description: Firmware for si2158
+OE: firmware-dvb-fe-si2168
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-tda10071
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: dbd464cc19469729904fd720bba8e269
+SHA256sum: 4981d54641fe9b8838a6fa08a5c13dff4486453e5435caf9de01098d6f2981dd
+Size: 28342
+Filename: firmware-dvb-fe-tda10071_1.0-r0_all.ipk
+Source: firmware-dvb-fe-tda10071.bb
+Description: Firmware for TDA10071 dvb frontend
+OE: firmware-dvb-fe-tda10071
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-nova-12mhz-b0
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: fe24be27985a9f60e451562ce29906c0
+SHA256sum: ab50b3ef1a731baceab68ed52499e3331ee9440495d3cc1887d3f9d0290ea417
+Size: 66364
+Filename: firmware-dvb-nova-12mhz-b0_1.0-r0_all.ipk
+Source: firmware-dvb-nova-12mhz-b0.bb
+Description: Firmware for dvb-nova_12Mhz
+OE: firmware-dvb-nova-12mhz-b0
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-siano
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 0572babae7846a716050abf827a03016
+SHA256sum: a58584cc87ca2aa62f5f65769d5ccf0d1f92ae8e20e12c6d0e4066dfc7d9e002
+Size: 101890
+Filename: firmware-dvb-siano_1.0-r0_all.ipk
+Source: firmware-dvb-siano.bb
+Description: Firmware for Siano USB DVB
+OE: firmware-dvb-siano
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-af9015
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 6a066a60ddfd8782cca1131f53a69e6a
+SHA256sum: cea44b9b6d88184188c7124795749488206bde7998962df916804cf67338c3db
+Size: 9056
+Filename: firmware-dvb-usb-af9015_1.0-r0_all.ipk
+Source: firmware-dvb-usb-af9015.bb
+Description: Firmware for dvb-usb-af9015
+OE: firmware-dvb-usb-af9015
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-af9035-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 70f9724dff4ffbd411cdc8a8fa1c4c0e
+SHA256sum: 4465eb34b0b0e703b473280933d924198d44ef61b851757a1bd278b428c15c1e
+Size: 25518
+Filename: firmware-dvb-usb-af9035-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-af9035-01.bb
+Description: Firmware for dvb-usb-af9035-01
+OE: firmware-dvb-usb-af9035-01
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-af9035-02
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 0483db8407c741806865ea330b85051d
+SHA256sum: e90e02d51f666dad5d72158238d406162950cc51732906e1378966828c669dea
+Size: 25388
+Filename: firmware-dvb-usb-af9035-02_1.0-r0_all.ipk
+Source: firmware-dvb-usb-af9035-02.bb
+Description: Firmware for dvb-usb-af9035-02
+OE: firmware-dvb-usb-af9035-02
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dib0700-1.20
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 802c65f9653eb4fdd77857860ef1d7a3
+SHA256sum: 307f6c91ed4541c26ccc4778bde9c5361995607080da4be619b5c27ecdc21236
+Size: 23748
+Filename: firmware-dvb-usb-dib0700-1.20_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dib0700-1.20.bb
+Description: Firmware for dvb-usb-dib0700-1.20
+OE: firmware-dvb-usb-dib0700-1.20
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dibusb-5.0.0.11
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 26d69ebabe585c5176cf0efb9a2a6874
+SHA256sum: c4ad00b7d449c4a3baac6cc4b1b576d41f58451f6ef2c1a7b67849f328fc58b9
+Size: 7196
+Filename: firmware-dvb-usb-dibusb-5.0.0.11_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dibusb-5.0.0.11.bb
+Description: Firmware for dvb-usb-dibusb-5.0.0.11
+OE: firmware-dvb-usb-dibusb-5.0.0.11
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dibusb-6.0.0.8
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: f035e84e1f22449da07a8a7d72f87838
+SHA256sum: f946f9a26677637b33558e8c0cf7d82796b83ce0f1aca45e4bcecf82a4674505
+Size: 6300
+Filename: firmware-dvb-usb-dibusb-6.0.0.8_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dibusb-6.0.0.8.bb
+Description: Firmware for dvb-usb-dibusb-6.0.0.8
+OE: firmware-dvb-usb-dibusb-6.0.0.8
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dibusb-an2235-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: edfbf529b282772d74e72bc2e18815ba
+SHA256sum: 6534920d2c2557cf7d68a0e869f28da0d11df41c4d03ae85b6aa17f1741e2539
+Size: 6598
+Filename: firmware-dvb-usb-dibusb-an2235-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dibusb-an2235-01.bb
+Description: Firmware for dvb-usb-dibusb-an2235-01
+OE: firmware-dvb-usb-dibusb-an2235-01
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dtt200u-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b4fda94dad729f40abf8daa76bf85a0e
+SHA256sum: da4b8c5eb6d8a54a8d95bc95c9d1d3a036e465cc8055c2fa87a12522558aaf05
+Size: 5794
+Filename: firmware-dvb-usb-dtt200u-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dtt200u-01.bb
+Description: Firmware for dvb-usb-dtt200u-01.fw
+OE: firmware-dvb-usb-dtt200u-01
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-it913x
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 2a2fb98d7a9c5d21a1c4abdb94acc957
+SHA256sum: 08bfc3904eeb0ad24f26152cfaa3da39889cae1590674818ba491e3463c664e7
+Size: 12008
+Filename: firmware-dvb-usb-it913x_1.0-r0_all.ipk
+Source: firmware-dvb-usb-it913x.bb
+Description: Firmware for dvb-usb-it913x
+OE: firmware-dvb-usb-it913x
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-s660
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b29ca630cee410b190fc0a353fe87677
+SHA256sum: fb29df54a0c4c8af095877c560d7be21104697bcb5f0411dacc00c04d88db15e
+Size: 3314
+Filename: firmware-dvb-usb-s660_1.0-r0_all.ipk
+Source: firmware-dvb-usb-s660.bb
+Description: Firmware for DVB USB TeVii S660 adapter
+OE: firmware-dvb-usb-s660
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-siano-sms2200
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 3cd8ccbc935b465d4a0030cd054c0a54
+SHA256sum: 04620d927a2873f487fffbf1faafb53df11552444d0930dfcb6c9164ca91aa2f
+Size: 57684
+Filename: firmware-dvb-usb-siano-sms2200_1.0-r0_all.ipk
+Source: firmware-dvb-usb-siano-sms2200.bb
+Description: Firmware for dvb-usb-sms2200 isdbt_rio.inp
+OE: firmware-dvb-usb-siano-sms2200
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5520
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 988e00bee0705d5da3178d5da4b6e192
+SHA256sum: 817ae34589504676fa7a3e2b3b9e5807738d61e47dfdf0c5bbada6a16d914a10
+Size: 2954
+Filename: firmware-dvb-usb-tbs5520_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5520se
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: eec0db9b622f52eb3743d050dbea1e1c
+SHA256sum: c58b97c6d7b379cd54f5395345a13360e3d6d1cac3b2dceeb7f5d758c7351a89
+Size: 2972
+Filename: firmware-dvb-usb-tbs5520se_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5530
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 5393771af5eda4a4995ae9d700321666
+SHA256sum: 08d0deab739325ed2008ce0dedda0d670e741b03a59593d28dfc10d82b62c3d9
+Size: 2976
+Filename: firmware-dvb-usb-tbs5530_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5580
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: d6cd7050014fdb3c62784e28c0d18ae8
+SHA256sum: 3a5d72eb811e7d8dfec1713520fecf3c12e15e9c35179624a68e4b67dbaf273c
+Size: 3742
+Filename: firmware-dvb-usb-tbs5580_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5590
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 0e4185ac5191614d74fc06f8598a93be
+SHA256sum: aeb94dacb2e8d5026e40c250f2db97176a592d747ca809213eea4ada79e00f44
+Size: 2574
+Filename: firmware-dvb-usb-tbs5590_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5881
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 34f8d2b10dfc7763bf44a3eefa289834
+SHA256sum: b3073750f2a71039641c4946bfd32d8c0c801fac1fc077453d8613a7756511d4
+Size: 3722
+Filename: firmware-dvb-usb-tbs5881_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5925
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 4d71082b1928b66a673986fb1f1e2c41
+SHA256sum: 19d3e3c249c686d1f080cc2b17663ec9b27408cb7a0351d93a6faa4d211a370b
+Size: 3502
+Filename: firmware-dvb-usb-tbs5925_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5927
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 708a5a5c82d5665ce6e652d0f011e0d7
+SHA256sum: 8f13a70b3e539364181a10b93c0c6fc9859780ebe232139319770be4dc4bc313
+Size: 2958
+Filename: firmware-dvb-usb-tbs5927_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5927se
+Version: 1.0.15-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 93ff62e48c6f50582c4d7089448d7ab8
+SHA256sum: d68e1eadf0b4864bfb2dd1a3e7d8db8f2f53ce4d39a0ab70444841935c3db635
+Size: 3044
+Filename: firmware-dvb-usb-tbs5927se_1.0.15-r0_all.ipk
+Source: tbs5927se-firmwares_1.0.15.bb
+Description: USB controller and demodulator firmware for the TBS5927SE
+OE: tbs5927se-firmwares
+HomePage: https://www.tbsdtv.com/download/index.html?id=218&path=4
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5931
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 4f0ffa88723b719f80de3857789808c8
+SHA256sum: eb4cf6edc4c8d334852283eb1cdb8653e519bb63351d9aeeda4525cd8d119954
+Size: 2974
+Filename: firmware-dvb-usb-tbs5931_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5980
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: d5089d8c9ad81ef9e23b08018738589c
+SHA256sum: 7f9b244915da0aed70770f61afc3f3c6b486a0aa20942c3e7d39a5683f293d0a
+Size: 3770
+Filename: firmware-dvb-usb-tbs5980_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-02
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 1d345f58e41c0de572818626b2b0ded2
+SHA256sum: 363874bac6da8306572b660579ea24632d163bdf22297597a8b280698b39b3ac
+Size: 6830
+Filename: firmware-dvb-usb-wt220u-02_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-02.bb
+Description: Firmware for dvb-usb-wt220u-02
+OE: firmware-dvb-usb-wt220u-02
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-fc03
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: a29e4a4215c01788d5912d8184c3e4a7
+SHA256sum: 68a84b0d6b8e00f57cf2daa8ef8f4fcde1cb01783b2bffca9636ee158641002f
+Size: 9752
+Filename: firmware-dvb-usb-wt220u-fc03_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-fc03.bb
+Description: Firmware for dvb-usb-wt220u-fc03
+OE: firmware-dvb-usb-wt220u-fc03
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-miglia-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: f9efc308c6eb7137c123d57f11d952ad
+SHA256sum: 93672aaf8909590b5fcb1baa7db84170a113334d8538832e26a264d316fe9482
+Size: 8498
+Filename: firmware-dvb-usb-wt220u-miglia-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-miglia-01.bb
+Description: Firmware for dvb-usb-wt220u-miglia-01
+OE: firmware-dvb-usb-wt220u-miglia-01
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-zl0353-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 92527a67c116cf25b256040dab01ac7b
+SHA256sum: c12e8fabeb06029e7899ea0d221855ab2ccfabd86f463242861016d2c6fb5657
+Size: 6886
+Filename: firmware-dvb-usb-wt220u-zl0353-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-zl0353-01.bb
+Description: Firmware for dvb-usb-wt220u-zl0353-01
+OE: firmware-dvb-usb-wt220u-zl0353-01
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-htc7010
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 9bbd725f4aa387e9f9371b55bd64f92f
+SHA256sum: 4f8988729a5445edbc8a1560fd099d3827ad36b005e9ca70bdfab019ea99fbe3
+Size: 35088
+Filename: firmware-htc7010_1.0-r0_all.ipk
+Source: firmware-htc7010.bb
+Description: Firmware for HTC7010
+OE: firmware-htc7010
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-htc9271
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b77bf22d57f0274b8f13841181473702
+SHA256sum: 97d34199c4fb83235362301232db09a1bec875bf626eb119a4e5aebf8afc7b9c
+Size: 30730
+Filename: firmware-htc9271_1.0-r0_all.ipk
+Source: firmware-htc9271.bb
+Description: Firmware for HTC9271
+OE: firmware-htc9271
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-isdbt-nova-12mhz-b0
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: afac9821479bbfc975cdf3b5d30cdd63
+SHA256sum: 65132975a28ad68163f4f9d597dd9036d9e4ff62f42da254e4565deb58d60d99
+Size: 60200
+Filename: firmware-isdbt-nova-12mhz-b0_1.0-r0_all.ipk
+Source: firmware-isdbt-nova-12mhz-b0.bb
+Description: Firmware for isdbt_nova_12mhz_b0.inp
+OE: firmware-isdbt-nova-12mhz-b0
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-mn8847x
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: cdc08970f4ae3b6bf40b29ca50364ae6
+SHA256sum: 2924764c4344c3631597a5d59e36403c738e15601365a96422e7485604c9eca8
+Size: 4034
+Filename: firmware-mn8847x_1.0-r0_all.ipk
+Source: firmware-mn8847x.bb
+Description: Firmware for mn8847x
+OE: firmware-mn8847x
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-mt7601u
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 57647c1433aa03259bbaf1c8e5033eec
+SHA256sum: 3b55eb3124c39447d3e71e363cc75da3e9b71d18bb2c20e87ea29532e1d60244
+Size: 28064
+Filename: firmware-mt7601u_1.0-r0_all.ipk
+Source: firmware-mt7601u.bb
+Description: Firmware for mt7601u
+OE: firmware-mt7601u
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt2870
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 2dc18495e329ac542ec1bb47c12471b3
+SHA256sum: c65849ee971b225bf53533303c6617509efaf878742953a085b83b93041b83c3
+Size: 3332
+Filename: firmware-rt2870_1.0-r0_all.ipk
+Source: firmware-rt2870.bb
+Description: Firmware for Ralink RT2870
+OE: firmware-rt2870
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt3070
+Version: 1.0-r0
+Depends: firmware-rt2870
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 664fd9cc327aad3e0e91ff27155e82d4
+SHA256sum: 0956f60275f135f83863f9956d07db451a3ae561450c9707b668d6bc1ac1e20a
+Size: 3336
+Filename: firmware-rt3070_1.0-r0_all.ipk
+Source: firmware-rt3070.bb
+Description: firmware-rt3070 version 1.0-r0
+OE: firmware-rt3070
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt73
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 8e45c151350a027a03d38494963cf98b
+SHA256sum: e01b352a863c577afc9456c82b0beb5529e7fb3cbc6d61ff8c6369ac472b9d61
+Size: 1838
+Filename: firmware-rt73_1.0-r0_all.ipk
+Source: firmware-rt73.bb
+Description: Firmware for RT73
+OE: firmware-rt73
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt8188fu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: c0c80090fab29ac9d1ad8fe4342ebf16
+SHA256sum: a148b88a6c75a4f3aadebd4d1cd790021ef3ee0fb5eb6ee8e11ae4fd90935825
+Size: 15576
+Filename: firmware-rt8188fu_1.0-r0_all.ipk
+Source: firmware-rt8188fu.bb
+Description: Firmware for Realtek 8188fu
+OE: firmware-rt8188fu
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8188eu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 3206fabfd281f99802e1ced5c9e2b260
+SHA256sum: 30871f0de36257a2f217963bf5536da3f1c17aa533ee9bd420e2f0119a1ef8d0
+Size: 9280
+Filename: firmware-rtl8188eu_1.0-r0_all.ipk
+Source: firmware-rtl8188eu.bb
+Description: Firmware for RTL8188EU
+OE: firmware-rtl8188eu
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8192cu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: a08ef260bc7bf25d5736f1a853f28ed0
+SHA256sum: 724a08bc537fa8464386173776cafb12abb017fdbf6504ba6ec9fff5c96fbda7
+Size: 8982
+Filename: firmware-rtl8192cu_1.0-r0_all.ipk
+Source: firmware-rtl8192cu.bb
+Description: Firmware for RTL8192CU
+OE: firmware-rtl8192cu
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8192cufw
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b27380f53c0b8d37e344f588a930fa5f
+SHA256sum: a5eba0b159f4675c2e0c981ab0805d4ef02e8e8aa6383ef417d59b459262404e
+Size: 10014
+Filename: firmware-rtl8192cufw_1.0-r0_all.ipk
+Source: firmware-rtl8192cufw.bb
+Description: Firmware for rtl8192cufw_TMSC
+OE: firmware-rtl8192cufw
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8192eu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 7b3261f14f865bd562844a7b743ec515
+SHA256sum: 306584442bac6c101d216feb01bbd5eedd645735f2a38d9869e25154b4300a69
+Size: 19504
+Filename: firmware-rtl8192eu_1.0-r0_all.ipk
+Source: firmware-rtl8192eu.bb
+Description: firmware-rtl8192eu version 1.0-r0
+OE: firmware-rtl8192eu
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8712u
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: e1f4abda4806a7da767585409ffd1033
+SHA256sum: 1cefa158f59500d8b5e97e82d20d2a7a1425a15ac02ed1fcc8704a13d09cb2c2
+Size: 66228
+Filename: firmware-rtl8712u_1.0-r0_all.ipk
+Source: firmware-rtl8712u.bb
+Description: Firmware for RTL8712U
+OE: firmware-rtl8712u
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8723a
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: ed061fb82b1b5e3a8b587728f95da5e8
+SHA256sum: 5d48455c27456dbbf84556b1698a4a5e6ae39909fb95a33230a888269a7c3228
+Size: 31430
+Filename: firmware-rtl8723a_1.0-r0_all.ipk
+Source: firmware-rtl8723a.bb
+Description: Firmware for rtl8723a
+OE: firmware-rtl8723a
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-uwe5621
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: a7f94cfcd5fc5af99f94c27c8778dabe
+SHA256sum: f10e9aced956353f87cbf4e3301a79f4664965f69cb219fedefb1cf1e732d9c9
+Size: 422822
+Filename: firmware-uwe5621_1.0-r0_all.ipk
+Source: firmware-uwe5621.bb
+Description: Firmware files for uwe5621
+OE: firmware-uwe5621
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc3028-v27
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 0eed2ac54bc62a1bfe66beb9e0359b76
+SHA256sum: 1bf1e20739296eec0272fea6d95060ca85b2f9951ae7be6f595dae9fa5e026e7
+Size: 15324
+Filename: firmware-xc3028-v27_1.0-r0_all.ipk
+Source: firmware-xc3028-v27.bb
+Description: Firmware for xc3028-v27
+OE: firmware-xc3028-v27
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc3028l-v36
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 649aec59ab816a2af32dcb9e6288a17f
+SHA256sum: 207b3d4e36b195e540cb67cd245665f6a01f8781c86ea86e4f9b3ee908e4074c
+Size: 17736
+Filename: firmware-xc3028l-v36_1.0-r0_all.ipk
+Source: firmware-xc3028l-v36.bb
+Description: Firmware for xc3028L-v36
+OE: firmware-xc3028l-v36
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc5000
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 287a4ea76fbc709f1ed8bdfd3f0a3ae1
+SHA256sum: 7f4e5489bbe515b1533ae14644596110db6a50afe0058692097fb361b3d06474
+Size: 10632
+Filename: firmware-xc5000_1.0-r0_all.ipk
+Source: firmware-xc5000.bb
+Description: Firmware for xc5000
+OE: firmware-xc5000
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc5000c
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: ea0d4e08afc51dc9a15d665b2ccfac7e
+SHA256sum: c705056fcfc37b840db5d03884d4311d689c658bd774fd524ac8c9bd8bcf4dcd
+Size: 13846
+Filename: firmware-xc5000c_1.0-r0_all.ipk
+Source: firmware-xc5000c.bb
+Description: Firmware for xc5000c
+OE: firmware-xc5000c
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-zd1211
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 7e6d46b55896177c114f596c54eed450
+SHA256sum: ea594dc2190ee71fdc3034541f70613b879caf384949b0285555376111f20dc4
+Size: 11254
+Filename: firmware-zd1211_1.0-r0_all.ipk
+Source: firmware-zd1211.bb
+Description: Firmware for ZD1211
+OE: firmware-zd1211
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: font-roboto-enigma
+Version: 1.0+git317+58b4e9a0+58b4e9a167-r3
+Section: base
+Architecture: all
+Maintainer: OE-Alliance
+MD5Sum: ee98e8b3c5fd2bb7b3b81f0476ff2cb7
+SHA256sum: 249ed8579d76a9349cb206ed4896a7a0e56b9960b10fa6ebc9b1eca499000ea8
+Size: 191180
+Filename: font-roboto-enigma_1.0+git317+58b4e9a0+58b4e9a167-r3_all.ipk
+Source: enigma2-skindefault-master.bb
+Description: A default skin for Enigma2.
+OE: enigma2-skindefault-master
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: font-valis-enigma
+Version: 2009.11.12-r0
+Section: base
+Architecture: all
+Maintainer: valis
+MD5Sum: 4cb8cb87fdddec238fc46ba5541924fe
+SHA256sum: 4a20148b68baf4e7750e040b877c3ac8352eab7a1bbd597f9c88511c4d9707ed
+Size: 37378
+Filename: font-valis-enigma_2009.11.12-r0_all.ipk
+Source: font-valis-enigma.bb
+Description: font-valis-enigma
+OE: font-valis-enigma
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: gtx-mt7610u-firmware
+Version: 20250708-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: d8b97b7ac1838cca343aa341bdc26a4a
+SHA256sum: 91e217e90d49e50c099a4ae396a2b053d033602a6125a2fc3da982851a9f2318
+Size: 54108
+Filename: gtx-mt7610u-firmware_20250708-r0_all.ipk
+Source: gtx-mt7610u-firmware_20250708.bb
+Description: Firmware for the GTX MT7610U kernel driver
+OE: gtx-mt7610u-firmware
+HomePage: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/
+License: LicenseRef-Firmware-mediatek
+Priority: optional
+
+Package: iso-codes-locale
+Version: 4.20.1-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b9f15cc7dfbb54c064a1cffb03490663
+SHA256sum: 8236b4328efd54db84c3288b64820dae8ca20ebe944e4f4b1a420e603b229614
+Size: 6073626
+Filename: iso-codes-locale_4.20.1-r0_all.ipk
+Source: iso-codes_4.20.1.bb
+Description: ISO language, territory, currency, script codes and their translations
+OE: iso-codes
+HomePage: https://salsa.debian.org/iso-codes-team/iso-codes
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: iso-codes
+Version: 4.20.1-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: c56069cd152bd45aecf8ac1c6a72ea92
+SHA256sum: b8599d64b4006a4ed486e276e70025cb660cc3c283e2fe37705ffeb8ec5352de
+Size: 368450
+Filename: iso-codes_4.20.1-r0_all.ipk
+Source: iso-codes_4.20.1.bb
+Description: ISO language, territory, currency, script codes and their translations
+OE: iso-codes
+HomePage: https://salsa.debian.org/iso-codes-team/iso-codes
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: linux-firmware-8821cu
+Version: 1.0-r0.1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 87b7bc355ca5bbdcecc75c8d37dc7f8e
+SHA256sum: 582f50f0d8f82b07b93ab902c3a1bf7c86fe7067c2d1c6dcfd632fc896a81763
+Size: 19694
+Filename: linux-firmware-8821cu_1.0-r0.1_all.ipk
+Source: linux-firmware-8821cu.bb
+Description: Realtek 8821CU firmware
+OE: linux-firmware-8821cu
+HomePage: https://www.realtek.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: livestreamersrv
+Version: 0.4-r0
+Depends: python3-core, streamlink
+Section: devel/python
+Architecture: all
+Maintainer: SatDreamGR
+MD5Sum: 8ad2c2304f2b344c73b9461967b4bc72
+SHA256sum: f8fe97347e1ca0b17616264a6f986098e886699200993cb496025111131ad63a
+Size: 77076
+Filename: livestreamersrv_0.4-r0_all.ipk
+Source: livestreamersrv_0.4.bb
+Description: livestreamersrv version 0.4-r0
+OE: livestreamersrv
+HomePage: www.satdreamgr.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: netbase
+Version: 1:6.6-r0.3
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: d260f2a0935639c09c4469e75a0434a0
+SHA256sum: 4b51de2e858985c8013565847ce9b5d89067e33be4d18874c5b5f63e2a179094
+Size: 10100
+Filename: netbase_6.6-r0.3_all.ipk
+Source: netbase_6.6.bb
+Description: Basic TCP/IP networking support
+OE: netbase
+HomePage: http://packages.debian.org/netbase
+License: GPL-2.0-only
+Priority: optional
+
+Package: ntpd-sync
+Version: 6.9-r3
+Recommends: update-rc.d
+Section: base
+Architecture: all
+Maintainer: openvix team
+MD5Sum: efa3398646f6952ff220af78c17dc455
+SHA256sum: ed5f4232c59b39185715a9dec3a0e047e70ee432da951d69c2c0a852ea881e12
+Size: 2348
+Filename: ntpd-sync_6.9-r3_all.ipk
+Source: ntpd-sync.bb
+Description: Sync with NTP on network up
+OE: ntpd-sync
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: required
+
+Package: oe-alliance-3rdparty-feed
+Version: 1.0-r0
+Replaces: enigma2-3rdparty-plugins
+Conflicts: enigma2-3rdparty-plugins
+Section: base
+Architecture: all
+Maintainer: oe-alliance team
+MD5Sum: c5c878f4885c1c27199bad942ba10d46
+SHA256sum: 5296e2874bc32e029c173be50a3d7aa9d9c8ecb2b21d4632129c84317bf5433a
+Size: 774
+Filename: oe-alliance-3rdparty-feed_1.0-r0_all.ipk
+Source: oe-alliance-3rdparty-feed.bb
+Description: oe-alliance 3rdparty feed opkg conf
+OE: oe-alliance-3rdparty-feed
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: required
+
+Package: oe-alliance-picon-feed
+Version: 1.0-r0
+Replaces: openvix-picon-feed-opkg-conf
+Conflicts: openvix-picon-feed-opkg-conf
+Section: base
+Architecture: all
+Maintainer: oe-alliance team
+MD5Sum: 812bcd048296b68549bfb6870f51147b
+SHA256sum: 5b4717696b125e00618de32199ea5fb64683b0e291f59a193714d16416041fac
+Size: 760
+Filename: oe-alliance-picon-feed_1.0-r0_all.ipk
+Source: oe-alliance-picon-feed.bb
+Description: oe-alliance picon feed opkg conf
+OE: oe-alliance-picon-feed
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: required
+
+Package: openresolv
+Version: 3.13.2+git474+8998c2e0+8998c2e9f7-r0
+Provides: resolvconf
+Conflicts: resolvconf
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: cf84d28926d32c7474993985e30e4c76
+SHA256sum: 54c4695ef814f79e404471a134a5936c9e12fc9bef72462931d4e7a7e5d4b3e9
+Size: 19456
+Filename: openresolv_3.13.2+git474+8998c2e0+8998c2e9f7-r0_all.ipk
+Source: openresolv_git.bb
+Description: management framework for resolv.conf
+OE: openresolv
+HomePage: https://github.com/NetworkConfiguration/openresolv
+License: BSD-2-Clause
+Priority: optional
+
+Package: openvix-spinner
+Version: 6.9-r0
+Replaces: enigma2-spinner
+Conflicts: enigma2-spinner
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: c3e8ab000683c5e6b332ffd23709c2cf
+SHA256sum: 12daab7887d08256f7fa154543f2b40ae340f885f1d7d5ad71e2d25af934a4d0
+Size: 69614
+Filename: openvix-spinner_6.9-r0_all.ipk
+Source: openvix-spinner.bb
+Description: OpenViX Spinner
+OE: openvix-spinner
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: packagegroup-oea-multimedia
+Version: 1.0-r0
+Depends: ffmpeg, gstreamer1.0-plugin-subsink, gstreamer1.0-plugins-bad-autoconvert, gstreamer1.0-plugins-bad-dash, gstreamer1.0-plugins-bad-faad, gstreamer1.0-plugins-bad-hls, gstreamer1.0-plugins-bad-mpegpsdemux, gstreamer1.0-plugins-bad-mpegtsdemux, gstreamer1.0-plugins-bad-rtmp, gstreamer1.0-plugins-bad-smoothstreaming, gstreamer1.0-plugins-bad-videoparsersbad, gstreamer1.0-plugins-base-alsa, gstreamer1.0-plugins-base-app, gstreamer1.0-plugins-base-audioconvert, gstreamer1.0-plugins-base-audiorate, gstreamer1.0-plugins-base-audioresample, gstreamer1.0-plugins-base-ivorbisdec, gstreamer1.0-plugins-base-ogg, gstreamer1.0-plugins-base-playback, gstreamer1.0-plugins-base-rawparse, gstreamer1.0-plugins-base-subparse, gstreamer1.0-plugins-base-typefindfunctions, gstreamer1.0-plugins-base-videoconvertscale, gstreamer1.0-plugins-base-vorbis, gstreamer1.0-plugins-good-amrnb, gstreamer1.0-plugins-good-amrwbdec, gstreamer1.0-plugins-good-apetag, gstreamer1.0-plugins-good-audioparsers, gstreamer1.0-plugins-good-autodetect, gstreamer1.0-plugins-good-avi, gstreamer1.0-plugins-good-flac, gstreamer1.0-plugins-good-flv, gstreamer1.0-plugins-good-icydemux, gstreamer1.0-plugins-good-id3demux, gstreamer1.0-plugins-good-isomp4, gstreamer1.0-plugins-good-matroska, gstreamer1.0-plugins-good-rtp, gstreamer1.0-plugins-good-rtpmanager, gstreamer1.0-plugins-good-rtsp, gstreamer1.0-plugins-good-soup, gstreamer1.0-plugins-good-udp, gstreamer1.0-plugins-good-wavpack, gstreamer1.0-plugins-good-wavparse, gstreamer1.0-plugins-ugly-asf, gstreamer1.0-plugins-ugly-cdio, gstreamer1.0-plugins-ugly-dvdsub
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 14eaef19ddf19edf8355e2aa624a1724
+SHA256sum: b3629bf4e1295910a7441df45cd5d4f5104e39ec0d20aa57281241d8baebf6f9
+Size: 830
+Filename: packagegroup-oea-multimedia_1.0-r0_all.ipk
+Source: packagegroup-oea-multimedia.bb
+Description: OE-Alliance Multimedia - GStreamer, codecs, and media players
+OE: packagegroup-oea-multimedia
+HomePage: https://www.world-of-satellite.com
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-network-core
+Version: 1.0-r0
+Depends: avahi-daemon, ca-certificates, iproute2, libcrypto-compat-0.9.7, libcrypto-compat-1.0.0, libxcrypt-compat, llmnrd, packagegroup-oea-network-ssh, vsftpd, wget
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 7a5f7064965d1ef78c4f85ba99121376
+SHA256sum: 3f83a4c03884cff5655223c5a65194e49a3a5934820fc50dc07324afc305ba26
+Size: 610
+Filename: packagegroup-oea-network-core_1.0-r0_all.ipk
+Source: packagegroup-oea-network-core.bb
+Description: OE-Alliance Network Core - basic networking
+OE: packagegroup-oea-network-core
+HomePage: https://www.world-of-satellite.com
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-network-ssh
+Version: 1.0-r0
+Depends: dropbear, openssh-sftp-server
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: d0e5fc2f48bd06fb0c4cf8b6d73c1dbe
+SHA256sum: f16d750c73fde80b5b7fdf0a34874ff83f1ab1b5b3c7772b4f3b5c484bf51b7f
+Size: 588
+Filename: packagegroup-oea-network-ssh_1.0-r0_all.ipk
+Source: packagegroup-oea-network-ssh.bb
+Description: OE-Alliance SSH and SFTP services
+OE: packagegroup-oea-network-ssh
+HomePage: https://www.world-of-satellite.com
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-python-core
+Version: 1.0-r0
+Depends: python3-compat2, python3-compression, python3-future, python3-numbers, python3-pexpect, python3-pillow, python3-process, python3-puremagic, python3-requests, python3-service-identity, python3-six, python3-trio, python3-twisted-protocols
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: c2db5053ddbfbe6107423c3570b3e4aa
+SHA256sum: d8d313709983399e0e7c9cf9d610dbffa491b3bfa8f0453da701e5373f8d408b
+Size: 638
+Filename: packagegroup-oea-python-core_1.0-r0_all.ipk
+Source: packagegroup-oea-python-core.bb
+Description: OE-Alliance Python Core - Python3 base modules for enigma2
+OE: packagegroup-oea-python-core
+HomePage: https://www.world-of-satellite.com
+License: MIT
+Priority: optional
+
+Package: picons-enigma2-meta
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 63b9ad0004daa99c6b109ad0168e10cf
+SHA256sum: 2dabf24b6bdb7c34d66ee23598cd0d0ced6f5cfbeaaca201bc0e0f6004cc7f7a
+Size: 512
+Filename: picons-enigma2-meta_1.0-r0_all.ipk
+Source: picons-enigma2-meta.bb
+Description: picons-enigma2-meta version 1.0-r0
+OE: picons-enigma2-meta
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: python3-yt-dlp-ejs
+Version: 0.8.0-r0
+Depends: python3-core
+Section: devel/python
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: d148e48104db7ff0eb1a155e6723827e
+SHA256sum: 40caba2e74a18e52bb33040a093e0251b3a023c0304964cfc8f5947597e45ed3
+Size: 56080
+Filename: python3-yt-dlp-ejs_0.8.0-r0_all.ipk
+Source: python3-yt-dlp-ejs.bb
+Description: JavaScript challenge solver for yt-dlp
+OE: python3-yt-dlp-ejs
+HomePage: https://github.com/yt-dlp/ejs
+License: ISC AND MIT AND Unlicense
+Priority: optional
+
+Package: run-postinsts
+Version: 1.0-r0
+Depends: util-linux-flock
+Recommends: update-rc.d
+Section: devel
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: ef80acf43d711397be591be4e864b222
+SHA256sum: 467947c94959841f561125c5bcad51ea9e48ea0e5c7ed7beb95e5257238f81e6
+Size: 1980
+Filename: run-postinsts_1.0-r0_all.ipk
+Source: run-postinsts_1.0.bb
+Description: Runs postinstall scripts on first boot of the target device
+OE: run-postinsts
+HomePage: https://www.world-of-satellite.com
+License: MIT
+Priority: optional
+
+Package: streamlinksrv
+Version: 1.8.4+git28+bbe097c0+bbe097cfe5-r0
+Depends: python3-core, streamlink
+Section: devel/python
+Architecture: all
+Maintainer: SatDreamGR Billy2011
+MD5Sum: ec8dac30c69483dfb89e62ced927470c
+SHA256sum: c8b51a18ac8f85c1efa8137187be2515b0346cde90ed9d72df31272c61bc1ffe
+Size: 86098
+Filename: streamlinksrv_1.8.4+git28+bbe097c0+bbe097cfe5-r0_all.ipk
+Source: streamlinksrv.bb
+Description: streamlinksrv version 1.8.4+git-r0
+OE: streamlinksrv
+HomePage: www.satdreamgr.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: tbs-tuner-firmwares
+Version: 1.0-r1
+Recommends: firmware-cx231xx, firmware-dvb-demod-m88rs6060, firmware-dvb-demod-si2183, firmware-dvb-usb-tbs5520, firmware-dvb-usb-tbs5520se, firmware-dvb-usb-tbs5530, firmware-dvb-usb-tbs5580, firmware-dvb-usb-tbs5590, firmware-dvb-usb-tbs5881, firmware-dvb-usb-tbs5925, firmware-dvb-usb-tbs5927, firmware-dvb-usb-tbs5931, firmware-dvb-usb-tbs5980
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 41f1465f9ef4c3356be515a339ec3772
+SHA256sum: 1f5f4778d0eeed6a43b406da328a3b3144fd34708e76a00414ad97b3b43ca71d
+Size: 616
+Filename: tbs-tuner-firmwares_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: tbs5927se-firmwares
+Version: 1.0.15-r0
+Recommends: firmware-dvb-demod-avl62x1, firmware-dvb-usb-tbs5927se
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b680f2fd7e6ee5ce3d77405e29f4f624
+SHA256sum: a7cfa82114cc38a523aa60abc807e301017fc0c6eec3c925d66c8c6a54d4cc6d
+Size: 606
+Filename: tbs5927se-firmwares_1.0.15-r0_all.ipk
+Source: tbs5927se-firmwares_1.0.15.bb
+Description: USB controller and demodulator firmware for the TBS5927SE
+OE: tbs5927se-firmwares
+HomePage: https://www.tbsdtv.com/download/index.html?id=218&path=4
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: tuxbox-common
+Version: 1.0+git1043+c5a97f20+c5a97f26b2-r0
+Section: base
+Architecture: all
+Maintainer: OE-Alliance team
+MD5Sum: cb6e7fd1fcf72a2f1b702ef859e867f0
+SHA256sum: 4c74d2575249106f45b0993e05b3e18ab06e07f786e4bbb28b962545d53c4536
+Size: 76398
+Filename: tuxbox-common_1.0+git1043+c5a97f20+c5a97f26b2-r0_all.ipk
+Source: tuxbox-common_0.1.1.bb
+Description: Tuxbox common files
+OE: tuxbox-common
+HomePage: https://www.world-of-satellite.com
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: tzdata-africa
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 6805ed2fe51d4493441d65f81ef7ee02
+SHA256sum: fc0b4c39a440dcf31f9eac0f40c7c79d5b346d917a3d7131c5a3a501b5fc3009
+Size: 3928
+Filename: tzdata-africa_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-americas
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: d7082a929ac147e512be100da134d8ae
+SHA256sum: 007b7466fcf7dd5b9fdb8903d8aa1dab8cab36b1dd686f51fa349b0b6cd3364a
+Size: 22046
+Filename: tzdata-americas_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-antarctica
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 04059701a07afcd3f646c324de0b16ab
+SHA256sum: b919e2703febba95e1fb053947823e879537daa0ef3a6ec3c7fff4bbfefdbbef
+Size: 2810
+Filename: tzdata-antarctica_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-arctic
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 2a67a7171411b2360a7f6adf55fd76f7
+SHA256sum: 7b955c0632023e3d419fc3f45603078da98774c26bc822dc2956ab9267bd1441
+Size: 1122
+Filename: tzdata-arctic_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-asia
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b24c59f442b7a78fe60bda9f06b605f5
+SHA256sum: 7f049c60d9e0153f53ed63b8977f231151e9b2573b48b6dcd3b9c6ca3f6d9676
+Size: 14020
+Filename: tzdata-asia_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-atlantic
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 205ede950d0473d2f06ccf9ae1f8bb48
+SHA256sum: 556f4e2e402df9e45c6a953a0084f4fb8dcf08788060d583e70b063ef83dfead
+Size: 3534
+Filename: tzdata-atlantic_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-australia
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 41b5c0b218af8dabcf37068cd649e4bf
+SHA256sum: ecc5773f4bd7179635916ca1701c6c90566bd2a50162c527e8c0ecf33f6daebc
+Size: 2680
+Filename: tzdata-australia_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-core
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: b47d14aa86836fdf7a9971f1056280e7
+SHA256sum: 8796c4841e2a71ade3dae1a83147defe21a39338b0382bdc451bd94ba2cf1f90
+Size: 57566
+Filename: tzdata-core_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-europe
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 5d010b4d6b924e8fbd516ff1b57bcdfb
+SHA256sum: 7756d33ab8cd7771ab188d3f2ed2733ccbf66892cc442c46bf2b54441bce8389
+Size: 8534
+Filename: tzdata-europe_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-misc
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 3f0244acdcb005d7ce607196cb542a96
+SHA256sum: 1b7b3a8f5ca2f77a996cc24cebc4bcf469eee7dc59b7c692fa6e623ae98188c3
+Size: 6870
+Filename: tzdata-misc_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-pacific
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: e36d95ae9f08ae0100139759c613e23d
+SHA256sum: bd82661773f5478d2838f23636e9561982e3ff227461016554178ff08964ce74
+Size: 4654
+Filename: tzdata-pacific_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-posix
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 44aa1a5438223a654bcf6d3a285d3118
+SHA256sum: 80188c4272ce26c06c33ad2d94e737294d05a5868550b9a56bf7726c3347a83c
+Size: 56940
+Filename: tzdata-posix_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-right
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: e1d2e37b2f7133f05452a2e542acf99a
+SHA256sum: a959d2782529ca19eeb55dacf4ab3e6767b481893d9356d099f4d8721d896046
+Size: 58416
+Filename: tzdata-right_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata
+Version: 2026e-r1
+Depends: tzdata-africa, tzdata-americas, tzdata-antarctica, tzdata-arctic, tzdata-asia, tzdata-atlantic, tzdata-australia, tzdata-core, tzdata-europe, tzdata-misc, tzdata-pacific
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 429a615d05700cac012742dffd97922c
+SHA256sum: fdbbbfe1cfd059a4e5b0760a7425b1f44de38bcbc7cd2c7b5850117b2f93b880
+Size: 944
+Filename: tzdata_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: update-rc.d
+Version: 0.8+git0+b8f9501050-r0
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 21e8ac0a46830e65f17b6d872148e247
+SHA256sum: f63293164c311d4193690e2a22f6663f3ade8eb8d6f5700bafcd206084e0ec76
+Size: 3144
+Filename: update-rc.d_0.8+git0+b8f9501050-r0_all.ipk
+Source: update-rc.d_0.8.bb
+Description: manage symlinks in /etc/rcN.d
+OE: update-rc.d
+HomePage: http://github.com/philb/update-rc.d/
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: usb-modeswitch-data
+Version: 20251207-r0
+Depends: usb-modeswitch (>= 2.4.0)
+Section: base
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: 91771563b9699a73989a1e75ac2623eb
+SHA256sum: c7a7f0aa24b92cc666067ba5acf33c4395574359cc2e00895dd05b2fcc2b4eac
+Size: 21136
+Filename: usb-modeswitch-data_20251207-r0_all.ipk
+Source: usb-modeswitch-data_20251207.bb
+Description: Data files for usbmodeswitch
+OE: usb-modeswitch-data
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: volatile-media
+Version: 2.0-r0
+Section: base
+Architecture: all
+Maintainer: PLi team
+MD5Sum: 6f31adb5be3f804c20c4f53e8639e98d
+SHA256sum: a5ecd81a95ce378bda4310711ca23555b54db9cb5a4241f17ef8c7910f2ba37a
+Size: 882
+Filename: volatile-media_2.0-r0_all.ipk
+Source: volatile-media.bb
+Description: Mounts and populates a tmpfs over /media
+OE: volatile-media
+HomePage: https://www.world-of-satellite.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: wireless-regdb-static
+Version: 2026.09.03-r0
+Section: net
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: ab9d208673b02ff36298b6ae51129527
+SHA256sum: ce27ec09668819ffa5a3e050723ebdc012b4bf134a249c57510476f8ef0139b2
+Size: 4448
+Filename: wireless-regdb-static_2026.09.03-r0_all.ipk
+Source: wireless-regdb_2026.09.03.bb
+Description: Wireless Central Regulatory Domain Database
+OE: wireless-regdb
+HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
+License: ISC
+Priority: optional
+
+Package: wireless-regdb
+Version: 2026.09.03-r0
+Conflicts: wireless-regdb-static
+Suggests: crda
+Section: net
+Architecture: all
+Maintainer: OpenViX
+MD5Sum: da66aa8d822de7b6df3315a6fab9812f
+SHA256sum: d8c94ed6e512a984aedfb57fea42351b00696c02e27170a41dc4ece596135021
+Size: 4668
+Filename: wireless-regdb_2026.09.03-r0_all.ipk
+Source: wireless-regdb_2026.09.03.bb
+Description: Wireless Central Regulatory Domain Database
+OE: wireless-regdb
+HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
+License: ISC
+Priority: optional
+
