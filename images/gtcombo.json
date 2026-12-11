@@ -11,6 +11,10 @@
   "openvix-6.9.009-spider-gtcombo_multiboot.zip": {
    "name": "openvix-6.9.009-spider-gtcombo_multiboot.zip",
    "link": "https://github.com/Ahmadarjan1/images-feeds/releases/download/spider-2026-12-05/openvix-6.9.009-spider-gtcombo_multiboot.zip"
+  },
+  "hdsatelit-0.8.0-spider-gtcombo_multiboot.zip": {
+   "name": "hdsatelit-0.8.0-spider-gtcombo_multiboot.zip",
+   "link": "https://github.com/Ahmadarjan1/images-feeds/releases/download/spider-2026-12-05/hdsatelit-0.8.0-spider-gtcombo_multiboot.zip"
   }
  }
 }
