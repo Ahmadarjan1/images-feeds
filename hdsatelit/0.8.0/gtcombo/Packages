@@ -1,11 +1,33 @@
 Package: enigma2-plugin-softcams-oscam-emu
 Version: 11965-803-r1
-Section: softcams
-Architecture: aarch64
-Maintainer: Enigma 2X S905X3
-MD5Sum: 74592a8eb168c16d0d86be0ca5ef8817
-Size: 874798
-Filename: enigma2-plugin-softcams-oscam-emu_11965-803-r1_aarch64.ipk
-SHA256sum: 3a41b44f1ea31e5c26aec2effccd714df9ded217597878432d7b116285fc8558
 Description: OSCam-EMU 11965-803 softcam for Enigma 2X S905X3 (HD Satelit / OE-Alliance aarch64)
+Section: softcams
+Priority: optional
+Maintainer: Enigma 2X S905X3
+Architecture: aarch64
+Source: local
+Filename: enigma2-plugin-softcams-oscam-emu_11965-803-r1_aarch64.ipk
+Size: 874798
+MD5Sum: 74592a8eb168c16d0d86be0ca5ef8817
+SHA256sum: 3a41b44f1ea31e5c26aec2effccd714df9ded217597878432d7b116285fc8558
+
+Package: enigma2-plugin-systemplugins-serviceapp
+Version: 1:0.5+git+hds0.8.00+485bb98ffc-r19.codec1
+Description: enigma2-plugin-systemplugins-serviceapp version 0.5+git-r19.codec1
+ serviceapp service for enigma2
+Section: base
+Priority: optional
+Maintainer: Monea Software pentru HD Satelit
+License: GPL-2.0-only
+Architecture: aarch64
+OE: enigma2-plugin-systemplugins-serviceapp
+Homepage: https://hdsatelit.com
+Depends: enigma2-hdsatelit (>= 0.8.0+git57), exteplayer3, gstplayer, gstplayer2, gstreamer1.0-libav, hds-software-video, libc6 (>= 2.44+git0+34106fee69), libcrypto4 (>= 4.1.0), libssl4 (>= 4.1.0), libstdc++6 (>= 16.2.0), openssl, python3-json, uchardet (>= 0.0.8)
+Replaces: enigma2-plugin-extensions-serviceapp
+Conflicts: enigma2-plugin-extensions-serviceapp
+Source: enigma2-plugin-systemplugins-serviceapp.bb
+Filename: enigma2-plugin-systemplugins-serviceapp_0.5+git+hds0.8.00+485bb98ffc-r19.codec1_aarch64.ipk
+Size: 133104
+MD5Sum: 150943200f39fe38f3e3fbdeb7fe9df0
+SHA256sum: 1469e8ad7cb971c9ab300ebcfd440d06fe3e0cc1931659caa01a6059ae3d136e
 
