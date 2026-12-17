@@ -5719,9 +5719,9 @@ Recommends: enigma2-plugin-extensions-streamlinkwrapper, enigma2-plugin-extensio
 Section: base
 Architecture: aarch64
 Maintainer: lululla
-MD5Sum: 6716d724e04cac2b3d770af8f744cc1d
-SHA256sum: b939a1db57c61c59fe3abe18a9036e7245ffc7ad3807318b7b83ca3c7575f7ab
-Size: 6577374
+MD5Sum: eae326ec86a8e73fe9c0766b93a452e9
+SHA256sum: d4f2754c1dab695cc5a0af250e8fafd08ab994a105a4e5375f1a32d8a0e5fab8
+Size: 6577432
 Filename: enigma2-plugin-extensions-worldcam_V8.1-git585+f6723210+f672321c6b-r0_aarch64.ipk
 Source: enigma2-plugin-extensions-worldcam.bb
 Description: Enigma2 Plugin You WorldCam from site and youtube playlists
@@ -5921,9 +5921,9 @@ Depends: enigma2-plugin-skincomponents-weathercomponent, enigma2-plugin-systempl
 Section: base
 Architecture: aarch64
 Maintainer: stein17
-MD5Sum: 950a5f667627d32eba2c57cb45166aa3
-SHA256sum: 7c574b26c02d4c30ba203347a0084d6838139f11d4a61a26c6a2d3904d9b01fe
-Size: 6005906
+MD5Sum: 71761825f76998f2fba7fcdd1d2b65e1
+SHA256sum: 8fd3afe807cb252be3fa79ed1857b3c8747fd74dcfb5d8b6a4261d9d7f6a1367
+Size: 6006020
 Filename: enigma2-plugin-skins-ax-blue-fhd-4atv_3.4+git1517+a40c8cc0+a40c8cca00-r0_aarch64.ipk
 Source: enigma2-plugin-skins-ax-blue-fhd-4atv.bb
 Description: Skin Full HD for ATV Images
@@ -5955,8 +5955,8 @@ Depends: enigma2-plugin-skincomponents-weathercomponent, enigma2-plugin-systempl
 Section: base
 Architecture: aarch64
 Maintainer: stein17
-MD5Sum: 881403843a488a632c2c7df59dbcb9b7
-SHA256sum: 9d48caff68ad9f49b957b07207e5f3db2a527746557fdbc82d90c5f3d62c6a4d
+MD5Sum: e69382c679510081edc312c51872f228
+SHA256sum: bfebace26b46d7f85b57723f819395b317c9503385b6f56ffa44142517a8f325
 Size: 8449004
 Filename: enigma2-plugin-skins-blue-line-oe-4atv_1.8+git1517+a40c8cc0+a40c8cca00-r0_aarch64.ipk
 Source: enigma2-plugin-skins-blue-line-oe-4atv.bb
@@ -6603,9 +6603,9 @@ Depends: enigma2-plugin-skincomponents-weathercomponent, enigma2-plugin-systempl
 Section: base
 Architecture: aarch64
 Maintainer: stein17
-MD5Sum: 1b4c3dcb6404b97a269400c5709dba2b
-SHA256sum: fc88dcde793b0cbf4ea509e8cffbcebc728ea6a090bde2601b88ff7ded4808b3
-Size: 16296576
+MD5Sum: d145b6060e7e3d47935a627cc5b2568c
+SHA256sum: 7f1afc33e1a1a4341068a089142a6fff54ae24a8bb54e419e471e69bde860c50
+Size: 16296554
 Filename: enigma2-plugin-skins-steampunk_1.1+git1517+a40c8cc0+a40c8cca00-r0_aarch64.ipk
 Source: enigma2-plugin-skins-steampunk.bb
 Description: Steampunk Skin for ATV Images

@@ -11,7 +11,7 @@ Online package feeds for the Spider S905X3 receiver images.
 | `openvix/6.9/gtcombo/fix` | Fixes for the OpenViX 6.9 gtcombo image. |
 | `openpli/develop/gtcombo/{all,aarch64,gtcombo}` | OpenPLi develop feed for MACHINE=gtcombo (own build; no debug, development, source, documentation and ptest packages). |
 | `hdsatelit/0.8.0/gtcombo` | Spider extra feed for the HD Satelit 0.8.0 gtcombo image (OSCam-EMU softcam). The base packages come from the official HD Satelit feeds. |
-| `beoutq-v9/1.0/wetekplay2/{all,aarch64,wetekplay2}` | beoutQ V9 feed for the beoutQ B9S2X (MACHINE=wetekplay2), own MR-HEX-TV build (openATV 8.0.1 base): plugins and libraries. No debug, development, source, documentation and ptest packages; packages over 95 MB left out (GitHub limit). |
+| `beoutq-v9/1.0/wetekplay2/{all,aarch64,wetekplay2,b9s2x}` | beoutQ V9 feed for the beoutQ B9S2X (platform MACHINE=wetekplay2, own device MACHINEBUILD=b9s2x: section b9s2x), own MR-HEX-TV build (openATV 8.0.1 base): plugins and libraries. No debug, development, source, documentation and ptest packages; packages over 95 MB left out (GitHub limit). |
 | `beoutq-v9/1.0/wetekplay2/fix` | Fixes for the beoutQ V9 image. |
 | `images/gtcombo.json` | Image library "Enigma 2X" (Flash Manager, OBH Image Manager, ViX Image Manager, Enigma 2X Recovery): `{category: {file: {name, link}}}`, files in the GitHub releases. |
 
@@ -47,5 +47,6 @@ beoutQ V9 (beoutQ B9S2X):
 src/gz beoutq-v9-all https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/beoutq-v9/1.0/wetekplay2/all
 src/gz beoutq-v9-aarch64 https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/beoutq-v9/1.0/wetekplay2/aarch64
 src/gz beoutq-v9-wetekplay2 https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/beoutq-v9/1.0/wetekplay2/wetekplay2
+src/gz beoutq-v9-b9s2x https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/beoutq-v9/1.0/wetekplay2/b9s2x
 src/gz beoutq-v9-fix https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/beoutq-v9/1.0/wetekplay2/fix
 ```

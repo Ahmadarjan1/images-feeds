@@ -1551,9 +1551,9 @@ Depends: enigma2-plugin-skincomponents-novum, enigma2-plugin-systemplugins-weath
 Section: base
 Architecture: all
 Maintainer: rossi2000
-MD5Sum: 4cca3cd3de3f253c5f5caf70c6e5169b
-SHA256sum: 831ed5d5a68a3a7e2c4d39b22a67dd3f651559dfb8befb998be0924b74237f35
-Size: 5439268
+MD5Sum: 4fc888eb9905a8361dec51e8b75b3d01
+SHA256sum: e9edfc0aa59d24311cd457e6553166fcf0f1308ca9fefe567013980c02151ac3
+Size: 5439208
 Filename: enigma2-plugin-skins-mynovumhd2_19.2+git259+600402d0+600402d73b-r0_all.ipk
 Source: enigma2-plugin-skins-mynovumhd2.bb
 Description: myNOVUM_HD2 by Nashu
@@ -1568,9 +1568,9 @@ Depends: enigma2-plugin-skincomponents-novum, enigma2-plugin-systemplugins-weath
 Section: base
 Architecture: all
 Maintainer: rossi2000
-MD5Sum: d0e00fc64a23602d4404a4ec521c8101
-SHA256sum: 8547b10966eebd8ef19b0d74987ad0d62ea7f4ecea683572a9758f136e8b4a95
-Size: 5503128
+MD5Sum: 4edb4ae4493b47b442d8ac834a1b4037
+SHA256sum: 6273577888463b7ab22c499d82ceebfbd2aedf5df1add5543bc872a5cd11face
+Size: 5503582
 Filename: enigma2-plugin-skins-mynovumhd2black_19.2+git259+600402d0+600402d73b-r0_all.ipk
 Source: enigma2-plugin-skins-mynovumhd2black.bb
 Description: myNOVUM_HD2_Black by Nashu
@@ -1585,9 +1585,9 @@ Depends: enigma2-plugin-skincomponents-novum
 Section: base
 Architecture: all
 Maintainer: Nashu
-MD5Sum: 63e42f1ecf022f09ddf9b362bcb71c87
-SHA256sum: d8b234faac2e4ba998d01700e81d4a5fb2a85f4884b389f2131e5aac26ad6830
-Size: 2054534
+MD5Sum: 0c97e6a0a946074f0317656a3e5bbe20
+SHA256sum: 2773dcf632d22e5a17eebc6e9fa45b1bc36f73e7e4eb722cc32b5b96daf2d52c
+Size: 2054556
 Filename: enigma2-plugin-skins-novum-fhd-light_16.0+git259+600402d0+600402d73b-r0_all.ipk
 Source: enigma2-plugin-skins-novum-fhd-light.bb
 Description: NOVUM_FHD_Light by Nashu
@@ -1602,9 +1602,9 @@ Depends: enigma2-plugin-skincomponents-novum, enigma2-plugin-systemplugins-weath
 Section: base
 Architecture: all
 Maintainer: rossi2000
-MD5Sum: deddf331ec84029dd27579a84cb74b66
-SHA256sum: 14a84424500556241f83120108efbc02e29f502e1f8517188834ecf2553e7c25
-Size: 5442976
+MD5Sum: 9db147fa5b92afb09a4fb4a6a1ad0c3c
+SHA256sum: be435a065a629b7ca43aba39dd0e64112f1a486cb838a3efd353585863953368
+Size: 5443138
 Filename: enigma2-plugin-skins-novum-hd-slim_19.2+git259+600402d0+600402d73b-r0_all.ipk
 Source: enigma2-plugin-skins-novum-hd-slim.bb
 Description: NOVUM_HD_Slim by Nashu
@@ -1694,6 +1694,23 @@ Description: Automatically build and update bouquets from the DVB stream.
 OE: enigma2-plugin-systemplugins-autobouquetsmaker
 HomePage: https://www.opena.tv
 License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-exremote
+Version: 1.0-b9s2x1
+Depends: ir-keytable, python3-core
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: e6872c80fba84aacda213856fda89fdb
+SHA256sum: 92d3a8d2c4792a7b52e694afde1d46e1f261ad51a20b2f68e3dadf7c3338ddc7
+Size: 114718
+Filename: enigma2-plugin-systemplugins-exremote_1.0-b9s2x1_all.ipk
+Source: enigma2-plugin-systemplugins-exremote.bb
+Description: EX Remote for the beoutQ B9S2X
+OE: enigma2-plugin-systemplugins-exremote
+HomePage: https://www.opena.tv
+License: CLOSED
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-m3uiptv
