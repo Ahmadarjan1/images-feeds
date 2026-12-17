@@ -14087,3 +14087,758 @@ HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
 License: ISC
 Priority: optional
 
+Package: enigma2-plugin-settings-ciefp-e2-10sat-39e-28e-23e-19e-16e-13e-9e-4.8e-1.9e-0.8w
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 80f11f0b2456da4390354f15b58baffe
+SHA256sum: 7c5b84045c58f934791917043185bb26bfcfca7277dad9e0ab98a6ed64b438a6
+Size: 477638
+Filename: enigma2-plugin-settings-ciefp-e2-10sat-39e-28e-23e-19e-16e-13e-9e-4.8e-1.9e-0.8w_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-10sat-39e-28e-23e-19e-16e-13e-9e-4.8e-1.9e-0.8w.bb
+Description: enigma2-plugin-settings-ciefp-e2-10sat-39e-28e-23e-19e-16e-13e-9e-4.8e-1.9e-0.8w version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-10sat-39e-28e-23e-19e-16e-13e-9e-4.8e-1.9e-0.8w
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-13sat-42e-39e-28e-23e-19e-16e-13e-9e-7e-4.8e-1.9e-0.8w-5w
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 7d39a378d4f306a9d02af52ef67f702a
+SHA256sum: 691d4714c475a48453368c8fcda2f5221cd4a9134314020a35d8c16183228b1d
+Size: 513610
+Filename: enigma2-plugin-settings-ciefp-e2-13sat-42e-39e-28e-23e-19e-16e-13e-9e-7e-4.8e-1.9e-0.8w-5w_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-13sat-42e-39e-28e-23e-19e-16e-13e-9e-7e-4.8e-1.9e-0.8w-5w.bb
+Description: enigma2-plugin-settings-ciefp-e2-13sat-42e-39e-28e-23e-19e-16e-13e-9e-7e-4.8e-1.9e-0.8w-5w version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-13sat-42e-39e-28e-23e-19e-16e-13e-9e-7e-4.8e-1.9e-0.8w-5w
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-16sat-42e-39e-28e-26e-23e-19e-16e-13e-10e-9e-7e-4.8e-1.9e-0.8w-4w-5w
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: aa0fa624aa24169cbfaa08b56891e2ef
+SHA256sum: 4d7ef7942f7b8d88747ceaf4c2edecb07745ee19616e3675de6673dad0c06c0f
+Size: 526836
+Filename: enigma2-plugin-settings-ciefp-e2-16sat-42e-39e-28e-26e-23e-19e-16e-13e-10e-9e-7e-4.8e-1.9e-0.8w-4w-5w_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-16sat-42e-39e-28e-26e-23e-19e-16e-13e-10e-9e-7e-4.8e-1.9e-0.8w-4w-5w.bb
+Description: enigma2-plugin-settings-ciefp-e2-16sat-42e-39e-28e-26e-23e-19e-16e-13e-10e-9e-7e-4.8e-1.9e-0.8w-4w-5w version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-16sat-42e-39e-28e-26e-23e-19e-16e-13e-10e-9e-7e-4.8e-1.9e-0.8w-4w-5w
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-18sat-42e-39e-36e-33e-28e-26e-23e-19e-16e-13e-10e-9e-7e-4.8e-1.9e-0.8w-4w-5w
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: dcea04991f77a181c7b282c02284139b
+SHA256sum: 7d71ba12f05decc79ef629f989e9865aa0f9e68abaf95a7a8c600aba3027542e
+Size: 530792
+Filename: enigma2-plugin-settings-ciefp-e2-18sat-42e-39e-36e-33e-28e-26e-23e-19e-16e-13e-10e-9e-7e-4.8e-1.9e-0.8w-4w-5w_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-18sat-42e-39e-36e-33e-28e-26e-23e-19e-16e-13e-10e-9e-7e-4.8e-1.9e-0.8w-4w-5w.bb
+Description: enigma2-plugin-settings-ciefp-e2-18sat-42e-39e-36e-33e-28e-26e-23e-19e-16e-13e-10e-9e-7e-4.8e-1.9e-0.8w-4w-5w version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-18sat-42e-39e-36e-33e-28e-26e-23e-19e-16e-13e-10e-9e-7e-4.8e-1.9e-0.8w-4w-5w
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-1sat-19e
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b9ee3a4facc927e7bb5095f042bb357a
+SHA256sum: 27606207d0bee74c25421e29671277f9be6f193e4a1d3b81db805ebf8451a1c7
+Size: 288712
+Filename: enigma2-plugin-settings-ciefp-e2-1sat-19e_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-1sat-19e.bb
+Description: enigma2-plugin-settings-ciefp-e2-1sat-19e version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-1sat-19e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-2sata-19e-13e
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 36512bb002729f6f07bd804ece73cf87
+SHA256sum: 670e0cce599c2e11ac22b30b05d381b4f12fba4e9e6d6a8183bf6a48ff00dfab
+Size: 328974
+Filename: enigma2-plugin-settings-ciefp-e2-2sata-19e-13e_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-2sata-19e-13e.bb
+Description: enigma2-plugin-settings-ciefp-e2-2sata-19e-13e version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-2sata-19e-13e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-2satb-19e-16e
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f71082e579ecdc57ffc2f274906a2151
+SHA256sum: 9484a68c9128091c151b9e56a45199ed9506c6b0f3870e358e443ed566cba9f8
+Size: 318710
+Filename: enigma2-plugin-settings-ciefp-e2-2satb-19e-16e_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-2satb-19e-16e.bb
+Description: enigma2-plugin-settings-ciefp-e2-2satb-19e-16e version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-2satb-19e-16e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-3sata-9e-10e-13e
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 24681ad2b887bd09d9b66d3737d11c81
+SHA256sum: a993171599c24a4cb0d8286615d0915b4878a6628c2646ac0304bd74c603595b
+Size: 318798
+Filename: enigma2-plugin-settings-ciefp-e2-3sata-9e-10e-13e_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-3sata-9e-10e-13e.bb
+Description: enigma2-plugin-settings-ciefp-e2-3sata-9e-10e-13e version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-3sata-9e-10e-13e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-3satb-19e-16e-13e
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 184a2913b44509af0c7fd54a3c982bac
+SHA256sum: eef02cbb115ff03cc654e188a39a853cde96520d3df58387035973b61773cf3f
+Size: 358876
+Filename: enigma2-plugin-settings-ciefp-e2-3satb-19e-16e-13e_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-3satb-19e-16e-13e.bb
+Description: enigma2-plugin-settings-ciefp-e2-3satb-19e-16e-13e version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-3satb-19e-16e-13e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-4sata-28e-19e-13e-30w
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b8463cee7a24db5d9d22e5b0a75aa45c
+SHA256sum: 9956eabbdc0ded622574375016e244d3e8f7bec54d9dcd733b044a39a57c3db5
+Size: 354568
+Filename: enigma2-plugin-settings-ciefp-e2-4sata-28e-19e-13e-30w_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-4sata-28e-19e-13e-30w.bb
+Description: enigma2-plugin-settings-ciefp-e2-4sata-28e-19e-13e-30w version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-4sata-28e-19e-13e-30w
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-4satb-19e-16e-13e-0.8w
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c5a56cdf84b7f432ba6da4cc77286ca8
+SHA256sum: 657db36fe4207f0764b6605b8b6f858e8ccec3d33346be871b23a03f12bcfcaa
+Size: 392122
+Filename: enigma2-plugin-settings-ciefp-e2-4satb-19e-16e-13e-0.8w_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-4satb-19e-16e-13e-0.8w.bb
+Description: enigma2-plugin-settings-ciefp-e2-4satb-19e-16e-13e-0.8w version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-4satb-19e-16e-13e-0.8w
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-5sat-19e-16e-13e-1.9e-0.8w
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 91abad57d1559907c7a0be55a5917475
+SHA256sum: 63fe6777b8cfd36e9540eb52abe9991542fabe9ba821538f0993beaf0ad9727c
+Size: 397352
+Filename: enigma2-plugin-settings-ciefp-e2-5sat-19e-16e-13e-1.9e-0.8w_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-5sat-19e-16e-13e-1.9e-0.8w.bb
+Description: enigma2-plugin-settings-ciefp-e2-5sat-19e-16e-13e-1.9e-0.8w version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-5sat-19e-16e-13e-1.9e-0.8w
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-6sat-23e-19e-16e-13e-1.9e-0.8w
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c4a14573a7acea08896d237ee0bf79d5
+SHA256sum: 3cee4e72f7197a1d7a6e4ee9bfddc6bff4e9bef75a1297d3e8a89908e145b018
+Size: 420226
+Filename: enigma2-plugin-settings-ciefp-e2-6sat-23e-19e-16e-13e-1.9e-0.8w_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-6sat-23e-19e-16e-13e-1.9e-0.8w.bb
+Description: enigma2-plugin-settings-ciefp-e2-6sat-23e-19e-16e-13e-1.9e-0.8w version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-6sat-23e-19e-16e-13e-1.9e-0.8w
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-7sat-23e-19e-16e-13e-4.8e-1.9e-0.8w
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e93f19e197f8fb654d15e2eaf8ca681e
+SHA256sum: afb4d52abae3a9c088759641213465656a351087fd86e408bf4d59d52106f6b6
+Size: 427746
+Filename: enigma2-plugin-settings-ciefp-e2-7sat-23e-19e-16e-13e-4.8e-1.9e-0.8w_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-7sat-23e-19e-16e-13e-4.8e-1.9e-0.8w.bb
+Description: enigma2-plugin-settings-ciefp-e2-7sat-23e-19e-16e-13e-4.8e-1.9e-0.8w version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-7sat-23e-19e-16e-13e-4.8e-1.9e-0.8w
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-8sat-28e-23e-19e-16e-13e-4.8e-1.9e-0.8w
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: d4f3b9ca68df275ea5a3bf49e11f28aa
+SHA256sum: d55b9dcd618b9bdabe00b00cb5f02bc26ad588d5c29a8096995f893d589af43c
+Size: 437598
+Filename: enigma2-plugin-settings-ciefp-e2-8sat-28e-23e-19e-16e-13e-4.8e-1.9e-0.8w_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-8sat-28e-23e-19e-16e-13e-4.8e-1.9e-0.8w.bb
+Description: enigma2-plugin-settings-ciefp-e2-8sat-28e-23e-19e-16e-13e-4.8e-1.9e-0.8w version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-8sat-28e-23e-19e-16e-13e-4.8e-1.9e-0.8w
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-9sat-39e-28e-23e-19e-16e-13e-4.8e-1.9e-0.8w
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6283f22d33603650a270a96aac122ab6
+SHA256sum: fe97d93a55137b21015faa3fe597172b7da4bda20bde98b349268b98dd6a5bb0
+Size: 464228
+Filename: enigma2-plugin-settings-ciefp-e2-9sat-39e-28e-23e-19e-16e-13e-4.8e-1.9e-0.8w_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-9sat-39e-28e-23e-19e-16e-13e-4.8e-1.9e-0.8w.bb
+Description: enigma2-plugin-settings-ciefp-e2-9sat-39e-28e-23e-19e-16e-13e-4.8e-1.9e-0.8w version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-9sat-39e-28e-23e-19e-16e-13e-4.8e-1.9e-0.8w
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-ciefp-e2-motor-75e-34w
+Version: 1.0+git369+7bf8b2b0+7bf8b2bdb0-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: fbcf2e526662406539edb192a8706750
+SHA256sum: 63a8beea4fee2fd961fa244bd245fb4c5ec35e0a800d6e36ad6eee0e1be3a81d
+Size: 575152
+Filename: enigma2-plugin-settings-ciefp-e2-motor-75e-34w_1.0+git369+7bf8b2b0+7bf8b2bdb0-r0_all.ipk
+Source: enigma2-plugin-settings-ciefp-e2-motor-75e-34w.bb
+Description: enigma2-plugin-settings-ciefp-e2-motor-75e-34w version 1.0+git-r0
+OE: enigma2-plugin-settings-ciefp-e2-motor-75e-34w
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-hans-13e-19e-23e-28e
+Version: 1.0+git88+f5c01030+f5c0103e66-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: ac8020e0181ebac96baadf77673a73c7
+SHA256sum: b90a3da0e711e7be06f8aec7525c27b3296aed3f553477fdf4364717aef27fb1
+Size: 998838
+Filename: enigma2-plugin-settings-hans-13e-19e-23e-28e_1.0+git88+f5c01030+f5c0103e66-r0_all.ipk
+Source: enigma2-plugin-settings-hans-13e-19e-23e-28e.bb
+Description: enigma2-plugin-settings-hans-13e-19e-23e-28e version 1.0+git-r0
+OE: enigma2-plugin-settings-hans-13e-19e-23e-28e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-hans-19e-23e-28e
+Version: 1.0+git88+f5c01030+f5c0103e66-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f8790e496c5849ceeb7953f7147a2fc8
+SHA256sum: ca67cfc1289cafdc624ca30e106152d70a142f7dcef567ad60d1afab2dde27a1
+Size: 972052
+Filename: enigma2-plugin-settings-hans-19e-23e-28e_1.0+git88+f5c01030+f5c0103e66-r0_all.ipk
+Source: enigma2-plugin-settings-hans-19e-23e-28e.bb
+Description: enigma2-plugin-settings-hans-19e-23e-28e version 1.0+git-r0
+OE: enigma2-plugin-settings-hans-19e-23e-28e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-hans-19e-23e-basis
+Version: 1.0+git88+f5c01030+f5c0103e66-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 1e64d32cb83aea333a1e944396811321
+SHA256sum: a3a6dbf7c6b0ac3a30381db47bed79495462a6922debc8db0bd0dbc1c63facd7
+Size: 36160
+Filename: enigma2-plugin-settings-hans-19e-23e-basis_1.0+git88+f5c01030+f5c0103e66-r0_all.ipk
+Source: enigma2-plugin-settings-hans-19e-23e-basis.bb
+Description: enigma2-plugin-settings-hans-19e-23e-basis version 1.0+git-r0
+OE: enigma2-plugin-settings-hans-19e-23e-basis
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-hans-19e-23e
+Version: 1.0+git88+f5c01030+f5c0103e66-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 09b119cd9ee2aa4632b2dd65c90ed501
+SHA256sum: 8cecfa00a31f48914d71a7aac00f3f68f103689be4341d1efc78a895589b54c7
+Size: 961420
+Filename: enigma2-plugin-settings-hans-19e-23e_1.0+git88+f5c01030+f5c0103e66-r0_all.ipk
+Source: enigma2-plugin-settings-hans-19e-23e.bb
+Description: enigma2-plugin-settings-hans-19e-23e version 1.0+git-r0
+OE: enigma2-plugin-settings-hans-19e-23e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e-rotating
+Version: 1.0+git88+f5c01030+f5c0103e66-r0
+Depends: xz
+Provides: e2_hanssettings_13e_19e_23e_28e_AND_rotating
+Replaces: e2_hanssettings_13e_19e_23e_28e_AND_rotating
+Conflicts: e2_hanssettings_13e_19e_23e_28e_AND_rotating
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 4a8b400e353c220f4000c6964683a9e3
+SHA256sum: 0f91aaa2ade770ea2583e53be8b854b87ed4f2a1088e8ee416e837f0246ce874
+Size: 1246742
+Filename: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e-rotating_1.0+git88+f5c01030+f5c0103e66-r0_all.ipk
+Source: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e-rotating.bb
+Description: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e-rotating version 1.0+git-r0
+OE: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e-rotating
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e
+Version: 1.0+git88+f5c01030+f5c0103e66-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 1212631357275de2eeb5941adbbf0019
+SHA256sum: 99cf4e0a5db45a7f32e19b398c051820c4088689b441cac63ea54cf06d03d2eb
+Size: 1010830
+Filename: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e_1.0+git88+f5c01030+f5c0103e66-r0_all.ipk
+Source: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e.bb
+Description: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e version 1.0+git-r0
+OE: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-hans-kabelnl
+Version: 1.0+git88+f5c01030+f5c0103e66-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: eb3b86627d61bb42842291dd7ee69283
+SHA256sum: 392e6165fc543b271f18bce2be78022fa28bac80892e22e5775cefa119a09541
+Size: 926098
+Filename: enigma2-plugin-settings-hans-kabelnl_1.0+git88+f5c01030+f5c0103e66-r0_all.ipk
+Source: enigma2-plugin-settings-hans-kabelnl.bb
+Description: enigma2-plugin-settings-hans-kabelnl version 1.0+git-r0
+OE: enigma2-plugin-settings-hans-kabelnl
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-0.8w-13e-19.2e-28.2e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 10f865b92d4e55b1a690c42d554d3e44
+SHA256sum: e796c43127be4ed4785160ba90c5702b66d9c6b744c189bd0e20318bef1a53a6
+Size: 103498
+Filename: enigma2-plugin-settings-morph883-0.8w-13e-19.2e-28.2e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-0.8w-13e-19.2e-28.2e.bb
+Description: enigma2-plugin-settings-morph883-0.8w-13e-19.2e-28.2e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-0.8w-13e-19.2e-28.2e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-0.8w-13e-19.2e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: fe14cf372c99b610d6312cf633abd842
+SHA256sum: 2f969088cbb41243e18d313835be711d8f088940d4dc9dd81fedd97c77271a4c
+Size: 88396
+Filename: enigma2-plugin-settings-morph883-0.8w-13e-19.2e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-0.8w-13e-19.2e.bb
+Description: enigma2-plugin-settings-morph883-0.8w-13e-19.2e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-0.8w-13e-19.2e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-0.8w-13e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f9c54dc4743ce2b148fd6c1adfd5e612
+SHA256sum: aa086e5d258a26e837ca12e381e8ea6083bc1f780e7a23dfa4fe55b3268c0fca
+Size: 62434
+Filename: enigma2-plugin-settings-morph883-0.8w-13e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-0.8w-13e.bb
+Description: enigma2-plugin-settings-morph883-0.8w-13e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-0.8w-13e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-0.8w-4.8e-13e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 58a39c12b68e95bba8881a23c0e68f64
+SHA256sum: 9af5274e9a82394f929594bf4c978a1fc7b2970f7ac21571c74969e229886b64
+Size: 69172
+Filename: enigma2-plugin-settings-morph883-0.8w-4.8e-13e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-0.8w-4.8e-13e.bb
+Description: enigma2-plugin-settings-morph883-0.8w-4.8e-13e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-0.8w-4.8e-13e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-13e-16e-19.2e-23.5e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 229da6f84ae3a092967ed390ab61170c
+SHA256sum: 0968ed1a6c71abcfba6d4706e5c35025a210e6a763b76200dc3230b95f77058a
+Size: 101932
+Filename: enigma2-plugin-settings-morph883-13e-16e-19.2e-23.5e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-13e-16e-19.2e-23.5e.bb
+Description: enigma2-plugin-settings-morph883-13e-16e-19.2e-23.5e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-13e-16e-19.2e-23.5e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-13e-16e-19.2e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 873292815b1318b0ecc3fc4fcdb1af91
+SHA256sum: 6c229587684c8a9c67f3d06398f8c618a40f8511dcb33fdaf77349dac689c486
+Size: 86322
+Filename: enigma2-plugin-settings-morph883-13e-16e-19.2e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-13e-16e-19.2e.bb
+Description: enigma2-plugin-settings-morph883-13e-16e-19.2e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-13e-16e-19.2e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-13e-16e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 7edae0d94103a4a4f8af52e4efa81869
+SHA256sum: 4fd0e5d238b5dba27fb1244aed965c681397a6f8c9f3be616b5afee9df22d39c
+Size: 61010
+Filename: enigma2-plugin-settings-morph883-13e-16e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-13e-16e.bb
+Description: enigma2-plugin-settings-morph883-13e-16e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-13e-16e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-13e-19.2e-23.5e-28.2e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: fa52b6b51f19057540976138ff5e559c
+SHA256sum: 3284b62d332fce888e9bbe3358f5af60e876025f69e0e3c21313fdbaa6a6ce3b
+Size: 97102
+Filename: enigma2-plugin-settings-morph883-13e-19.2e-23.5e-28.2e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-13e-19.2e-23.5e-28.2e.bb
+Description: enigma2-plugin-settings-morph883-13e-19.2e-23.5e-28.2e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-13e-19.2e-23.5e-28.2e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-13e-19.2e-23.5e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 1cb0814e986fa152b00d2b87a7f429de
+SHA256sum: 537cb0fa1eeb31b6b51dd13b4d90754e5ff5830b642a334980bb0a5e5bd8f25f
+Size: 82044
+Filename: enigma2-plugin-settings-morph883-13e-19.2e-23.5e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-13e-19.2e-23.5e.bb
+Description: enigma2-plugin-settings-morph883-13e-19.2e-23.5e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-13e-19.2e-23.5e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-13e-19.2e-28.2e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e246155816f8d134eb12a7388156f31b
+SHA256sum: f8a788ce9d9d775e05ce7c09162b94fdf17e97a0a204d9b25b9d65f6ed212746
+Size: 81482
+Filename: enigma2-plugin-settings-morph883-13e-19.2e-28.2e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-13e-19.2e-28.2e.bb
+Description: enigma2-plugin-settings-morph883-13e-19.2e-28.2e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-13e-19.2e-28.2e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-13e-19.2e-42e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 97b092377f1747e22ee5bcc5b62a8633
+SHA256sum: 39c1ba75aff3d848cc40518a378e79dead4956427879ddcd1af29480f3befa2e
+Size: 86022
+Filename: enigma2-plugin-settings-morph883-13e-19.2e-42e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-13e-19.2e-42e.bb
+Description: enigma2-plugin-settings-morph883-13e-19.2e-42e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-13e-19.2e-42e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-13e-19.2e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 80474c5253aa95910ded4d04903e21a3
+SHA256sum: 2c3f85ebe414973d59366272e52eeb20fd9e36d0b537d4d03e776e474e06bc10
+Size: 66870
+Filename: enigma2-plugin-settings-morph883-13e-19.2e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-13e-19.2e.bb
+Description: enigma2-plugin-settings-morph883-13e-19.2e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-13e-19.2e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-13e-23.5e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 4126c06dad042f4388f2ad3139ea6c19
+SHA256sum: 73a4fb6a610febb2842f78cf6bad907a2021d0994ac2d955b665c74fc20847c6
+Size: 56048
+Filename: enigma2-plugin-settings-morph883-13e-23.5e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-13e-23.5e.bb
+Description: enigma2-plugin-settings-morph883-13e-23.5e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-13e-23.5e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-13e-28.2e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 4c6dbc7af31a1f8fbc1b2890fb339558
+SHA256sum: c005712e17a8bc4cf2895dcd1b23ab2080272ffd63a84d7053514c7b3c3a7db5
+Size: 55668
+Filename: enigma2-plugin-settings-morph883-13e-28.2e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-13e-28.2e.bb
+Description: enigma2-plugin-settings-morph883-13e-28.2e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-13e-28.2e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-13e-42e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e899a4dbbdb0dcf51d582724a42e9695
+SHA256sum: 027f790c146682edf439e468c2ab9194842c26510a2b1cd1be5057167cf7cbb5
+Size: 60636
+Filename: enigma2-plugin-settings-morph883-13e-42e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-13e-42e.bb
+Description: enigma2-plugin-settings-morph883-13e-42e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-13e-42e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-13e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8b3e4b92bf6fd236383f8ea3f02be56c
+SHA256sum: c392050c6ce0ce037cee96bf914efa8903d56b4b8f60aeb1d5aa8d4324398651
+Size: 40594
+Filename: enigma2-plugin-settings-morph883-13e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-13e.bb
+Description: enigma2-plugin-settings-morph883-13e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-13e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-30w-13e-19.2e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 5ca15ba5364bc33daa7eadf854952bfd
+SHA256sum: b876f26e50ade9d7cff1808bd6d8041c5e3c77a3dd892f6790c9af2d81015890
+Size: 79372
+Filename: enigma2-plugin-settings-morph883-30w-13e-19.2e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-30w-13e-19.2e.bb
+Description: enigma2-plugin-settings-morph883-30w-13e-19.2e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-30w-13e-19.2e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-30w-13e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a013b8d069d2a2a5042ee4b7fa0e8784
+SHA256sum: faa5be349481bd3827445588fa56217e66896177f7602c01db14ad5dcbf14d23
+Size: 53354
+Filename: enigma2-plugin-settings-morph883-30w-13e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-30w-13e.bb
+Description: enigma2-plugin-settings-morph883-30w-13e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-30w-13e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-4.8e-13e-19.2e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 7755ef6c3c4be3c07e18cb08d651296a
+SHA256sum: 2f00f47b8d290a3635bd30db3ab9c89677527ba1c928254e4f0195196ae66497
+Size: 73386
+Filename: enigma2-plugin-settings-morph883-4.8e-13e-19.2e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-4.8e-13e-19.2e.bb
+Description: enigma2-plugin-settings-morph883-4.8e-13e-19.2e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-4.8e-13e-19.2e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-4.8e-13e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 126505dc84b18e1446fc97018daf2f19
+SHA256sum: 4443f7f0fcb0aa08bd03d2a893e4d578b1e9838857cfa8125e677ea3db901127
+Size: 47106
+Filename: enigma2-plugin-settings-morph883-4.8e-13e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-4.8e-13e.bb
+Description: enigma2-plugin-settings-morph883-4.8e-13e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-4.8e-13e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-9e-13e-19.2e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 1aefa72d7273b09283ad4a96c455e9ca
+SHA256sum: 09f00248e262ff52359d6382729b7afce6253e21241d95aa575f1f71ef73586c
+Size: 80880
+Filename: enigma2-plugin-settings-morph883-9e-13e-19.2e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-9e-13e-19.2e.bb
+Description: enigma2-plugin-settings-morph883-9e-13e-19.2e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-9e-13e-19.2e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-9e-13e
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6052723ab3debd249a2aafbcb63a6b60
+SHA256sum: 997bcdddf27e4396b2faa382064f126bc8be9ba4462a36e765784c0b3f0189ea
+Size: 55312
+Filename: enigma2-plugin-settings-morph883-9e-13e_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-9e-13e.bb
+Description: enigma2-plugin-settings-morph883-9e-13e version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-9e-13e
+License: CLOSED
+Priority: optional
+
+Package: enigma2-plugin-settings-morph883-motor
+Version: 1.0+git511+21d4b1d0+21d4b1d53a-r0
+Depends: xz
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 4eabfc719b2d20b8c32cd72a707f0b9b
+SHA256sum: c0caf1d7331b188340449329a521f3f5c18a5b8234f16f6209b6ec4460dccc6f
+Size: 344032
+Filename: enigma2-plugin-settings-morph883-motor_1.0+git511+21d4b1d0+21d4b1d53a-r0_all.ipk
+Source: enigma2-plugin-settings-morph883-motor.bb
+Description: enigma2-plugin-settings-morph883-motor version 1.0+git-r0
+OE: enigma2-plugin-settings-morph883-motor
+License: CLOSED
+Priority: optional
+
