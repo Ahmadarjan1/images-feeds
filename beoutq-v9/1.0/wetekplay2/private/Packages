@@ -1,0 +1,1705 @@
+Package: enigma2-plugin-display-vfd-display-220-atv-skins-stein17
+Version: 3.0
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: stein17
+Description: FD_Display_220_ATV_Skins_stein17
+Source: https://www.opena.tv
+Homepage: https://www.opena.tv/forum533/
+OE: enigma2-plugin-displayskins-vfd-display-220-atv-skins-stein17
+License: *
+Filename: enigma2-plugin-display-vfd-display-220-atv-skins-stein17_3.0_all.ipk
+Size: 1364828
+MD5Sum: 309f24744a01a252cdb725b62d549f2e
+
+Package: enigma2-plugin-display-vfd-display-400-atv-skins-stein17
+Version: 3.0
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: stein17
+Description: FD_Display_400_ATV_Skins_stein17
+Source: https://www.opena.tv
+Homepage: https://www.opena.tv/forum533/
+OE: enigma2-plugin-display-vfd-display-400-atv-skins-stein17
+License: *
+Filename: enigma2-plugin-display-vfd-display-400-atv-skins-stein17_3.0_all.ipk
+Size: 1716700
+MD5Sum: a168941687b86e13e2b221424436ec89
+
+Package: enigma2-plugin-display-vfd-display-480-atv-skins-stein17
+Version: 3.0
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: stein17
+Description:VFD_Display_480_ATV_Skins_stein17
+Source: https://www.opena.tv
+Homepage: https://www.opena.tv/forum533/
+OE: enigma2-plugin-display-vfd-display-480-atv-skins-stein17
+License: *
+Filename: enigma2-plugin-display-vfd-display-480-atv-skins-stein17_3.0_all.ipk
+Size: 1768652
+MD5Sum: e4b1514fddecddcd5dbf314884eeb29e
+
+Package: enigma2-plugin-extensions-ajpanel
+Version: v10.8.6
+Description: Enigma2 Tools
+Maintainer: AMAJamry - https://github.com/AMAJamry/AJPanel
+Architecture: all
+Priority: optional
+Section: base
+Homepage: https://github.com/AMAJamry/AJPanel
+Recommends: xz (>= 5), zip, p7zip, unrar, bzip2, ffmpeg, python-requests | python3-requests, python-imaging | python3-pillow, ar (>= 2) | enigma2-plugin-extensions-opkg-tools | binutils
+Filename: enigma2-plugin-extensions-ajpanel_v10.8.6_all_no_restart.ipk
+Size: 541646
+MD5Sum: c141d57c8c765f165489efa6f4a7ca61
+
+Package: enigma2-plugin-extensions-apsattv
+Version: 1.5
+Section: misc
+Priority: optional
+Architecture: all
+Maintainer: Lululla
+Description: apsattv free link stream (no pay)
+Source: enigma2-plugin-extensions-apsattv
+Homepage: *
+Filename: enigma2-plugin-extensions-apsattv_1.5_all.ipk
+Size: 779730
+MD5Sum: 92ea997ce99d7b44a8c96c7d15dc6053
+
+Package: enigma2-plugin-extensions-atv-e2i-installer
+Version: 16.0.3
+Description: e2iPlayer Install/update Script
+Section: extra
+Priority: optional
+Maintainer: oerlgrey, Pike_Bishop
+Architecture: all
+OE: enigma2
+Homepage: slack
+Source: script
+Filename: enigma2-plugin-extensions-atv-e2i-installer_16.0.3_all.ipk
+Size: 17362
+MD5Sum: 44a6ec4d0024268efdebfc5fd6943801
+
+Package: enigma2-plugin-extensions-bootlogo
+Version: 0.1r1
+Description: Bootlogo - Select your bootlogo
+Architecture: all
+Priority: optional
+Maintainer: openatv
+Homepage: 
+Depends: enigma2
+Source: 
+Section: skins
+Filename: enigma2-plugin-extensions-bootlogo_0.1r1_all.ipk
+Size: 1767456
+MD5Sum: 34201338929bc0336fad1ddd6e39fc15
+
+Package: enigma2-plugin-extensions-boxguard
+Version: 3.1
+Description: BoxGuard - attivazione ricevitore via MAC address e PIN
+Section: extra
+Priority: optional
+Maintainer: Madhouse
+Architecture: all
+Homepage: https://boxguard.duckdns.org
+Depends: enigma2, ca-certificates
+Source: N/A
+Filename: enigma2-plugin-extensions-boxguard_3.1_all.ipk
+Size: 56276
+MD5Sum: 77ab0a3297eb4d914ea17eaad1e7e968
+
+Package: enigma2-plugin-extensions-calendar
+Version: 2.1
+Section: enigma2
+Priority: optional
+Architecture: all
+Maintainer: Lululla
+Description: Calendar
+Source: enigma2-plugin-extensions-calendar
+Homepage: https://github.com/Belfagor2005
+License: GPL-3.0
+OE: OE-Alliance
+Filename: enigma2-plugin-extensions-calendar_2.1_all.ipk
+Size: 2127690
+MD5Sum: bd5b48e9ea81a85b1cd0162c506a7f77
+
+Package: enigma2-plugin-extensions-clearmem
+Version: 1.10
+Section: misc
+Priority: optional
+Architecture: all
+Maintainer: Shamann-moulikpeta-lululla
+Description: clear box memory
+Source: *
+Homepage: *
+OE: 2.0
+License: *
+Filename: enigma2-plugin-extensions-clearmem_1.10_all.ipk
+Size: 11360
+MD5Sum: 09efd081efff3f2420f0bedccb9240ba
+
+Package: enigma2-plugin-extensions-cooltvguide
+Version: Coolman_V8.0_py3
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: Coolman <cooltvguide@gmail.com>
+Description: Cool TV Guide 3D EPG with switchable 6-24 TV-Lines and changeable Buttons with Setup
+Source: 
+Homepage: 
+OE: CoolTVGuide-Coolman_V.8.0
+Filename: enigma2-plugin-extensions-cooltvguide_Coolman_V8.0_py3_all.ipk
+Size: 2317314
+MD5Sum: 36ccaa81c253bc28d7a7cf7fe393e478
+
+Package: enigma2-plugin-extensions-downloadmanager
+Version: 1.0
+Description: Mediatheken (Streams) downloaden.
+Section: extra
+Priority: optional
+Maintainer: Commander Data
+Architecture: all
+Description: Download streams while they are playing
+Source: 
+Homepage: 
+Filename: enigma2-plugin-extensions-downloadmanager_1.0_all.ipk
+Size: 18132
+MD5Sum: 0d315555bfe1915eb5fa7d2a254dece2
+
+Package: enigma2-plugin-extensions-e2speedtest
+Version: 0.0.5
+Description: Test your Internetspeed in Enigma2
+Section: extras
+Priority: optional
+Maintainer: OpenATV
+License: OPEN
+Architecture: mips32el
+OE: 2.0
+Homepage: unknown
+Depends: 
+Source: none
+Filename: enigma2-plugin-extensions-e2speedtest_0.0.5_mips32el.ipk
+Size: 29636
+MD5Sum: 1abd10725c4672d27b94666c51ab9476
+
+Package: enigma2-plugin-extensions-fbc-channelspeedchange
+Version: 0.6.7
+Architecture: all
+Maintainer: empyfi <empyfi@users.noreply.github.com>
+Section: extensions
+Priority: optional
+Depends: enigma2
+Description: FBC-accelerated channel zapping for OpenATV
+ Pre-tunes next, previous, and history channels on free FBC demodulators
+ so that channel switches complete in milliseconds. Recording and PiP
+ always take precedence; the pre-tune pool releases demodulators on demand
+ and re-arms automatically afterwards.
+Homepage: https://github.com/empyfi/FBC-ChannelSpeedChange
+Filename: enigma2-plugin-extensions-fbc-channelspeedchange_0.6.7_all.ipk
+Size: 62610
+MD5Sum: f41d31d97c6a5c45c56b33bbcd0d0b71
+
+Package: enigma2-plugin-extensions-fusion-by-madhouse
+Version: 3.5
+Section: enigma2
+Priority: optional
+Architecture: all
+Maintainer: madhouse
+Description: FusiOn-By-Madhouse
+Source: 
+Homepage: http://smart-shell.com
+Filename: enigma2-plugin-extensions-fusion-by-madhouse_3.5_all.ipk
+Size: 2020994
+MD5Sum: 21fcfa459950b9b36e5f8c10e3fa900f
+
+Package: enigma2-plugin-extensions-gioppygio
+Version: 2.6
+Description: GioppyGio Setting and Picons
+Section: enigma2
+Priority: optional
+Maintainer: madhouse <anonm4d@gmail.com>
+Architecture: all
+OE: Enigma2 Plugin
+Homepage: www.gioppygio.it
+Source: www.gioppygio.it
+Filename: enigma2-plugin-extensions-gioppygio_2.6_all.ipk
+Size: 2262488
+MD5Sum: 38f83b0e29d29d50c503edd69efb6a6e
+
+Package: enigma2-plugin-extensions-gtiptvplayerpro
+Version: 2.0.1-r0
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: VicTuS59
+Depends: enigma2, python3-core, python3-asyncio, python3-compression, python3-datetime, python3-difflib, python3-fcntl, python3-html, python3-io, python3-json, python3-logging, python3-math, python3-netclient, python3-netserver, python3-stringold, python3-threading, python3-xml, tzdata, ca-certificates
+Installed-Size: 22251
+Homepage: https://github.com/VicTuS59/GT-IPTV-Player-Pro
+License: GPL-2.0-or-later
+Description: GT IPTV Player Pro for Enigma2
+ Browse movies and series from user-configured mHub v2 sources and play compatible streams with 5002.
+ Xtream Codes, M3U and Stalker/MAC accounts with Live TV, Movies and Series.
+ Browse verified YouTube live channels by country and resolve the current broadcast on demand.
+ Show a localized warning when an invalid local or NAS XMLTV path prevents changing update mode or saving.
+ Use matched XMLTV channel logos for M3U channels with no playlist logo.
+ Keep the M3U guide and channel logos available when a channel exceeds the programme limit.
+ Load M3U channel details and picons for the visible list rows as the page changes.
+ Improve M3U EPG name matching with regional hints and safer ambiguity handling.
+ Selectable user-data backup and restore with section sizes and safety copies.
+ Multi-day EPG guide, previous-channel recall and redesigned information bar.
+ All Movies browsing and account-wide movie search for Xtream and Stalker.
+ Progressive movie search with bounded process-memory catalogues.
+ On-demand movie and series categories with cancellable bounded RAM windows.
+ Account-wide search starts only when requested, independently of browsing.
+ Persistent watched-episode ticks across playback, resume, seeking and receiver restarts.
+ Immediate BLUE-key account-wide series search with season/episode selection.
+ Optional 14-poster movie/series grid with details and vertical page navigation.
+ Movie/series catalogues kept only in RAM, with no persistent index or temporary cache files.
+ Shared Stalker/Xtream browsing and fast RAM title search for 200,000 films or series.
+ Packed metadata blocks, bounded display windows and immediate cached searches.
+ Optional single-account automatic login with a translated connection overlay.
+ Shared weather and receiver incoming network rate in Mbps.
+ Actual video resolution in information bars and YouTube previews.
+ YouTube infobar thumbnails, a local logo fallback and correct source details.
+ Live guide with the upcoming schedule on the left and a large poster below mini-TV.
+ Current-programme posters use TMDb, TVmaze and a bounded 10 MiB temporary cache.
+ Permanent removal from Downloads with a separate choice to keep or delete files.
+ Bounded background jobs, fair artwork caching and batched native image updates.
+ Prepared page backgrounds with bounded, cancellation-safe screen handoffs.
+ Visible-only CPU/RAM dial percentages and a one-second information-bar clock.
+ Nonblocking account/download/favorite actions and ordered asynchronous resume saves.
+ Bounded movie/series windows, batched catalogue queries and cancellable image transfers.
+ Provider metadata language preference and original YouTube audio selection.
+ User interface translated into 43 device languages.
+ TMDb-verified subtitle identities, strict episode checks and conservative release matching.
+ Seven portrait cinema cards and bounded visible-poster download/decode recovery.
+ Independent subtitle timing keys 4/5/6, minute-range offsets and non-modal feedback.
+ Configurable infobar auto-hide: Off or 1-10 seconds, default 4, localized in 43 languages.
+ Bounded artwork and XMLTV caches, shared glass surfaces and background subtitle restore.
+ Remove baked empty poster frames from movie and series backgrounds; existing glass theme retained.
+ Prepare adjacent VOD posters and cinematic artwork with bounded native caching and immediate cached details.
+ Prioritize selected and adjacent cinematic heroes independently of full metadata while preserving bounded page preparation.
+ Keep the displayed cinematic hero visible until replacement artwork is decoded; preserve selection cancellation and bounded preparation.
+ Remove the MENU hold shortcut caption and badge from playback information bars.
+ Cinematic season and episode browser with shaded series artwork and native remote navigation.
+ Durable completion dates, season progress and direct resume with watched/unwatched control.
+ Refined series title size and transparent borderless episode remote guide.
+ Native-size episode action frames retain complete borders across receiver resolutions.
+ Localized subtitle timing feedback, plural-aware counters and refreshed language headings.
+ Browser-language server diagnostics, validation reasons, delete confirmations and M3U labels.
+ Preserve pending resumes and restored history; report durable-save failures accurately.
+ Nonblocking portal refresh, retryable catalog pages and verified complete M3U bodies.
+ Transactional download state, safe concurrent metadata/artwork and YouTube start/end checks.
+ Bounded standalone web requests and paged episode selection.
+ Local SRT/VTT subtitle browser with HDD/USB/NAS storage and readable download filenames.
+ Local subtitle synchronization and resume; translated local-file controls in all 43 languages.
+ Immediate cached live-programme posters with bounded latest-selection workers and cancellable transfers.
+ Combined movie/TV poster lookup, limited selected-channel EPG recovery and per-stage timing diagnostics.
+ Full receiver-folder navigation for local subtitle search and download destinations, including linked directories.
+ Scoped VOD category timeout and timing diagnostics; explicit Xtream category browsing identity.
+ Restore settings backups by supported archive format independently of plugin release numbers.
+ Stalker MPEG-TS live relay with bounded 32 MiB buffer and renewed portal sessions.
+ Exact transport-stream overlap removal and early upstream disconnect recovery.
+ Red-key live OSD for renewal counts, buffer usage and transfer rates.
+ Xtream live TS adapter using the same bounded transport engine and a separate red-key OSD.
+ Preserve the Stalker relay and authentication; keep Xtream HLS and VOD on their original routes.
+ Xtream-only PCR-paced output and a bounded startup cushion to smooth bursty source delivery.
+ Completed-match OK opens a localized YouTube highlights search; playback remains user-selected.
+ Verify highlight dates, teams and fixture identity; reject games and archives; rank known official channels first.
+ Lossless theme PNG recompression; remove only verified unused artwork.
+ Hidden 4668 live transport activation; default live playback engine 5002.
+ Relock and cancel live transports when the plugin root screen closes.
+ All-satellite DVB EPG catalogue and localized import action in all 43 languages.
+ Faster localized movie and series summaries, bounded selection workers and language-safe cache reuse.
+ Localized loading placeholder while movie and series metadata is pending; no interim provider synopsis.
+ PLAY opens an official next-episode trailer; localized hint and messages in all 43 device catalogs.
+ International episode notation and native titles; no invented upcoming episode when the schedule is absent.
+ Delimited portal language tags are removed before series identity search.
+ Prefer the next episode trailer; fall back to official series/season trailers and verified publisher embeds, localized in 43 languages.
+ Stalker-only early HTTP handoff, exact accelerated overlap scanning and progress-aware bounded retries.
+ Faster Stalker duplicate processing, one bounded fresh-session recovery round and clear connection failures in 43 languages.
+ Recover temporary portal failures using the held-0 fresh-session resolver while preserving the local player and queued TS.
+ Allow up to eight seconds for Stalker media reads, separately from fast connection opening and bounded recovery.
+ Restore failed established Stalker playback automatically after verified fresh TS prefill.
+ Pace Stalker TS output by original PCR and target a fixed three-second media reserve.
+ Pace Stalker TS output by original PCR and target a fixed three-second media reserve.
+ Pace Stalker TS output by original PCR and target a fixed three-second media reserve.
+ Initialize the inherited Xtream entry watcher lifecycle before launch.
+ Move Xtream and Stalker live channels with YELLOW, OK to save and EXIT to cancel.
+ Live TV REC recording through a shared TS/HLS playback path to a persistent HDD/USB folder.
+ Status-aware REC infobar: localized record/stop caption and a blinking recording indicator.
+ Start movie/series heroes sooner, adopt matching neighbor work, and prioritize foreground artwork within four slots.
+ Native cinematic movie discovery, portrait cards, inline remote guide and 43-language discovery hint.
+ Discover movies and series with fast cached artwork, IPTV seasons and episodes, and native trailer playback.
+ Keep discovery series search available without category filters and discard obsolete catalogue views after playback.
+ Scope recording/download lists to the selected folder and prefill exact local M3U edit paths.
+ Folder-scoped recording lists, exact local M3U edits, shared yellow edit menus and scoped budgeted content sorting.
+ Independent persistent category ordering, with separate content and channel sorting.
+ Category ordering by latest actual addition, bounded streaming date summaries and resumable preparation.
+ Three category modes, five VOD modes, descending names, year grouping and first-result/stale-poll fixes.
+ Live category BLUE opens Edit and sorting options for Xtream and Stalker.
+ Isolated physical PLAY keys prevent OpenATV OK from starting a series trailer.
+ Movie PLAY trailers share the series hint and player; OK keeps normal movie playback.
+ Movie trailer exit preserves the current window, selected movie, cursor and sort.
+ YouTube default quality is 1080p across native settings and the web UI.
+ General batched movie/series synopsis movement; retain SF8008 safety profiles.
+ Prepare alpha logos off the GUI, reuse native-size text shadows, and trim graphics caches under RAM pressure.
+ Yield a fullscreen video frame before preparing the preview handoff infobar; cancel stale transitions.
+ Clear the live channel list before fullscreen handoff and suppress local window animations.
+ Keep live list Screen visibility consistent, restore mini TV before showing the list, and show the modal player before its first infobar.
+ Align welcome selectors with the actual action-row geometry and matching rounded frame assets.
+ Use bounded daily unified ESPN scores and received-competition filters across live, finished and upcoming tabs.
+ Use immutable scores records without the optional dataclasses module; retain all memory limits.
+ Add a country-filtered LiveOnSat tab with persistent choice and a ten-row broadcaster panel in the shared memory budget.
+ Optional 4668 live engine is supplied by the separate GTIPTVLivePatch package; external proxy/VPN removed.
+ Optimize opaque backgrounds, retain native SD/UHD art, and bound decoded wallpaper/cache surfaces by RAM and desktop resolution.
+ List, validate, play and delete completed HLS recording bundles.
+ Preserve full JSON history with bounded working views and process-memory query caches.
+ Prepare recording storage off the GUI; cancel stale preparation on channel change.
+ Exit idle download workers safely and release closed recording relays.
+ Load optional web services on demand; fall back to licensed pure-Python time zones.
+ Reuse decoded page artwork within existing memory caps and release it on plugin exit.
+ Bypass metadata/download workers for verified cached cards; pause hidden synopses.
+ Fixed FHD 8-bit palette themes scaled across SD, HD, FHD and UHD OSDs.
+ Worker-prepared movie/series opaque RGB heroes with baked shadows and bounded native fallback.
+ Resolve renamed palette backgrounds in clipped dynamic panels, including the dashboard menu.
+ Preserve native restore helper paths independently of the fixed FHD background name.
+ Remove the last unused bundled JPEG and clean its exact legacy installation path.
+ Allow LiveOnSat listings up to 8 MiB with unchanged chunked parsing and retained-memory caps.
+ Prioritize the current movie/series poster and its fallback; drain ready grid cards with shorter bounded continuations.
+ Deliver completed heroes through the GUI message pump; clear previous content on selection changes.
+ Validate selected content identity before reusing, decoding or publishing hero artwork.
+ Discovery-style movie/series pages with a wide hero and six visible portrait cards.
+ Confirm provider categories through a left overlay; cancel without changing the active category.
+ Top-right trailer hint and seven-item VOD guide with colored dots and outlined OK/MENU/EXIT keys.
+ Clean season/episode browser with selected-episode status, progress and direct season navigation.
+ Keep DVB service running on plugin entry; reveal the left side of episode artwork with vertical text shading.
+ Clean cinematic dashboard with eight native sidebar actions, one selected-section hero and a visible MENU guide.
+ Clean PNG welcome screen with one source card and five native action tiles; preserve automatic login and source health.
+ Approved PNG source choosers, four-row match browser and settings with dynamic details; keep all providers and persistence paths.
+Filename: enigma2-plugin-extensions-gtiptvplayerpro_2.0.1-r0_all.ipk
+Size: 11578962
+MD5Sum: a34ec9b75908e5da5ac0a2167329f047
+
+Package: enigma2-plugin-extensions-hasbahca
+Version: 2.3
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: lululla
+Description: HasBahCa by Lululla
+Source: /
+Homepage: linuxsat-support forum
+OE: 2.0 - 2.2 - 2.5 -2.6
+License: *
+Filename: enigma2-plugin-extensions-hasbahca_2.3_all.ipk
+Size: 9758706
+MD5Sum: 2dd28b2e881ea3d2237a210c210c7e07
+
+Package: enigma2-plugin-extensions-hdfradio
+Version: 2.28.1+git672+56c3e5c0+56c3e5c661-r2
+Description: Webradio Plugin
+ Webradio Plugin.
+Section: base
+Priority: required
+Maintainer: koivo & oerlgrey
+License: GPL-2.0-or-later
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-extensions-hdfradio
+Homepage: https://www.hdfreaks.cc
+Depends: gstplayer, libc6 (>= 2.44+git0+5c479454d1), python3-beautifulsoup4, python3-core, python3-json, python3-mutagen, python3-pillow, python3-requests, python3-sqlite3
+Source: enigma2-plugin-extensions-hdfradio.bb
+Filename: enigma2-plugin-extensions-hdfradio_2.28.1_py3_3.14_cortexa15hf-neon-vfpv4.ipk
+Size: 4838664
+MD5Sum: 824e639377067b78eb323c3fcbcd038c
+
+Package: enigma2-plugin-extensions-hems
+Version: 1.1.0
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: HEMS Developer
+Depends: enigma2
+Source: https://github.com/hems-plugin
+Description: Home Energy Management System - Monitor and control solar inverters, batteries, smart plugs, meters, EV chargers, heat pumps and Matter devices from your Zgemma.
+Filename: enigma2-plugin-extensions-hems_1.1.0_all.ipk
+Size: 26556
+MD5Sum: 6d1117df6acc1fcbbb93654c0294f373
+
+Package: enigma2-plugin-extensions-horoscope
+Version: 1.2
+Section: enigma2
+Priority: optional
+Architecture: all
+Maintainer: Lululla
+Description: horoscope en
+Source: enigma2-plugin-extensions-horoscope
+Homepage: *
+OE: enigma2-plugin-extensions-horoscope
+License: gpl
+Filename: enigma2-plugin-extensions-horoscope_1.2_all.ipk
+Size: 2946152
+MD5Sum: 64ae4038a557f15317443a5861564b13
+
+Package: enigma2-plugin-extensions-internet-speedtest
+Version: 1.8
+Section: enigma2
+Priority: optional
+Architecture: all
+Maintainer: madhouse
+Description: Speedtest for enigma2 by Madhouse
+Source: https://github.com/m4dhouse/Internet-Speedtest
+OE: Enigma2 Plugin
+License: open
+Filename: enigma2-plugin-extensions-internet-speedtest_1.8_all.ipk
+Size: 717898
+MD5Sum: de14ef828f74028940353128c38eadb0
+
+Package: enigma2-plugin-extensions-ipaudiopro
+Version: 2.0
+Description: enigma2-plugin-extensions-ipaudiopro version 2.0
+ IPAudioPro is a Plugin that allows you to listen to radio streams in the
+ background while watching something else
+Section: base
+Priority: optional
+Maintainer: zKhadiri
+License: Proprietary
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-extensions-ipaudiopro
+Homepage: https://github.com/zKhadiri/IPAudioPro
+Depends: alsa-plugins, enigma2, libasound2, libavcodec63, libavformat63, libc6, libgcc1, libpython3.14-1.0, libstdc++6, python3-cryptography
+Source: enigma2-plugin-extensions-ipaudiopro.bb
+Filename: enigma2-plugin-extensions-ipaudiopro_2.0_cortexa15hf-neon-vfpv4_py3.14_ff9.0.ipk
+Size: 1115018
+MD5Sum: c29560b8f53c7456e9c4b8c3733dbc43
+
+Package: enigma2-plugin-extensions-ipchecker
+Version: 004
+Priority: optional
+Architecture: all
+Maintainer: dsayers
+Description: plugin to check your boxes external IP adress
+Source: 
+Homepage: 
+Section: extensions
+Filename: enigma2-plugin-extensions-ipchecker_004_all.ipk
+Size: 5082
+MD5Sum: a31cbb234b395ba355bc25de35a4d903
+
+Package: enigma2-plugin-extensions-iptvremote
+Version: 1.0.8-py3
+Description: E2 IPTV Server
+Section: extra
+Priority: optional
+Maintainer: murxer <support@boxpirates.to>
+Source: http://test.com
+Architecture: all
+License: free
+Depends: python3-json
+Conflicts: enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-satvenus-panel, enigma2-plugin-extensions-goldenfeed, enigma2-plugin-extensions-persiandreambox, enigma2-plugin-extensions-dreamosat-downloader
+Filename: enigma2-plugin-extensions-iptvremote_1.0.8-py3_all.ipk
+Size: 39406
+MD5Sum: 3dba1877e3f1e2456bbdae0eef9f007b
+
+Package: enigma2-plugin-extensions-isettinge2-start
+Version: 1.6
+Section: extra
+Priority: optional
+Maintainer: Diamondear <info.isettinge2@gmail.com>
+Architecture: all
+OE: all
+Homepage: https://www.isettinge2.com
+Depends:
+Description: MagicInstall iSettingE2 Plugin.
+Source: none
+Filename: enigma2-plugin-extensions-isettinge2-start-1.6.ipk
+Size: 11294
+MD5Sum: 44f075e4d3ede66541cbe71515e081de
+
+Package: enigma2-plugin-extensions-keyboardhistory
+Version: 1.2
+Description: Keyboard History
+Architecture: all
+Section: plugin
+Priority: optional
+Maintainer: Oberhesse <oh20@gmx.net>
+Homepage: ---
+Depends: enigma2
+Source: ---
+Filename: enigma2-plugin-extensions-keyboardhistory_1.2_all.ipk
+Size: 25420
+MD5Sum: 74e6fa7dcb0135ec12c1e1a0d8192dec
+
+Package: enigma2-plugin-extensions-mediainfo
+Version: 3.0.9
+Description: MediaInfo
+Section: extra
+Priority: optional
+Maintainer: MP
+Architecture: all
+OE: MediaInfo
+Depends: python3-requests
+Filename: enigma2-plugin-extensions-mediainfo_3.0.9_all.ipk
+Size: 10796
+MD5Sum: 03b8615d5619d5abceb1b53b5a4080bf
+
+Package: enigma2-plugin-extensions-missingpicons
+Version: 2022_09_18
+Description: Lists missing picons
+Section:
+Priority: optional
+Maintainer: Huevos and Abu Baniaz 
+Architecture: all
+OE: N/A
+Homepage: http://www.world-of-satellite.com
+Depends: 
+Source: 
+Section: picons
+Filename: enigma2-plugin-extensions-missingpicons_2022_09_18_all.ipk
+Size: 4234
+MD5Sum: 10d3b12ef70d2298ca60694f1a3e234c
+
+Package: enigma2-plugin-extensions-mmpicons
+Version: 1.6
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: lululla
+Description: mmPicons & Skins Version by Lululla & MMark
+Source: enigma2-plugin-extensions-mmpicons
+Homepage: https://e2skin.blogspot.com/
+OE: *
+License: gplv3
+Filename: enigma2-plugin-extensions-mmpicons_1.6_all.ipk
+Size: 1388288
+MD5Sum: c491b041d9df2d74097eb512394c735f
+
+Package: enigma2-plugin-extensions-moviebrowser
+Version: 4.3
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: kashmir, lululla, caught
+Description: Movie Browser Plugin
+Source: enigma2-plugin-extensions-moviebrowser
+Homepage: 
+Filename: enigma2-plugin-extensions-moviebrowser_4.3_all.ipk
+Size: 2754306
+MD5Sum: 2930643975a88ad7c2fe7cf910eae3d0
+
+Package: enigma2-plugin-extensions-mstkgs
+Version: 4.4.8
+Section: extra
+Priority: optional
+Maintainer: Murat SEVER
+Architecture: all
+Depends: enigma2
+Source: Murat SEVER
+Description: TURKSAT TKGS - Turksat TKGS tablosundan kanal listesini taramasiz kurar ve gunceller
+ Otomatik guncelleme, kanal akisi, kanal gezgini, sinyal testi, buket ve yedek yonetimi. by Murat SEVER
+Filename: enigma2-plugin-extensions-mstkgs_4.4.8_all.ipk
+Size: 983754
+MD5Sum: ef707d908e1788ceae6c47066f937ade
+
+Package: enigma2-plugin-extensions-netspeedtest
+Version: 2.1.4
+Description: Net speed Test
+Section: extra
+Priority: optional
+Maintainer: mfaraj57 <@tunisia-sat.com>
+License: open
+Architecture: all
+OE: enigma2-plugin-extensions-netspeedtest
+Homepage: http://www.tunisia-sat.com
+Depends:
+Source: file://netspeedtest
+Filename: enigma2-plugin-extensions-netspeedtest_2.1.4_all.ipk
+Size: 275560
+MD5Sum: 3845aa7c6d7ace28672ddcf8e529b9fb
+
+Package: enigma2-plugin-extensions-ngsetting-fhd
+Version: 2.9
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: m43c0, ftp21, mmark, lululla
+Description: NGsetting
+Source: enigma2-plugin-extensions-ngsetting-fhd
+Homepage: *
+OE: enigma2-plugin-extensions-ngsetting-fhd
+Filename: enigma2-plugin-extensions-ngsetting-fhd_2.9_all.ipk
+Size: 502900
+MD5Sum: ec00c684c0325648d819cc1a563d8493
+
+Package: enigma2-plugin-extensions-parsatv
+Version: 1.9
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: lululla
+Description: parsatv by Lululla & Pcd
+Source: enigma2-plugin-extensions-parsatv
+Homepage: linuxsat-support forum
+OE: 2.0 - 2.2 - 2.5 -2.6
+License: *
+Filename: enigma2-plugin-extensions-parsatv_1.9_all.ipk
+Size: 107374
+MD5Sum: ebace1e8bfd3b990019c423d52d71718
+
+Package: enigma2-plugin-extensions-perfectprivacy
+Version: 1.4.4-py3
+Description: PerfectPrivacy Verbindungen verwalten
+Section: extra
+Priority: optional
+Maintainer: murxer <support@boxpirates.to>
+Source: https://www.boxpirates.to/index.php?thread/203334-plugin-perfect-privacy-manager
+Homepage: https://www.perfect-privacy.com
+Architecture: all
+License: free
+Depends: python3-future, python3-json, python3-requests, openvpn, openresolv, bash, python3-beautifulsoup4, python3-mechanize, python3-webencodings, python3-html5lib
+Conflicts: enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-satvenus-panel, enigma2-plugin-extensions-goldenfeed, enigma2-plugin-extensions-persiandreambox, enigma2-plugin-extensions-dreamosat-downloader
+Filename: enigma2-plugin-extensions-perfectprivacy_1.4.4-py3_all.ipk
+Size: 674952
+MD5Sum: c06655f1794a9dd8b2e3adecb35b603f
+
+Package: enigma2-plugin-extensions-picturecenterfs
+Version:8.56
+Description: View and manage your pictures faster and easily
+Section: extra
+Priority: optional
+Maintainer: shadowrider plugins@fs-plugins.de
+Architecture: all
+Homepage: www.fs-plugins.de 
+Filename: enigma2-plugin-extensions-picturecenterfs_8.56_all.ipk
+Size: 234802
+MD5Sum: aae8a6a29857f5fbd68a701cfeb3eb51
+
+Package: enigma2-plugin-extensions-primetimeepg
+Version: v1.1.0
+Architecture: all
+Maintainer: oneofnine / openatv
+Description: EPG-Uebersicht fuer 20:15 Uhr Primetime
+Section: plugin
+Priority: 
+Installed-Size: 57
+Filename: enigma2-plugin-extensions-primetimeepg_v1.1.0_all.ipk
+Size: 15170
+MD5Sum: dbadce01cb3f29ec4f434a05cde78962
+
+Package: enigma2-plugin-extensions-purevpn
+Version: 1.1.5-py3
+Description: PureVPN Verbindungen verwalten
+Section: extra
+Priority: optional
+Maintainer: murxer <support@boxpirates.to>
+Source: https://www.purevpn.com
+Homepage: https://www.purevpn.com
+Architecture: all
+License: free
+Depends: openvpn, openresolv, bash, python3-json, python3-requests
+Conflicts: enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-satvenus-panel, enigma2-plugin-extensions-goldenfeed, enigma2-plugin-extensions-persiandreambox, enigma2-plugin-extensions-dreamosat-downloader
+Filename: enigma2-plugin-extensions-purevpn_1.1.5-py3_all.ipk
+Size: 358510
+MD5Sum: 8d513ff1979d2317c940524d2e009ffa
+
+Package: enigma2-plugin-extensions-radiogit
+Version: 1.2
+Architecture: all
+Maintainer: lululla
+OE: 2.0 - 2.2 - 2.5 -2.6
+Description: RadioGit Bouquet by Lululla
+Section: base
+License: GplV2
+Priority: optional
+Homepage: linuxsat-support forum
+Source: enigma2-plugin-extensions-radiogit
+Filename: enigma2-plugin-extensions-radiogit_1.2_all.ipk
+Size: 787166
+MD5Sum: 41a5fa87cc181d486ccbae9f88318743
+
+Package: enigma2-plugin-extensions-radiologo-atv-stony272
+Section: base
+Priority: optional
+Version: 04
+Architecture: all
+Maintainer: openatv
+Source: www.opena.tv
+Depends: 
+Description: Radiologo for your E2-Box
+Filename: enigma2-plugin-extensions-radiologo-atv-stony272_04_all.ipk
+Size: 4693556
+MD5Sum: d0cfd2a442a25678d65e7560832648e4
+
+Package: enigma2-plugin-extensions-radiom
+Version: 1.5
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: lulu
+Description: Enigma2 Plugin RadioM
+Source: enigma2-plugin-extensions-radiom
+Homepage: RadioM
+OE: 2.x
+Filename: enigma2-plugin-extensions-radiom_1.5_all.ipk
+Size: 8054026
+MD5Sum: a29042266e0115a395df012dd9738cd4
+
+Package: enigma2-plugin-extensions-raiplay
+Version: 1.9
+Section: extra
+OE: 2.0
+License: *
+Priority: optional
+Architecture: all
+Maintainer: @lululla
+Description: tivustream rai preview addons
+Source: enigma2-plugin-extensions-raiplay
+Homepage: www.tivustream.com
+Filename: enigma2-plugin-extensions-raiplay_1.9_all.ipk
+Size: 6606228
+MD5Sum: f160725cf55371c5d5b812c7c21b9ca0
+
+Package: enigma2-plugin-extensions-rakutentv
+Version: 20240324
+Section: extensions
+Priority: optional
+Architecture: all
+Maintainer: Billy2011
+Description: rakuten.tv for VTI
+Recommends: enigma2-plugin-systemplugins-serviceapp
+Source: 
+Homepage: 
+Filename: enigma2-plugin-extensions-rakutentv_20240324_all.ipk
+Size: 564096
+MD5Sum: 6321ed9b622687fb75561e52816a6b61
+
+Package: enigma2-plugin-extensions-samsungtvplus
+Version: 20250815
+Section: extensions
+Priority: optional
+Architecture: all
+Maintainer: Billy2011
+Description: Samsung TV Plus Live TV Channels
+Depends: enigma2-plugin-extensions-epgimport
+Recommends: enigma2-plugin-systemplugins-serviceapp
+Source: 
+Homepage: 
+Filename: enigma2-plugin-extensions-samsungtvplus_20250815_all.ipk
+Size: 174972
+MD5Sum: 403153a647d4c1fd2751f5cf99b479b1
+
+Package: enigma2-plugin-extensions-screengrabber
+Version: 2.6
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: mFaraj <mfaraj57@gmail.com>
+Description: take screenshot of enigma2 box screen for python 3
+Source: ./
+Homepage: tunisia-sat.com,dreamoem.com
+Filename: enigma2-plugin-extensions-screengrabber_2.6_all.ipk
+Size: 113484
+MD5Sum: 560fa82f0aefe0d3b3431bd64d824917
+
+Package: enigma2-plugin-extensions-set-movie-height
+Version: 1.5
+Description: Set correct movie height for e.g.MKVs
+Section: extra
+Priority: optional
+Maintainer: Gregor
+Architecture: all
+Homepage: none
+Depends: enigma2(>=2.6git20091016)
+Source: Programming
+Filename: enigma2-plugin-extensions-set-movie-height_1.5_all.ipk
+Size: 8636
+MD5Sum: aee698039a242e6f919d3d28e52ffb78
+
+Package: enigma2-plugin-extensions-skyrecorder
+Version: 2.1.3-py3
+Section: misc
+Priority: optional
+Architecture: all
+Maintainer: einfall greysky matzze2000 dre Hilfsbereit murxer Fitz'
+Description: SkyRecorder - a plugin to add automatically timers for new SKY broadcasts - using API to download coverfiles from TMDB - change to FHD Skins
+Provides: enigma2-plugin-extensions-skyrecorder
+Conflicts: enigma2-plugin-extensions-skyanytime
+Replaces: enigma2-plugin-extensions-skyanytime
+Depends: libsqlite3-0, python3-sqlite3, python3-html, python3-json, python3-requests
+Homepage: https://www.opena.tv/openatv-7-0-py3-9-openssl-1-1-1-entwicklung/56627-skyrecorder-fuer-python-3-a.html
+Filename: enigma2-plugin-extensions-skyrecorder_2.1.3-py3_all.ipk
+Size: 392230
+MD5Sum: 5697303ba813119d5308fb47ff7a17c4
+
+Package: enigma2-plugin-extensions-streaminghighlights
+Version: v0.12
+Architecture: all
+Maintainer: oneofnine / openatv
+Description: Streaming-Highlights & Suche (Netflix, Amazon, Disney+, ...)
+Section: plugin
+Priority: 
+Installed-Size: 72
+Filename: enigma2-plugin-extensions-streaminghighlights_v0.12_all.ipk
+Size: 25630
+MD5Sum: e5b3a52bbc3cd63b24701f29aa232793
+
+Package: enigma2-plugin-extensions-sundtekcontrolcenter
+Version: 20210624-2
+Description: control sundtek usb stick from enigma2
+Section: extra
+Priority: optional
+Maintainer: Sundtek
+OE: sundtekcontrolcenter-20210624-2
+Architecture: all
+Homepage: http://support.sundtek.de
+Depends:
+Source: none
+Filename: enigma2-plugin-extensions-sundtekcontrolcenter_20210624-2_all.ipk
+Size: 97492
+MD5Sum: 5734782b58ca686e87e4a039aa7d5a30
+
+Package: enigma2-plugin-extensions-surfsharkvpn
+Version: 1.0.9-py3
+Description: SurfSharkVPN Verbindungen verwalten
+Section: extra
+Priority: optional
+Maintainer: murxer <support@boxpirates.to>
+Source: https://surfshark.com/
+Homepage: https://surfshark.com/
+Architecture: all
+License: free
+Depends: openvpn, openresolv, bash, python3-json, python3-requests
+Conflicts: enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-satvenus-panel, enigma2-plugin-extensions-goldenfeed, enigma2-plugin-extensions-persiandreambox, enigma2-plugin-extensions-dreamosat-downloader
+Filename: enigma2-plugin-extensions-surfsharkvpn_1.0.9-py3_all.ipk
+Size: 927526
+MD5Sum: fda0075fe5f6ada0bc7c2fc43df1b725
+
+Package: enigma2-plugin-extensions-tvgarden
+Version: 3.0
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: Lululla
+Description: TV Garden Plugin
+Source: enigma2-plugin-extensions-tvgarden
+Homepage: https://github.com/Belfagor2005/TVGarden
+OE: 2.0
+License: GPLv3
+Filename: enigma2-plugin-extensions-tvgarden_3.0_all.ipk
+Size: 1525018
+MD5Sum: 9407ced3261d119631cf4f5ce69f509d
+
+Package: enigma2-plugin-extensions-tvtom3upanel
+Version: 1.8
+Section: enigma2
+Priority: optional
+Architecture: all
+Maintainer: @lululla
+Description: TvToM3uPanel Plugin
+Source: 
+Homepage: http://www.corvoboys.org
+Filename: enigma2-plugin-extensions-tvtom3upanel_1.8_all.ipk
+Size: 456938
+MD5Sum: b135b7496370c5486b21e02d8d5963d0
+
+Package: enigma2-plugin-extensions-vavoo
+Version: 1.95
+Section: misc
+Priority: optional
+Architecture: all
+Maintainer: Lululla
+Recommends: python3-requests, python3-six, ffmpeg, gstplayer, exteplayer3, enigma2-plugin-systemplugins-serviceapp
+Description: Vavoo stream online
+Source: enigma2-plugin-extensions-vavoo
+Homepage: *
+Filename: enigma2-plugin-extensions-vavoo_1.95_all.ipk
+Size: 11209654
+MD5Sum: a62c2f78b118aa60bac8688714f16001
+
+Package: enigma2-plugin-extensions-vpnmanager
+Version: 1.1.7-py3
+Description: OpenVpn Verbindungen verwalten
+Section: extra
+Priority: optional
+Maintainer: murxer <support@boxpirates.to>
+Architecture: all
+License: free
+Homepage: https://www.boxpirates.to
+Depends: python3-future, python3-json, openvpn, bash, openresolv, python3-beautifulsoup4
+Source: https://www.boxpirates.to
+Conflicts: enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-satvenus-panel, enigma2-plugin-extensions-goldenfeed, enigma2-plugin-extensions-persiandreambox, enigma2-plugin-extensions-dreamosat-downloader
+Filename: enigma2-plugin-extensions-vpnmanager_1.1.7-py3_all.ipk
+Size: 491660
+MD5Sum: 52f0138fd0fb5307fa60871a29e07f8f
+
+Package: enigma2-plugin-extensions-warnmeldungen
+Version: 1.0.3
+Priority: optional
+Architecture: all
+Maintainer: Oberhesse <oh20@gmx.net>
+Description: Warnmeldungen
+Depends: enigma2
+Source: ---
+Homepage: ---
+Section: extensions
+Filename: enigma2-plugin-extensions-warnmeldungen_1.0.3_all.ipk
+Size: 155724
+MD5Sum: fdec99a22d15d3c8ae6b694e3c6cca29
+
+Package: enigma2-plugin-extensions-weatherplugin-icons
+Version: 1.1
+Description: weather-icons-special
+Section: base
+Priority: optional
+Maintainer: none
+License:
+Architecture: all
+Depends: enigma2-plugin-systemplugins-weathercomponenthandler
+Source: http://www.opena.tv
+Filename: enigma2-plugin-extensions-weatherplugin-icons_1.1_all.ipk
+Size: 1661028
+MD5Sum: ff0bbde96ce60418622e24b774614f76
+
+Package: enigma2-plugin-extensions-wireguard-vpn
+Version: 16.3
+Section: enigma2
+Priority: optional
+Architecture: all
+Maintainer: madhouse
+Description: Protect your device with Wireguard
+Depends: wireguard-tools, wireguard-tools-bash-completion, kernel-module-wireguard, openresolv, alsa-utils-aplay, python3-pillow
+Source: https://github.com/m4dhouse
+OE: Enigma2 Plugin
+License:
+Filename: enigma2-plugin-extensions-wireguard-vpn_16.3_all.ipk
+Size: 3212744
+MD5Sum: c321ac0574c6972f579db43b47fc154e
+
+Package: enigma2-plugin-extensions-xcplugin-forever
+Version: 2.2
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: Lululla <ekekaz@gmail.com>
+Description: plugin, for the free streaming.
+Source: none
+Homepage: *
+OE: OE2.0
+Filename: enigma2-plugin-extensions-xcplugin-forever_2.2_all.ipk
+Size: 1018470
+MD5Sum: f6f01c8b6960db11dffbaac5cf68a958
+
+Package: enigma2-plugin-extensions-xeaio
+Version: 3.3.0
+Description: XE Plugin
+Section: base
+Priority: optional
+Maintainer: XE
+License: Proprietary
+Architecture: all
+OE: enigma2-plugins
+Homepage: unknown
+Source: none
+Depends: python3-json, python3-sqlite3
+Recommends: enigma2-plugin-systemplugins-serviceapp, openvpn
+Filename: enigma2-plugin-extensions-xeaio_3.3.0_all.ipk
+Size: 192140
+MD5Sum: 1f6aa5d97bd21dbef05aef44523ad13e
+
+Package: enigma2-plugin-extensions-xtraevent
+Version: 6.806
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: kitte888
+Description: xtraEvent
+Recommends: python3-pillow, python3-requests
+Source: 
+Homepage: 
+Filename: enigma2-plugin-extensions-xtraevent_6.806_all.ipk
+Size: 775348
+MD5Sum: 3bccdded395a715e45287bd5ae73745e
+
+Package: enigma2-plugin-extensions-xtrafmevent
+Version: 5.2.2
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: digiteng,-stein17
+Description: Poster Backdrops Info for events...
+Source: https://github.com/stein17/Skins-for-openATV/tree/python3
+Homepage: https://github.com/stein17/Skins-for-openATV/tree/python3/xtrafmEvent
+OE: enigma2-plugins
+License: open
+Filename: enigma2-plugin-extensions-xtrafmevent_5.2.2_all.ipk
+Size: 725416
+MD5Sum: 9ae2c3b2d455c9bd85596a9282a9dea5
+
+Package: enigma2-plugin-lcdpicons-tv-sandman.28e
+Version: 20120309-r1
+Description: Sandman 28E vfd picons
+Section: base
+Priority: required
+Maintainer: Sandman
+License: proprietary
+Architecture: all
+OE: enigma2-plugin-lcdpicons-tv-sandman.28e
+Homepage: unknown
+Build: master/1f53363
+Replaces: enigma2-plugin-picons-tv-vfd-sandman.28e
+Conflicts: enigma2-plugin-picons-tv-vfd-sandman.28e
+Source: http://enigma2.world-of-satellite.com/picons/sandman.28e.vfd.picons_20120309.tar.gz
+Filename: enigma2-plugin-lcdpicons-tv-sandman.28e_20120309-r1_all.ipk
+Size: 434786
+MD5Sum: e740d9029ad8d10c92d7d6d715befec7
+
+Package: enigma2-plugin-lcdpicons-tv-sandman.ev0.28e
+Version: 20120204-r1
+Description: Sandman 28E vfd picons, edited by Ev0
+Section: base
+Priority: required
+Maintainer: Ev0/Sandman
+License: proprietary
+Architecture: all
+OE: enigma2-plugin-lcdpicons-tv-sandman.ev0.28e
+Homepage: unknown
+Build: master/1f53363
+Replaces: enigma2-plugin-picons-tv-vfd-sandman.ev0.28e
+Conflicts: enigma2-plugin-picons-tv-vfd-sandman.ev0.28e
+Source: http://enigma2.world-of-satellite.com/picons/ev0.28e.vfd.picons_20120204.tar.gz
+Filename: enigma2-plugin-lcdpicons-tv-sandman.ev0.28e_20120204-r1_all.ipk
+Size: 388210
+MD5Sum: fd5d4690b0810a0ce45aff6335e53404
+
+Package: enigma2-plugin-picons-zombi.lcd.13
+Version: 1.0-20170112-r10
+Description: Picons for graphic VFD by zombi 13° Date:20170112
+Section: base
+Priority: optional
+Maintainer: VTI Team
+License: unknown
+Architecture: all
+OE: enigma2-plugin-picons-zombi.lcd.13
+Homepage: http://www.vuplus-support.org
+Source: http://vuplus-support.org
+Filename: enigma2-plugin-picons-zombi.lcd.13_1.0-20170112-r10_all.ipk
+Size: 2084196
+MD5Sum: 30b3ec02d1b231be8f642127e75515f0
+
+Package: enigma2-plugin-picons-zombi.lcd.19
+Version: 1.0-20170112-r12
+Description: Picons for graphic VFD by zombi 19.2 Date:20170112
+Section: base
+Priority: optional
+Maintainer: VTI Team
+License: unknown
+Architecture: all
+OE: enigma2-plugin-picons-zombi.lcd.19
+Homepage: http://www.vuplus-support.org
+Source: http://vuplus-support.org/openembedded/2.0/vuplus/sources/picon/zombi_19_201211.tar.gz
+Filename: enigma2-plugin-picons-zombi.lcd.19_1.0-20170112-r12_all.ipk
+Size: 1935022
+MD5Sum: e1d9257917294d4057fedeae973da1c9
+
+Package: enigma2-plugin-picons-zombi.lcd.dvb.t.berlin
+Version: 1.0-20170112-r3
+Description: Picons for graphic VFD by zombi DVB-T Berlin/Brandenburg
+Section: base
+Priority: optional
+Maintainer: VTI Team
+License: unknown
+Architecture: all
+OE: enigma2-plugin-picons-zombi.lcd.dvb.t.berlin
+Homepage: http://www.vuplus-support.org
+Source: http://vuplus-support.org/openembedded/2.0/vuplus/sources/picon/zombi_19_20121118.tar.gz
+Filename: enigma2-plugin-picons-zombi.lcd.dvb.t.berlin_1.0-20170112-r3_all.ipk
+Size: 75914
+MD5Sum: 28b612450f8bdf1c9e1b3381d68016b3
+
+Package: enigma2-plugin-picons-zombi.lcd.tele.columbus.berlin
+Version: 1.0-20170112-r1
+Description: Picons for graphic VFD by zombi TeleColumbus Berlin
+Section: base
+Priority: optional
+Maintainer: VTI Team
+License: unknown
+Architecture: all
+OE: enigma2-plugin-picons-zombi.lcd.tele.columbus.berlin
+Homepage: http://www.vuplus-support.org
+Source: http://vuplus-support.org/openembedded/2.0/vuplus/sources/picon/zombi_19_20121118.tar.gz
+Filename: enigma2-plugin-picons-zombi.lcd.tele.columbus.berlin_1.0-20170112-r1_all.ipk
+Size: 518054
+MD5Sum: ee67cf13cc3273f563065879a22d99e4
+
+Package: enigma2-plugin-picons-zombi.lcd.vodafone.kd
+Version: 1.0-20170126-r1
+Description: Picons for graphic VFD by zombi Vodafone Kabel-Deutschland
+Section: base
+Priority: optional
+Maintainer: VTI Team
+License: unknown
+Architecture: all
+OE: enigma2-plugin-picons-zombi.lcd.vodafone.kd
+Homepage: http://www.vuplus-support.org
+Source: http://www.i-have-a-dreambox.com/wbb2/thread.php?threadid=162464&threadview=0&hilight=&hilightuser=0&page=1
+Filename: enigma2-plugin-picons-zombi.lcd.vodafone.kd_1.0-20170126-r1_all.ipk
+Size: 1717652
+MD5Sum: 113253400244ea11dc7f147e27c035d5
+
+Package: enigma2-plugin-settings-austria
+Version: 0.1
+Description: SAT Settings Austria
+Section: base
+Priority: optional
+Maintainer: zsolt
+License: GPLv2+
+Architecture: all
+OE: enigma2-plugin-settings-austria
+Filename: enigma2-plugin-settings-austria_0.1_all.ipk
+Size: 58190
+MD5Sum: 72638a2970d50e6822ca3e9f921eca5d
+
+Package: enigma2-plugin-skins-aglare-fhd
+Version: 8.6
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mnasr
+Description: enigma2-plugin-skins-aglare-fhd
+Depends: enigma2-plugin-extensions-bitrate, enigma2-plugin-extensions-oaweather, enigma2-plugin-extensions-weatherplugin, enigma2-plugin-skincomponents-weathercomponent, enigma2-plugin-systemplugins-weathercomponenthandler, python3-beautifulsoup4, python3-json, python3-requests, gettext
+Source: enigma2-plugin-skins-aglare-fhd.bb
+Homepage: 
+OE: enigma2-plugin-skins-aglare-fhd
+License: GPLv2+
+Filename: enigma2-plugin-skins-aglare-fhd_8.6_all.ipk
+Size: 13580382
+MD5Sum: 49480764f74c8d5e77c29b62d5fbd344
+
+Package: enigma2-plugin-skins-algemeen-pd1loi-hd-full-hd
+Version: 3.0
+Section: skins
+Priority: optional
+Architecture: all
+Maintainer: Loui Kuperij 
+Description: skins PD1LOI-Full-HD
+Source: {"LastUpdated":"1378039339","Type":"Skin","PostRemoveFlags":"Restart GUI","Title":"skins PD1LOI-Full-HD","PostInstallFlags":"Restart GUI"}
+Filename: enigma2-plugin-skins-algemeen-pd1loi-hd-full-hd_3.0_all.ipk
+Size: 3641806
+MD5Sum: 8872f5b7d6751153f154fc711e068c50
+
+Package: enigma2-plugin-skins-artemis-mod-dragon
+Version: 8.7.poster.backdrop
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Description: skin
+Depends: enigma2-plugin-extensions-oaweather
+Source: enigma2-plugin-skins-artemis-mod-dragon.bb
+Homepage: 
+OE: enigma2
+License: Proprietary
+Filename: enigma2-plugin-skins-artemis-mod-dragon_8.7.poster.backdrop_all.ipk
+Size: 14433566
+MD5Sum: 86a250b6259ed7f4da5201fc71572c73
+
+Package: enigma2-plugin-skins-blackalu
+Version: Coolman_V6.0
+Description: very cool Black Alu Skin
+Section: extra
+Priority: optional
+Maintainer: Coolman <coolman@uni.de>
+Architecture: mipsel
+OE: BlackAlu-Coolman-Mod
+Homepage: http://cooltvguide.com
+Filename: enigma2-plugin-skins-blackalu_Coolman_V6.0_mipsel.ipk
+Size: 1795346
+MD5Sum: ffdb2ef8c4fe20ce5e2936b621ef4f21
+
+Package: enigma2-plugin-skins-default-hd-brown
+Version: 0.1
+Description: Skin Default-HD -brown- by krauss
+Section: extra
+Architecture: mips32el
+Priority: optional
+Maintainer: krauss
+Homepage: www.openatv.com
+Depends: 
+Filename: enigma2-plugin-skins-default-hd-brown_0.1_mips32el.ipk
+Size: 1058028
+MD5Sum: 30addcc4ac24903e0c0a09a84f9255f8
+
+Package: enigma2-plugin-skins-default-hd-green
+Version: 0.1
+Description: Skin Default-HD -green- by krauss
+Section: extra
+Architecture: mips32el
+Priority: optional
+Maintainer: krauss
+Homepage: www.openatv.com
+Depends: 
+Filename: enigma2-plugin-skins-default-hd-green_0.1_mips32el.ipk
+Size: 1057918
+MD5Sum: b55dd422b6576cfc3b52742eb0cffc73
+
+Package: enigma2-plugin-skins-default-hd-grey
+Version: 0.1
+Description: Skin Default-HD -grey- by krauss
+Section: extra
+Architecture: mips32el
+Priority: optional
+Maintainer: krauss
+Homepage: www.openatv.com
+Depends: 
+Filename: enigma2-plugin-skins-default-hd-grey_0.1_mips32el.ipk
+Size: 965964
+MD5Sum: 84c97041d22b5ac3a2a7f947326f2cab
+
+Package: enigma2-plugin-skins-default-hd-red-dark
+Version: 0.1
+Description: Skin Default-HD -red-dark- by krauss
+Section: extra
+Architecture: mips32el
+Priority: optional
+Maintainer: krauss
+Homepage: www.openatv.com
+Depends: 
+Filename: enigma2-plugin-skins-default-hd-red-dark_0.1_mips32el.ipk
+Size: 1027120
+MD5Sum: 7d1a13111ad39dc288f635c7bd24a61c
+
+Package: enigma2-plugin-skins-infinity-neo
+Version: V.7.6-r5
+Section: base
+OE: Enigma2 Skin
+License: open
+Priority: optional
+Architecture: all
+Maintainer: neo
+Description: Skin Full HD for openATV Images by neo
+Source: https://www.opena.tv/
+Homepage: https://www.opena.tv/
+Filename: enigma2-plugin-skins-infinity-neo_V.7.6-r5_all.ipk
+Size: 1519956
+MD5Sum: c2115147cf64b93a3992c074cfac7987
+
+Package: enigma2-plugin-skins-kitte888-fhd-all
+Version: 9.15
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: kitte888
+Description: Skin All FHD by kitte888
+Depends: enigma2-plugin-extensions-weatherplugin, enigma2-plugin-systemplugins-weathercomponenthandler
+Source: 
+Homepage: 
+OE: Enigma2 Skin
+License: open
+Filename: enigma2-plugin-skins-kitte888-fhd-all_9.15_all.ipk
+Size: 19658718
+MD5Sum: 644e62f7966cbfd27c33dddc0fdddea6
+
+Package: enigma2-plugin-skins-kitte888lite-fhd-all
+Version: 1.2
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: kitte888
+Description: Skin All FHD Lite by kitte888
+Depends: enigma2-plugin-extensions-weatherplugin, enigma2-plugin-systemplugins-weathercomponenthandler
+Source: 
+Homepage: 
+OE: Enigma2 Skin
+License: open
+Filename: enigma2-plugin-skins-kitte888lite-fhd-all_1.2_all.ipk
+Size: 6912050
+MD5Sum: 301ef31de17e35c13af05a9eb1d55b64
+
+Package: enigma2-plugin-skins-lava-pmod
+Version: 0.5
+Description: Lava-pmod Skin
+Section: extra
+Architecture: mips32el
+Priority: optional
+Maintainer: postla
+Homepage: sat-ulc.eu
+Depends: enigma2-skins
+Source: lava-skin
+Filename: enigma2-plugin-skins-lava-pmod_0.5_mips32el.ipk
+Size: 1900298
+MD5Sum: ebbf21745eeb6b03b39c16dfd1bc2efa
+
+Package: enigma2-plugin-skins-maxy-fhd
+Version: 1.2
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mnasr
+Description: enigma2-plugin-skins-maxy-fhd
+Source: enigma2-plugin-skins-maxy-fhd.bb
+Depends: enigma2-plugin-extensions-bitrate , enigma2-plugin-extensions-oaweather
+Homepage: 
+OE: enigma2-plugin-skins-maxy-fhd
+License: GPLv2+
+Filename: enigma2-plugin-skins-maxy-fhd_1.2_all.ipk
+Size: 5842682
+MD5Sum: be404afa5f74e1da19923716d299a97f
+
+Package: enigma2-plugin-skins-metrixconfluencexp-pro-atv-dragon-lululla
+Version: 3.0
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Description: Skin MetrixConfluencexp-Pro Dev.Lululla - Opt.Dragon
+Source: *
+Homepage: *
+OE: enigma2
+License: Open
+Filename: enigma2-plugin-skins-metrixconfluencexp-pro-atv-dragon-lululla_3.0_all.ipk
+Size: 14740072
+MD5Sum: f1d46ac283800848cfa029a2c8c09ab8
+
+Package: enigma2-plugin-skins-metrixfhd-neo
+Version: 8.0.1-r3-evo
+Description: Metrixfhd-neo x 8.0.1 Version r3 Evo - Italian Job (Skin FullHD + Setup Plugin)
+Section: skins
+Priority: optional
+Maintainer: Italian Job
+Architecture: all
+Homepage: https://opena.tv
+Filename: enigma2-plugin-skins-metrixfhd-neo_8.0.1-r3-evo_all.ipk
+Size: 385778
+MD5Sum: 9019c7a0f3f7908fc5eb60a58ffa6fd3
+
+Package: enigma2-plugin-skins-mx-gravityair-dragon
+Version: 1.1.Atv.xtraevent
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Description: skin
+Source: 
+Homepage: 
+OE: enigma2
+License: Proprietary
+Filename: enigma2_plugin_skins_mx_gravityair_dragon_1_1_Atv_xtraevent_all.ipk
+Size: 13124080
+MD5Sum: 4800fe89e80270ba858077c83c54e78b
+
+Package: enigma2-plugin-skins-novaler-s-fhd-green
+Version: 4.0
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mnasr
+Description: enigma2-plugin-skins-novaler-s-fhd-green
+Source: enigma2-plugin-skins-novaler-s-fhd-green.bb
+Depends: enigma2-plugin-extensions-bitrate , enigma2-plugin-extensions-oaweather
+Homepage: 
+OE: enigma2-plugin-skins-novaler-s-fhd-green
+License: GPLv2+
+Filename: enigma2-plugin-skins-novaler-s-fhd-green_4.0_all.ipk
+Size: 8497810
+MD5Sum: df6d81dfb6057d2c17085411414db412
+
+Package: enigma2-plugin-skins-om-black
+Version: 1.4
+Description: Softcam
+Section: skins
+Architecture: mips32el
+Priority: optional
+Maintainer: postla
+Homepage: http://www.gigablue-support.com
+Depends: enigma2
+Source: black-skin
+Filename: enigma2-plugin-skins-om-black_1.4_mips32el.ipk
+Size: 3579816
+MD5Sum: e2cfec85c9237c95b3501fb9082d177a
+
+Package: enigma2-plugin-skins-ozeta-atv
+Version: 3.4
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: Lululla <ekekaz@gmail.com>
+Description: plugin, for oZeta Skin by Mmark.
+Depends: enigma2-plugin-extensions-oaweather
+Conflicts: enigma2-plugin-extensions-ozeta-atv
+Replaces: enigma2-plugin-extensions-ozeta-atv
+Source: http://e2skin.blogspot.com/
+Homepage: http://e2skin.blogspot.com/
+License: open
+Filename: enigma2-plugin-skins-ozeta-atv_3.4_all.ipk
+Size: 12357562
+MD5Sum: a3121ad67f2f1000dad15811c25048f4
+
+Package: enigma2-plugin-skins-pd1loi-hd-full-hd
+Version: 2.5
+Priority: optional
+Architecture: all
+Maintainer: Loui Kuperij 
+Description: skins PD1LOI-Full-HD
+Source: {"LastUpdated":"1378039339","Type":"Skin","PostRemoveFlags":"Restart GUI","Title":"skins PD1LOI-Full-HD","PostInstallFlags":"Restart GUI"}
+Section: skins
+Filename: enigma2-plugin-skins-pd1loi-hd-full-hd_2.5_all.ipk
+Size: 4034106
+MD5Sum: 85f197e85b09a62b8cfda092e0a85f4e
+
+Package: enigma2-plugin-skins-pdreamy-fhd
+Version: 2.1-r5
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mmark -willy01Mod
+Description: enigma2-plugin-skins-pdreamy-fhd
+Source: enigma2-plugin-skins-pdreamy-fhd.bb
+Homepage: 
+OE: enigma2-plugin-skins-pdreamy-fhd
+License: GPLv2+
+Filename: enigma2-plugin-skins-pdreamy-fhd_2.1-r5_all.ipk
+Size: 985220
+MD5Sum: 3407130de2869626feb7b2fe1fa19241
+
+Package: enigma2-plugin-skins-pmodhd
+Version: 1.02
+Description: pmodHD Skin from postla
+Section: skins
+Architecture: all
+Priority: optional
+Maintainer: postla
+Homepage: opena.tv
+Depends: 
+Source: Metrix HD and Fenris HD
+Filename: enigma2-plugin-skins-pmodhd_1.02_all.ipk
+Size: 2078054
+MD5Sum: fb9a7a2812725546359e35469b59b906
+
+Package: enigma2-plugin-skins-premium-fhd-black
+Version: 3.1
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mnasr
+Description: enigma2-plugin-skins-premium-fhd-black
+Source: enigma2-plugin-skins-premium-fhd-black.bb
+Depends: enigma2-plugin-extensions-bitrate , enigma2-plugin-extensions-oaweather , enigma2-plugin-extensions-atilehd
+Homepage: 
+OE: enigma2-plugin-skins-premium-fhd-black
+License: GPLv2+
+Filename: enigma2-plugin-skins-premium-fhd-black_3.1_all.ipk
+Size: 10525714
+MD5Sum: 5790a93a73943ddd79f59c3550af781c
+
+Package: enigma2-plugin-skins-premium-fhd-blue
+Version: 3.1
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mnasr
+Description: enigma2-plugin-skins-premium-fhd-blue
+Source: enigma2-plugin-skins-premium-fhd-blue.bb
+Depends: enigma2-plugin-extensions-bitrate , enigma2-plugin-extensions-oaweather , enigma2-plugin-extensions-atilehd
+Homepage: 
+OE: enigma2-plugin-skins-premium-fhd-blue
+License: GPLv2+
+Filename: enigma2-plugin-skins-premium-fhd-blue_3.1_all.ipk
+Size: 11123852
+MD5Sum: c250d78b0587bc4e9222908ecec9527d
+
+Package: enigma2-plugin-skins-premium-fhd-magenta
+Version: 3.1
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mnasr
+Description: enigma2-plugin-skins-premium-fhd-magenta
+Source: enigma2-plugin-skins-premium-fhd-magenta.bb
+Depends: enigma2-plugin-extensions-bitrate , enigma2-plugin-extensions-oaweather , enigma2-plugin-extensions-atilehd
+Homepage: 
+OE: enigma2-plugin-skins-premium-fhd-magenta
+License: GPLv2+
+Filename: enigma2-plugin-skins-premium-fhd-magenta_3.1_all.ipk
+Size: 11201274
+MD5Sum: e8c315640426bdb767a6adad3db24308
+
+Package: enigma2-plugin-skins-revolution-pro
+Version: full.7.1.dragon
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Description: skin
+Depends: enigma2-plugin-extensions-oaweather
+Source: enigma2-plugin-skins-revolution-pro.bb
+Homepage: 
+OE: enigma2
+License: Proprietary
+Filename: enigma2-plugin-skins-revolution-pro_full.7.1.dragon_all.ipk
+Size: 19221848
+MD5Sum: d0451a04d6c398b925f4a6480487e9d2
+
+Package: enigma2-plugin-skins-skallihd-wuesty-mod-edition1
+Version: 3.0
+Priority: optional
+Architecture: all
+Maintainer: wuesty
+Description: SkalliHD-OpenATV-Skin-by-wuesty
+Source: {"LastUpdated":"1412446730","Type":"Skin","Title":"SkalliHD-VTi-Skin"}
+Section: skins
+Filename: enigma2-plugin-skins-skallihd-wuesty-mod-edition1_3.0_all.ipk
+Size: 1028722
+MD5Sum: 5f223394f53e0ac31280e31e9eca7a8b
+
+Package: enigma2-plugin-skins-valihdflex
+Version: 3.9-r7
+Description: enigma2-plugin-skins-valihdflex version 3.9-r6
+ Valis HD Flex
+Section: extra
+Priority: optional
+Maintainer: Dreambox-Tools
+License: GPL
+Architecture: all
+OE: enigma2-skin-valihdflex
+Homepage: http://www.dreambox-tools.info
+Depends: libgcc1 (>= 4.6.3+svnr184847), libc6 (>= 2.13), libstdc++6 (>= 4.6.3+svnr184847)
+Source: file://Converter/valio*.py file://Renderer/valio*.py file://Sources/bitratecalc.so file://Vali.HD.flex/*.xml file://Vali.HD.flex/*.ttf file://Vali.HD.flex/*.png file://Vali.HD.flex/extensions file://Vali.HD.flex/images file://Vali.HD.flex/skin_default file://FlexSetup/*.py file://FlexSetup/*.png file://FlexSetup/data
+Filename: enigma2-plugin-skins-valihdflex_3.9-r7_all.ipk
+Size: 1278374
+MD5Sum: d721a4fb25ed83df7ab97ca22095bc6e
+
+Package: enigma2-plugin-skins-xmas-meets-skallihd-mod
+Version: 1.01
+Priority: optional
+Architecture: all
+Maintainer: wuesty
+Description: XMAS-OpenATV-Skin
+Source: {"LastUpdated":"1412446730","Type":"Skin","Title":"SkalliHD-VTi-Skin"}
+Section: skins
+Filename: enigma2-plugin-skins-xmas-meets-skallihd-mod_1.01_all.ipk
+Size: 7052936
+MD5Sum: 464ef3233136b938cb83dd6e7bcad36a
+
+Package: enigma2-plugin-skins-zombi.fullhd
+Version: 2.4
+Section: skins
+OE: enigma2-skins
+License: Proprietary
+Priority: optional
+Architecture: all
+Maintainer: Siki78
+Description: Zombi.FullHD mod By Siki78 for OpenATV
+Source: http://www.opena.tv/forum25/
+Homepage: http://www.opena.tv/
+Filename: enigma2-plugin-skins-zombi.fullhd_2.4_all.ipk
+Size: 4227718
+MD5Sum: ca6cb329a9b141f4e7c913b9bc4a52c8
+
+Package: enigma2-plugin-subscription-multi-stalkerpro
+Replaces: enigma2-plugin-extensions-multi-stalkerpro
+Conflicts: enigma2-plugin-extensions-multi-stalkerpro
+Version: 1.3-r10
+Description: enigma2-plugin-subscription-multi-stalkerpro version 1.3-r10
+ Multi-StalkerPro
+Section: multimedia
+Priority: optional
+Maintainer: zKhadiri
+License: Proprietary
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-subscription-multi-stalkerpro
+Homepage: https://github.com/zKhadiri/MultiStalkerPro-releases
+Depends: enigma2-plugin-systemplugins-serviceapp, exteplayer3, gstplayer, python3-cryptography, python3-rapidfuzz, python3-pycryptodome, python3-dateutil, python3-pillow, python3-rarfile, python3-requests, python3-six, python3-sqlite3, uchardet, alsa-plugins, alsa-utils, enigma2-plugin-extensions-youtube
+Recommends: python3-zoneinfo, enigma2-plugin-extensions-ipaudiopro
+Source: enigma2-plugin-subscription-multi-stalkerpro.bb
+Filename: enigma2-plugin-subscription-multi-stalkerpro_1.3-r10_cortexa15hf-neon-vfpv4_py3.14.ipk
+Size: 4173798
+MD5Sum: df2bf7cf759ddee26f98604401604cc9
+
+Package: enigma2-plugin-systemplugins-exteventinfohandler
+Version: 1.9
+Section: misc
+Priority: optional
+Architecture: all
+Depends: enigma2-python (>> vti-9.0.2-20160117-r0), python-json, enigma2 (>> vti-9.0.2-20160117-r0), python-requests, python-core
+Maintainer: hmmmdada
+Description: ExtendedEventInfoHandler
+Source: 
+Filename: enigma2-plugin-systemplugins-exteventinfohandler_1.9_all.ipk
+Size: 1894
+MD5Sum: 6e920233aa2f0f4a9d24b30f7156bf4c
+
+Package: enigma2-plugin-systemplugins-ledmanager
+Version: 0.4.r01
+Section: misc
+Priority: optional
+Architecture: all
+Maintainer: xxx
+Description: LED Manager On/Off/Blink
+Source: 
+Filename: enigma2-plugin-systemplugins-ledmanager_0.4.r01_all.ipk
+Size: 3080
+MD5Sum: e2c07e8d2d2ed358817473c904ed7817
+
+Package: enigma2-plugin-systemplugins-slowzap
+Version: 1.8
+Description: workaround ci+ slow zap service
+Section: base
+Priority: optional
+Maintainer: Dimitrij <Dima-73@inbox.lv>
+Architecture: all
+Homepage: openPLi
+Depends:
+Filename: enigma2-plugin-systemplugins-slowzap_1.8_all.ipk
+Size: 21574
+MD5Sum: 3c99f11e49bb3b5ae56ac75ca07e6007
+
+Package: python3-rapidfuzz
+Version: 3.11.0
+Description: Fuzzy string matching in python
+ Fuzzy string matching in python.
+Section: devel/python
+Priority: optional
+Maintainer: zKhadiri
+License: GPL-2.0
+Architecture: cortexa15hf-neon-vfpv4
+OE: python3-rapidfuzz
+Homepage: https://github.com/rapidfuzz/RapidFuzz
+Depends: python3-core
+Source: python3-rapidfuzz_3.11.0.bb
+Filename: python3-rapidfuzz_3.11.0_cortexa15hf-neon-vfpv4.ipk
+Size: 1570076
+MD5Sum: cebc0d83245c85b78c43f96c4db3b138
+
+Package: python3-rarfile
+Version: 4.2-r0
+Description: RAR archive reader for Python
+ RAR archive reader for Python.
+Section: devel/python
+Priority: optional
+Maintainer: zKhadiri
+License: BSD-3-Clause
+Architecture: all
+OE: python3-rarfile
+Homepage: https://github.com/markokr/rarfile
+Depends: python3-core
+Source: python3-rarfile_4.2.bb
+Filename: python3-rarfile_4.2-r0_all.ipk
+Size: 26692
+MD5Sum: 502e661f8dea86cfd1f3f6e6eeaba37b
+
+Package: remotetunerserver
+Version: 1.0
+Description: GigaBlue channel stream
+Section: console/network
+Priority: optional
+Maintainer: X
+License: Proprietary
+Architecture: mips32el
+Depends: enigma2
+Filename: remotetunerserver_1.0_mips32el.ipk
+Size: 11962
+MD5Sum: bfb5e9101053a410241f7a043e3dd1ca
+
