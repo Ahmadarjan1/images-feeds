@@ -1,0 +1,3574 @@
+Package: alsa-topology-conf
+Version: 1.2.5.1-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 01537395973975811f0623d37b0e3565
+SHA256sum: 3f5cf3931b9965eb77c9ef76da4a4303a9600fb2efea2dbf3b72c0e570f2ada4
+Size: 15192
+Filename: alsa-topology-conf_1.2.5.1-r0_all.ipk
+Source: alsa-topology-conf_1.2.5.1.bb
+Description: ALSA topology configuration files
+OE: alsa-topology-conf
+HomePage: https://alsa-project.org
+License: BSD-3-Clause
+Priority: optional
+
+Package: alsa-ucm-conf
+Version: 1.2.16.1-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: c5773e3769e4335ce63739ab53c1d03c
+SHA256sum: 3e40ef8b3af6bf9995a45f8f1bfccf9c7ef2cac35d5348e5bd8aae0aae0113b1
+Size: 123192
+Filename: alsa-ucm-conf_1.2.16.1-r0_all.ipk
+Source: alsa-ucm-conf_1.2.16.1.bb
+Description: ALSA Use Case Manager configuration
+OE: alsa-ucm-conf
+HomePage: https://alsa-project.org
+License: BSD-3-Clause
+Priority: optional
+
+Package: autoconf-archive
+Version: 2024.10.16-r0
+Section: devel
+Architecture: all
+Maintainer: openATV
+MD5Sum: 9e20678659f3f68b252026f2bb8830b8
+SHA256sum: b5e14fc3b4832e7ba8619cbdf8450b66a61db3fbdf8a86f62b96beca42c54950
+Size: 406956
+Filename: autoconf-archive_2024.10.16-r0_all.ipk
+Source: autoconf-archive_2024.10.16.bb
+Description: a collection of freely re-usable Autoconf macros
+OE: autoconf-archive
+HomePage: http://www.gnu.org/software/autoconf-archive/
+License: GPL-3.0-or-later WITH Autoconf-exception-3.0
+Priority: optional
+
+Package: bootlogos-enigma2-meta
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 0dbd94b753c4e4abd18c00b8c1c7db94
+SHA256sum: 0011d3a9ef87fd43559391be69f93c2e48be1dc218b68f225aaa9583adce817f
+Size: 506
+Filename: bootlogos-enigma2-meta_1.0-r0_all.ipk
+Source: bootlogos-enigma2-meta.bb
+Description: meta file for bootlogos
+OE: bootlogos-enigma2-meta
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: ca-certificates
+Version: 20260816-r0
+Depends: openssl, openssl-bin
+Section: libs/network
+Architecture: all
+Maintainer: openATV
+MD5Sum: beb5807bf427c6402adf6db78fd0e4ff
+SHA256sum: 88e1ede2d10ee94ca59d1c1065862bf67c01152d8482e58b7309d95593cafeb0
+Size: 112358
+Filename: ca-certificates_20260816-r0_all.ipk
+Source: ca-certificates_20260816.bb
+Description: Common CA certificates
+OE: ca-certificates
+HomePage: http://packages.debian.org/sid/ca-certificates
+License: GPL-2.0-or-later AND MPL-2.0
+Priority: optional
+
+Package: crontab-clearmen
+Version: 0.1-r0
+Section: base
+Architecture: all
+Maintainer: openATV Team
+MD5Sum: a256da748bf7d119a66a71cf622d47bd
+SHA256sum: 35416e1576200c88eb71b444efc9e2177df6a045f587bd640069364ba331b2ae
+Size: 706
+Filename: crontab-clearmen_0.1-r0_all.ipk
+Source: crontab-clearmen_0.1.bb
+Description: crontab Clearmen
+OE: crontab-clearmen
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dabstreamer
+Version: 0.1+git17+8d84fef0+8d84fef64b-r0
+Depends: eti-tools, python3-core, tsniv2ni
+Recommends: update-rc.d
+Section: devel/python
+Architecture: all
+Maintainer: SatDreamGR
+MD5Sum: 5654efe275ccdaf002910e172c7c8a86
+SHA256sum: 96176e10720111de1a57824c826e8704cd98ac495f2c7a11f85467c9def2e5cf
+Size: 3860
+Filename: dabstreamer_0.1+git17+8d84fef0+8d84fef64b-r0_all.ipk
+Source: dabstreamer.bb
+Description: dabstreamer version 0.1+git-r0
+OE: dabstreamer
+HomePage: www.satdreamgr.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dreamplex-skins-meta
+Version: 8.0.1-r0
+Depends: enigma2-plugin-skinpacks-dreamplex-plex-experience, enigma2-plugin-skinpacks-dreamplex-youplex-blue, enigma2-plugin-skinpacks-dreamplex-youplex-green, enigma2-plugin-skinpacks-dreamplex-youplex-purple, enigma2-plugin-skinpacks-dreamplex-youplex-red
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 7c89edb8ccd642bb3184aa71578676c8
+SHA256sum: 01c5110ce5a0df130deb2b61c04b15581118d66606317d9048af0e7986cfb23d
+Size: 556
+Filename: dreamplex-skins-meta_8.0.1-r0_all.ipk
+Source: dreamplex-skins-meta.bb
+Description: Skins for Dreamplex
+OE: dreamplex-skins-meta
+HomePage: https://www.opena.tv
+License: MIT
+Priority: optional
+
+Package: easy-rsa
+Version: 2.3.0-r0
+Depends: openssl
+Section: console/network
+Architecture: all
+Maintainer: openATV
+MD5Sum: 0fc9c2f01eaffd723f256f94474b702f
+SHA256sum: 740311cd6b517434ad64be9558b51ca147d76457884d53b2d4c767db2267ed9c
+Size: 11224
+Filename: easy-rsa_2.3.0-r0_all.ipk
+Source: easy-rsa_2.3.0.bb
+Description: Simple shell based CA utility
+OE: easy-rsa
+HomePage: https://community.openvpn.net/openvpn
+License: GPL-2.0-only
+Priority: optional
+
+Package: enigma2-plugin-drivers-atsc-950q-usb-hauppauge
+Version: 1.0-r0
+Recommends: firmware-xc5000c, kernel-module-au0828, kernel-module-au8522, kernel-module-au8522-common, kernel-module-au8522-dig, kernel-module-tveeprom, kernel-module-xc5000
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: a161e2f02c7088fa4481210bd22631df
+SHA256sum: 92df57042d28bbe8c4ef7620cab54de3e37a86039e763b9bc1ecd7a4c4546dff
+Size: 618
+Filename: enigma2-plugin-drivers-atsc-950q-usb-hauppauge_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-atsc-950q-usb-hauppauge.bb
+Description: USB ATSC driver for Hauppauge 950Q WinTV-HVR Tuners
+OE: enigma2-plugin-drivers-atsc-950q-usb-hauppauge
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-atsc-955q-usb-hauppauge
+Version: 1.0-r0
+Recommends: firmware-cx231xx, kernel-module-cx231xx, kernel-module-cx231xx-dvb, kernel-module-cx25840, kernel-module-lgdt3306a, kernel-module-si2157, kernel-module-tveeprom
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 49a6a5b179a81fbdda57ae262fb07bdd
+SHA256sum: fde6fcbbbb6dfffce00e5240c44b02b511b285882451625e2c5e23664e50c737
+Size: 618
+Filename: enigma2-plugin-drivers-atsc-955q-usb-hauppauge_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-atsc-955q-usb-hauppauge.bb
+Description: USB ATSC driver for Hauppauge 955Q WinTV-HVR Tuners
+OE: enigma2-plugin-drivers-atsc-955q-usb-hauppauge
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-atsc-usb-hauppauge
+Version: 1.1-r0
+Recommends: firmware-xc5000, kernel-module-au0828, kernel-module-au8522, kernel-module-au8522-common, kernel-module-au8522-decoder, kernel-module-au8522-dig, kernel-module-cx231xx, kernel-module-cx231xx-alsa, kernel-module-cx231xx-dvb, kernel-module-cx2341x, kernel-module-em28xx, kernel-module-lgdt3305, kernel-module-tda18271, kernel-module-tda18271c2dd, kernel-module-tveeprom, kernel-module-xc5000
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 1951c429de819d591bb408a528cf703c
+SHA256sum: 90d87bdd776e16b141277fb4e858665a2117ef396cc8c05d04fae3a4b682f757
+Size: 660
+Filename: enigma2-plugin-drivers-atsc-usb-hauppauge_1.1-r0_all.ipk
+Source: enigma2-plugin-drivers-atsc-usb-hauppauge.bb
+Description: USB ATSC driver for Hauppauge WinTV-HVR Tuners
+OE: enigma2-plugin-drivers-atsc-usb-hauppauge
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-dualhd
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-em28xx, kernel-module-em28xx-dvb, kernel-module-si2157, kernel-module-si2168, kernel-module-tveeprom
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: ed67f40fea36febd574b84db3d6e30ab
+SHA256sum: 7f736ec24c2fb2233a8abde7d57d86c698cb111252933d40d63e5f446e8ec43a
+Size: 602
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-dualhd_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-dualhd.bb
+Description: USB driver for Hauppauge WinTV-DualHD Tuner
+OE: enigma2-plugin-drivers-ct2-dvb-usb-dualhd
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230
+Version: 1.0-r1
+Recommends: firmware-dvb-fe-si2168, kernel-module-dvb-usb-cxusb, kernel-module-dvb-usb-dvbsky, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 911202f23ed010525fb6fb579d38fba7
+SHA256sum: 9e7b2864c255d994ffcdf23238280024276d4bc1e3c0cda5a3061ef23648d88d
+Size: 590
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230.bb
+Description: USB geniatech driver for T230
+OE: enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e
+Version: 2.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-em28xx, kernel-module-em28xx-dvb, kernel-module-em28xx-rc, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: de13b5f81233d09135a80b685276a6e8
+SHA256sum: cd6f1c7030f975500be0064e73e1bb19049b71633751cb009722a556e85e1671
+Size: 584
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e.bb
+Description: pctv 292e tripleStick
+OE: enigma2-plugin-drivers-ct2-dvb-usb-pctv292e
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-ct2-dvb-usb-t330
+Version: 2.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-dvb-usb-dvbsky, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 5ce69afdccff79dbf92b8f59dede4b8e
+SHA256sum: 995066fbe6304cec23c2fd29b763489fda39e98d16a4524511b59e38898ec476
+Size: 588
+Filename: enigma2-plugin-drivers-ct2-dvb-usb-t330_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-ct2-dvb-usb-t330.bb
+Description: OPTI-Combo DVB-T2/C USB Stick
+OE: enigma2-plugin-drivers-ct2-dvb-usb-t330
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-a867
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9035-02, kernel-module-dvb-usb-a867
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: df738b6051cd5e98d31f64e07bac2106
+SHA256sum: 00491b333bba247f66b4917230a093c9baa349c71baa79947168108932af9aa7
+Size: 572
+Filename: enigma2-plugin-drivers-dvb-usb-a867_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-a867.bb
+Description: USB DVB driver for Afatech 867 chipset
+OE: enigma2-plugin-drivers-dvb-usb-a867
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-af9015
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-af9013, firmware-dvb-usb-af9015, kernel-module-af9013, kernel-module-dvb-pll, kernel-module-dvb-usb, kernel-module-dvb-usb-af9015, kernel-module-mc44s803, kernel-module-mt2060, kernel-module-mxl5005s, kernel-module-mxl5007t, kernel-module-qt1010, kernel-module-tda18218, kernel-module-tda18271
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 8333200bb4c9d52cca5ef15f8f8713ec
+SHA256sum: 8a5466364f2d26996693be65cf4e7ba904d32a5fe336d01ad65daf38ba73d1dd
+Size: 632
+Filename: enigma2-plugin-drivers-dvb-usb-af9015_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-af9015.bb
+Description: USB DVB driver for Afatech 9015 chipset
+OE: enigma2-plugin-drivers-dvb-usb-af9015
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-af9035
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9035-01, firmware-dvb-usb-af9035-02, firmware-dvb-usb-it913x, kernel-module-af9033, kernel-module-dvb-usb-af9035, kernel-module-dvb-usb-v2, kernel-module-fc0011, kernel-module-fc0012, kernel-module-fc2580, kernel-module-it913x, kernel-module-mxl5007t, kernel-module-tda18218, kernel-module-tua9001
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 9d64612b6222484023add39745acfcf9
+SHA256sum: 5ea4f98adcdc05db5226e26508450979fcea7e5f07a0fb29a341fc07fee606d5
+Size: 626
+Filename: enigma2-plugin-drivers-dvb-usb-af9035_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-af9035.bb
+Description: USB DVB driver for Afatech 9035 chipset
+OE: enigma2-plugin-drivers-dvb-usb-af9035
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-as102
+Version: 1.0-r0
+Recommends: firmware-as102-data1-st, firmware-as102-data2-st, kernel-module-as102-fe, kernel-module-dvb-as102
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 8d8d8a368e9b5648930cda88679be03f
+SHA256sum: 5e451ce7335269997bd227b5edfa412e0ed1ff669fc35165f706b1016ab82d5a
+Size: 578
+Filename: enigma2-plugin-drivers-dvb-usb-as102_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-as102.bb
+Description: USB DVB driver for AS102 chipset
+OE: enigma2-plugin-drivers-dvb-usb-as102
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-dib0700
+Version: 1.0-r1
+Recommends: firmware-dvb-usb-dib0700-1.20, firmware-dvb-usb-dibusb-5.0.0.11, firmware-dvb-usb-dibusb-6.0.0.8, firmware-dvb-usb-dibusb-an2235-01, firmware-mn8847x, firmware-xc3028-v27, firmware-xc3028l-v36, kernel-module-dib0070, kernel-module-dib0090, kernel-module-dib3000mb, kernel-module-dib3000mc, kernel-module-dib7000m, kernel-module-dib7000p, kernel-module-dib8000, kernel-module-dibx000-common, kernel-module-dvb-usb, kernel-module-dvb-usb-dib0700, kernel-module-dvb-usb-dibusb-common, kernel-module-dvb-usb-dibusb-mc, kernel-module-fc0013, kernel-module-mn88472, kernel-module-mt2060, kernel-module-mt2266, kernel-module-tda18250, kernel-module-tuner-xc2028
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 8b2796207029a2022fd1aebcbf381467
+SHA256sum: 27e12b9e9f5606df19916ccfbf1d5486b76bd336bf4a2eda62a98be60952f397
+Size: 704
+Filename: enigma2-plugin-drivers-dvb-usb-dib0700_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-dib0700.bb
+Description: USB DVB driver for dib0700 chipset
+OE: enigma2-plugin-drivers-dvb-usb-dib0700
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-dtt200u
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-dtt200u-01, firmware-dvb-usb-wt220u-02, firmware-dvb-usb-wt220u-fc03, firmware-dvb-usb-wt220u-miglia-01, firmware-dvb-usb-wt220u-zl0353-01, kernel-module-dvb-usb-dtt200u
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 897bee4ed8ab9ced441c8af148b2c19e
+SHA256sum: 31867cabe8f09e1b2cefea94f0a7f62dea0f2ec144742777e01423aa9b51244d
+Size: 592
+Filename: enigma2-plugin-drivers-dvb-usb-dtt200u_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-dtt200u.bb
+Description: USB DVB driver for dtt200u chipsets
+OE: enigma2-plugin-drivers-dvb-usb-dtt200u
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-dw2102
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-ds3000, firmware-dvb-fe-ds3xxx, firmware-dvb-usb-s660, kernel-module-dvb-usb-dw2102, kernel-module-stb6100, kernel-module-stv090x
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: e95608933f4baca4fb6f51326bacf84f
+SHA256sum: 0a7a6b081361a3a572c190d715d0c6bc46206d2632cbb2ec62e6c1a81d8df348
+Size: 600
+Filename: enigma2-plugin-drivers-dvb-usb-dw2102_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-dw2102.bb
+Description: USB DVB driver for DW210x/DW310x chipset
+OE: enigma2-plugin-drivers-dvb-usb-dw2102
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-em28xx
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-tda10071, kernel-module-cxd2820r, kernel-module-em28xx-dvb, kernel-module-tda10071
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 2e2e01ae49affa93459e305a81dab6b0
+SHA256sum: b24bcb4310ca90a232c4371731785cdc21834f1a6bf009b421e793e56e04f637
+Size: 588
+Filename: enigma2-plugin-drivers-dvb-usb-em28xx_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-em28xx.bb
+Description: USB DVB driver for EM28xx chipset
+OE: enigma2-plugin-drivers-dvb-usb-em28xx
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-it913x
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9035-01, firmware-dvb-usb-af9035-02, firmware-dvb-usb-it913x, kernel-module-af9033, kernel-module-dvb-usb-af9035, kernel-module-dvb-usb-it913x, kernel-module-it913x, kernel-module-it913x-fe
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: e5a3b036b17c8a92690ce7ffb9e912c5
+SHA256sum: 2d8fa9dbec8165aee3c889f91fd1f3886a231c2358a0af60f8ab6f5647cb6fb5
+Size: 592
+Filename: enigma2-plugin-drivers-dvb-usb-it913x_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-it913x.bb
+Description: USB DVB driver for it913x chipsets
+OE: enigma2-plugin-drivers-dvb-usb-it913x
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-mn8847x
+Version: 1.0-r0
+Recommends: firmware-mn8847x, kernel-module-mn88472, kernel-module-mn88473
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 69b84ecb624ee75714ddad7df02b80a7
+SHA256sum: 545e8c2c785a829f882b50c636c158e0147d95fc5fdcdede6335c87de1d23719
+Size: 576
+Filename: enigma2-plugin-drivers-dvb-usb-mn8847x_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-mn8847x.bb
+Description: USB DVB driver for Panasonic mn88472/3 chipsets
+OE: enigma2-plugin-drivers-dvb-usb-mn8847x
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-opticombo
+Version: 2.0-r0
+Recommends: firmware-dvb-fe-si2168, kernel-module-dvb-usb-dvbsky, kernel-module-si2157, kernel-module-si2168
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: f5c18ee62b7f882219233c1169663eb4
+SHA256sum: ae6e22499a708de5c8ae8800b63a945ba3688e641c8feafba8e63e24091bc207
+Size: 586
+Filename: enigma2-plugin-drivers-dvb-usb-opticombo_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-opticombo.bb
+Description: OPTI-Combo DVB-T2/C USB Stick
+OE: enigma2-plugin-drivers-dvb-usb-opticombo
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-pctv452e
+Version: 1.0-r0
+Recommends: kernel-module-dvb-usb-pctv452e
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 37cea1e71d7e450161f8ed177f960737
+SHA256sum: 933b532a90fdb5cef90b198f8e8bf9ae6373b9752e773ead73d425ecb990edcc
+Size: 548
+Filename: enigma2-plugin-drivers-dvb-usb-pctv452e_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-pctv452e.bb
+Description: USB DVB driver for pctv452e chipsets
+OE: enigma2-plugin-drivers-dvb-usb-pctv452e
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-rtl2832
+Version: 1.0-r0
+Recommends: firmware-dvb-usb-af9015, firmware-dvb-usb-af9035-01, firmware-dvb-usb-af9035-02, kernel-module-dvb-usb-rtl2832, kernel-module-dvb-usb-rtl28xxu, kernel-module-e4000, kernel-module-fc0012, kernel-module-fc0013, kernel-module-mt2266, kernel-module-r820t, kernel-module-rtl2832
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 9f12577bcad7e9f53e5d9512abf81e40
+SHA256sum: 6ac03011a8b9fb36f758eb332904e4a19414c7fe33c342ed0fb5e428b4881837
+Size: 622
+Filename: enigma2-plugin-drivers-dvb-usb-rtl2832_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-rtl2832.bb
+Description: USB DVB driver for Realtek RTL2832 chipset
+OE: enigma2-plugin-drivers-dvb-usb-rtl2832
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5520
+Version: 1.0-r1
+Recommends: firmware-avl6882, firmware-dvb-usb-tbs5520, kernel-module-avl6882, kernel-module-dvb-usb-tbs5520, kernel-module-r848
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: b7a0241456051de729159de6523d2ea6
+SHA256sum: cb601b6b41c1a0d6bfee81f251985cd82310b54d3902593b9504d2cac3c09845
+Size: 628
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5520_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5520.bb
+Description: Legacy USB DVB driver package for the TBS5520 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5520
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5520se
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5520se
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: b7f6b0d565c64b44c2fa2cd8ee24dc5d
+SHA256sum: c07a66bbe3a1ea4065cb765f6005af15f81351b796522a03d2cce1a816ea2e6d
+Size: 558
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5520se_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5520se.bb
+Description: USB DVB driver package for the TBS5520SE tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5520se
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5530
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5530
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 5b921cac9dd74d52cf29173d468df8ab
+SHA256sum: e0f8b94dcc131d83bc525e8517370093db7edb5d61d9fa7f280905b35119f41c
+Size: 554
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5530_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5530.bb
+Description: USB DVB driver package for the TBS5530 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5530
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5580
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5580
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: be325129f2468ed14f01a1f95196bddb
+SHA256sum: 5405d5f03a20f534a1eb0d62b602a23f5d23e267d9631acff15a47311b233c25
+Size: 554
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5580_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5580.bb
+Description: USB DVB driver package for the TBS5580 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5580
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5590-v2
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5590-v2
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: c0b855a7ee9ba941be08d709bd42b227
+SHA256sum: 23d4a9e2537595b30466247c6a958da25d52a8b504dcf89951dfc8d808d25c67
+Size: 562
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5590-v2_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5590-v2.bb
+Description: USB DVB driver package for the TBS5590 V2 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5590-v2
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5881
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5881
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 09e35692d9e58358a5bddc652764519a
+SHA256sum: d30ede0bebc5e63ac2b6d1ede6b538a7f8aa01dacc3f4b17a806f10275b8fdf3
+Size: 554
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5881_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5881.bb
+Description: USB DVB driver package for the TBS5881 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5881
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5925
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5925
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 199ff08d5f19b0aa404d87bd8f944bf7
+SHA256sum: df5c3e58d9cd6b090265fe78d2d486e2cd641c3b0a6ceb8012937061f599724d
+Size: 554
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5925_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5925.bb
+Description: USB DVB driver package for the TBS5925 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5925
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5927
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5927
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 805428b6256b79218ab7ded4e797b1c9
+SHA256sum: d458a0def39b7321ab403890217cd7cc4baaad3a9336db8cfdffadcf6ad47329
+Size: 554
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5927_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5927.bb
+Description: USB DVB driver package for the TBS5927 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5927
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5927se
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5927se
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: d911e7e09319ba4ef51f026c0ace000c
+SHA256sum: 2ed57ce63eace1d8a25ccc70a2a4d7f03d1a41e799b88e88348573f7e84216ac
+Size: 558
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5927se_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5927se.bb
+Description: USB DVB driver package for the TBS5927SE tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5927se
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5930-lite
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5930-lite
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 07acf2220531cb05bcf20865f94e00ed
+SHA256sum: 9f06f49ddb30d38e093678d053c32211b9542906cfb6112fb1ca15b98b0f85b7
+Size: 564
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5930-lite_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5930-lite.bb
+Description: USB DVB driver package for the TBS5930 Lite tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5930-lite
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5980
+Version: 2.0-r0
+Recommends: tbs-usb-bridge-5980
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 7d5ac36c88d5338324190af593be64e2
+SHA256sum: 560a7c45acb457b9cf992f3e851c8043c0d4fed5336cb856de136c91b2763d69
+Size: 554
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5980_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5980.bb
+Description: USB DVB driver package for the TBS5980 tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5980
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-dvb-usb-tbs5990
+Version: 2.0-r0
+Recommends: tbs-cx231xx-stack
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 2a66feeae75f069c7a1e0fd5aea9f555
+SHA256sum: 633196c28e1a98d22b776063e8690f032e4ab5426d3846b18b1397f4f3f0be07
+Size: 564
+Filename: enigma2-plugin-drivers-dvb-usb-tbs5990_2.0-r0_all.ipk
+Source: enigma2-plugin-drivers-dvb-usb-tbs5990.bb
+Description: USB DVB driver package for the TBS5990 dual tuner
+OE: enigma2-plugin-drivers-dvb-usb-tbs5990
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-extrahw-bluetooth
+Version: 1.0-r0
+Recommends: kernel-module-bluetooth, kernel-module-btbcm, kernel-module-btintel, kernel-module-btrtl, kernel-module-btusb, kernel-module-hidp
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: a04eb0e32420a218a3eb78d329bd49bd
+SHA256sum: c6a22414ab99c584003eb548102d0ff1f731ee16acfdb166441705eba7559876
+Size: 566
+Filename: enigma2-plugin-drivers-extrahw-bluetooth_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-extrahw-bluetooth.bb
+Description: Collection of bluetooth drivers
+OE: enigma2-plugin-drivers-extrahw-bluetooth
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-extrahw-cardreader
+Version: 1.0-r0
+Recommends: kernel-module-belkin-sa, kernel-module-ch341, kernel-module-cp210x, kernel-module-ftdi-sio, kernel-module-iuu-phoenix, kernel-module-keyspan, kernel-module-pl2303, kernel-module-usbserial, pcsc-lite, pcsc-tools
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 11f8b67fd7424fec6b7e03a324199891
+SHA256sum: a14a5ade2e6a47c66ccd5a14f3ac452a8151f7c0d49ae8565910df613fa1c8d4
+Size: 612
+Filename: enigma2-plugin-drivers-extrahw-cardreader_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-extrahw-cardreader.bb
+Description: Collection of card reader drivers
+OE: enigma2-plugin-drivers-extrahw-cardreader
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-extrahw-keyboard
+Version: 1.0-r0
+Recommends: kernel-module-hid, kernel-module-hid-a4tech, kernel-module-hid-belkin, kernel-module-hid-ezkey, kernel-module-hid-generic, kernel-module-hid-logitech, kernel-module-hid-microsoft, kernel-module-usbhid
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: bb160db3af14c7a72eeb04cc6eb98749
+SHA256sum: 819632af6c380014db5a4c2ce1d033bb346c002e49c1bb71c10e9ef8c14f9741
+Size: 594
+Filename: enigma2-plugin-drivers-extrahw-keyboard_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-extrahw-keyboard.bb
+Description: Collection of keyboard drivers
+OE: enigma2-plugin-drivers-extrahw-keyboard
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-asix
+Version: 1.0-r0
+Recommends: kernel-module-asix, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 38c7dc21b343b4995f3eb6f256e20a9f
+SHA256sum: e425a0db7300b1b86416092454598e29203118ab40d7895b680862a922cd59b8
+Size: 570
+Filename: enigma2-plugin-drivers-network-usb-asix_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-asix.bb
+Description: ASIX AX8817X based USB 2.0 Ethernet Devices
+OE: enigma2-plugin-drivers-network-usb-asix
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-ath9k-htc
+Version: 1.0-r0
+Recommends: firmware-htc7010, firmware-htc9271, kernel-module-ath9k-htc
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: f2154e1eb6b4e584248937e7ccbbba71
+SHA256sum: 4418a7a1aff3e108d49c06ca4b96d97c22315486d24bf7d0979cb72b84277f51
+Size: 588
+Filename: enigma2-plugin-drivers-network-usb-ath9k-htc_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-ath9k-htc.bb
+Description: WiFi devices for for Atheros AR9001 and AR9002 devices.
+OE: enigma2-plugin-drivers-network-usb-ath9k-htc
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-carl9170
+Version: 1.0-r0
+Recommends: firmware-carl9170, kernel-module-carl9170
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: d5df45c0966a2f877ddbdddb0b09ffe9
+SHA256sum: 3b0608bc1a25562c7d44c4cfc2c7aeb07f53abb37fbd118a6f33deb3a0bb215d
+Size: 570
+Filename: enigma2-plugin-drivers-network-usb-carl9170_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-carl9170.bb
+Description: WiFi devices for Atheros AR9170 devices.
+OE: enigma2-plugin-drivers-network-usb-carl9170
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-lan78xx
+Version: 1.0-r0
+Recommends: kernel-module-lan78xx, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 354254d82344fd95320fd57398763d01
+SHA256sum: fec56ce1fcb18464e23d4249184b45be2ca4d849da20b0a3d74390b6b4b94019
+Size: 584
+Filename: enigma2-plugin-drivers-network-usb-lan78xx_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-lan78xx.bb
+Description: Microchip LAN78XX based USB 2/3 10/100/1000 Ethernet adapters
+OE: enigma2-plugin-drivers-network-usb-lan78xx
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-r8188eu
+Version: 1.0-r0
+Recommends: firmware-rtl8188eu, kernel-module-r8188eu
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 3400981a3c7a74562436c6cbf087ce29
+SHA256sum: c0aafe64bfc19ab230e6f4ade41eb82805d060f17b6bc8299a953f00f9eb2d67
+Size: 602
+Filename: enigma2-plugin-drivers-network-usb-r8188eu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-r8188eu.bb
+Description: Single-Chip IEEE 802.11b/g/n 2T2R WLAN Controller with USB 2.0 Interface
+OE: enigma2-plugin-drivers-network-usb-r8188eu
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rt2500
+Version: 1.0-r0
+Recommends: kernel-module-rt2500usb
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: de44a65fa16843c5aea9a1cfd71aa3b3
+SHA256sum: 4b2c499c379732f43794a35eff80f2c7f6901eaf7068fab511a0a454e8275dd0
+Size: 564
+Filename: enigma2-plugin-drivers-network-usb-rt2500_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rt2500.bb
+Description: WiFi devices for Ralink RT2500USB/RT2571 devices.
+OE: enigma2-plugin-drivers-network-usb-rt2500
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rt2800
+Version: 1.0-r0
+Recommends: firmware-rt2870, kernel-module-rt2800usb
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: ebe1e3c78c00315fff642c141bc0a471
+SHA256sum: 0dc2a3a7225608652caecb8b0565df282f805498e993ff2361f9eeb36b980f87
+Size: 582
+Filename: enigma2-plugin-drivers-network-usb-rt2800_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rt2800.bb
+Description: WiFi devices based on Ralink 802.11n USB chipsets.
+OE: enigma2-plugin-drivers-network-usb-rt2800
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rt8723bs
+Version: 1.0-r2
+Recommends: rt8723bs
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: ebf33a301c2f3ed4fca9bccb815078ea
+SHA256sum: d2330c8f45e31fea1e62ad9a5ede0481ec4df3eb271784c9fc59ca0b0ae28500
+Size: 548
+Filename: enigma2-plugin-drivers-network-usb-rt8723bs_1.0-r2_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rt8723bs.bb
+Description: WiFi devices for Realtek 8723bs chipsets.
+OE: enigma2-plugin-drivers-network-usb-rt8723bs
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8152
+Version: 1.0-r0
+Recommends: kernel-module-r8152, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: a92dcbae6dfd229f7414339ae3b31356
+SHA256sum: 41256662356029a8d8fe7c2d248d1a7d53018a6baba05971920dd9375f9d449e
+Size: 586
+Filename: enigma2-plugin-drivers-network-usb-rtl8152_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8152.bb
+Description: Realtek RTL8152/RTL8153 USB 3.0/2.0 Gigabit Ethernet Network Adapter
+OE: enigma2-plugin-drivers-network-usb-rtl8152
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8156
+Version: 1.0-r0
+Recommends: kernel-module-r8156, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 1124f9d87fa643a356a3de611e8649d9
+SHA256sum: 140b39970fa94bb2d98141f0b7f2d6662d529d8c5be3595150ca057ee1280da3
+Size: 598
+Filename: enigma2-plugin-drivers-network-usb-rtl8156_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8156.bb
+Description: Realtek RTL8152/RTL8153/RTL8156 USB 3.0 10/100/1GB/2.5GB Ethernet Network Adapter
+OE: enigma2-plugin-drivers-network-usb-rtl8156
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8187
+Version: 1.0-r0
+Recommends: kernel-module-rtl8187
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 79fea074a7238f8e13ed048711d3c3fb
+SHA256sum: 45ba4627cc3460e64bf773c1359dc120660a98118ac30af3085481a29b45086d
+Size: 562
+Filename: enigma2-plugin-drivers-network-usb-rtl8187_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8187.bb
+Description: WiFi devices for Realtek 802.11a/bg chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8187
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8188fu
+Version: 1.0-r1
+Recommends: firmware-rt8188fu, rt8188fu
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 04c00324a6db3bbe847e11769f0e7706
+SHA256sum: 123dd522553481a6d90d8c62775eafaae2237c94b5829d10ac638b21b8accc9b
+Size: 564
+Filename: enigma2-plugin-drivers-network-usb-rtl8188fu_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8188fu.bb
+Description: WiFi devices for Realtek 8188fu chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8188fu
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8192ce
+Version: 1.0-r2
+Recommends: firmware-rtl8192cu, firmware-rtl8192cufw, firmware-rtl8712u, kernel-module-rtl8192ce
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 8e974d94bba4ec7a7b24168c153a49cd
+SHA256sum: 50ffeb28d2e36f9f1fb0c4a256d4b1987b6b4a039b2b2188f337ca64748e5e21
+Size: 608
+Filename: enigma2-plugin-drivers-network-usb-rtl8192ce_1.0-r2_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8192ce.bb
+Description: Single-Chip IEEE 802.11b/g/n 2T2R WLAN Controller with PCIe Interface
+OE: enigma2-plugin-drivers-network-usb-rtl8192ce
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8192fu
+Version: 1.0-r0
+Recommends: rtl8192fu
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 66eeb1be3f7126803448ca3ab56f46fd
+SHA256sum: 5deec629a6235a200df98c55f2a39c551fed82e07183514b4206600d3aa5007a
+Size: 554
+Filename: enigma2-plugin-drivers-network-usb-rtl8192fu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8192fu.bb
+Description: WiFi devices for Realtek 8192FU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8192fu
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8812au
+Version: 1.0-r1
+Recommends: rtl8821au, rtl88xxau
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 0d2c7a367aac8cf6708b2e3ed400c749
+SHA256sum: 1ee4e40719bd4ce07f68c2385328d896ba05d4728665f65d3f1156d0c81ab161
+Size: 568
+Filename: enigma2-plugin-drivers-network-usb-rtl8812au_1.0-r1_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8812au.bb
+Description: WiFi devices for Realtek 8812AU/8821AU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8812au
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8814au
+Version: 1.0-r0
+Recommends: rt8814au
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 4e8ef5d001fce7bc13dec5d993dac485
+SHA256sum: 0abad2630cc63fca649b98ed9413bf32217696591ae256b66d1384c23e42b15c
+Size: 552
+Filename: enigma2-plugin-drivers-network-usb-rtl8814au_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8814au.bb
+Description: WiFi devices for Realtek 8814AU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8814au
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8821au
+Version: 1.0-r0
+Recommends: rtl8821au
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 9321f8c9e269dc473d7c38fda0c432dc
+SHA256sum: 28c3e1095e3c51b2a4dcfaf4ca473964f22196c381313ced357ef48d2cda09bd
+Size: 562
+Filename: enigma2-plugin-drivers-network-usb-rtl8821au_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8821au.bb
+Description: WiFi devices for Realtek 8811AU and 8821AU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8821au
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8822bu
+Version: 1.0-r2
+Recommends: firmware-rtl8192eu, rtl88x2bu
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: d46755c8ea1eca825b93c7da93dc1e92
+SHA256sum: dee00bd6a2263da16094a40c72e3cc8030c6e4e6a905401985d08ed76d2800cc
+Size: 570
+Filename: enigma2-plugin-drivers-network-usb-rtl8822bu_1.0-r2_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8822bu.bb
+Description: WiFi devices for Realtek 88x2BU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8822bu
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8852bu
+Version: 1.0-r0
+Recommends: rtl8852bu
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 3fe24d0204d9bb172c72f1ef79883099
+SHA256sum: c2ba8f6b07dff7168b7cc411a30c29fd99f02832bf6075ae364f318697f809d5
+Size: 560
+Filename: enigma2-plugin-drivers-network-usb-rtl8852bu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8852bu.bb
+Description: WiFi devices for Realtek 8832BU/8852BU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8852bu
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-rtl8852cu
+Version: 1.0-r0
+Recommends: rtl8852cu
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 5038090db065cda732914b9d9811be0b
+SHA256sum: 57d7002bc734490ce02add031e9189232a891f77a1c2198f6e28fa80a3c7c706
+Size: 552
+Filename: enigma2-plugin-drivers-network-usb-rtl8852cu_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-rtl8852cu.bb
+Description: WiFi devices for Realtek 8852CU chipsets.
+OE: enigma2-plugin-drivers-network-usb-rtl8852cu
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-smsc75xx
+Version: 1.0-r0
+Recommends: kernel-module-smsc75xx, kernel-module-usbnet
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 590bd2bf1d7bd3fea39af617a354300d
+SHA256sum: 7c5a05b2475d2081c0788866cdacb85ad1fa5f5583e2e7b6fe645d97afec45a0
+Size: 576
+Filename: enigma2-plugin-drivers-network-usb-smsc75xx_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-smsc75xx.bb
+Description: SMSC75XX USB 2.0 Gigabit Ethernet Devices
+OE: enigma2-plugin-drivers-network-usb-smsc75xx
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-network-usb-zd1211rw
+Version: 1.0-r0
+Recommends: firmware-zd1211, kernel-module-zd1211rw
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 4a85768da3c7128ea2d33bd23d1aec3c
+SHA256sum: a22f3ef84394c31c3672b652ece9a49adde4704c2c4575576ca65e9bbfabfa0d
+Size: 582
+Filename: enigma2-plugin-drivers-network-usb-zd1211rw_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-network-usb-zd1211rw.bb
+Description: Driver for ZyDAS ZD1211, ZyDAS ZD1211B, Atheros AR5007UG
+OE: enigma2-plugin-drivers-network-usb-zd1211rw
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-drivers-s2-dvb-usb-s960
+Version: 1.0-r0
+Recommends: firmware-dvb-fe-ds3000, firmware-dvb-fe-ds3xxx, kernel-module-dvb-usb-dvbsky, kernel-module-ts2020
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: c535a1fa160701c00e615919a7da31c1
+SHA256sum: 7211602a962f923e5151b414991c107917b6f6417812a73d1315d66a6d193e33
+Size: 590
+Filename: enigma2-plugin-drivers-s2-dvb-usb-s960_1.0-r0_all.ipk
+Source: enigma2-plugin-drivers-s2-dvb-usb-s960.bb
+Description: OPTI-Combo DVB-T2/C USB Stick
+OE: enigma2-plugin-drivers-s2-dvb-usb-s960
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-bouquetcleanup
+Version: 1.0+git6+7fa71da0+7fa71da598-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: 43e034773acb29cd0f95311fabe3a362
+SHA256sum: 62b2ea48fb843236c78620049e2af85897190dd132d29a3fb2d0177cee29c96c
+Size: 11088
+Filename: enigma2-plugin-extensions-bouquetcleanup_1.0+git6+7fa71da0+7fa71da598-r0_all.ipk
+Source: enigma2-plugin-extensions-bouquetcleanup.bb
+Description: enigma2-plugin-extensions-bouquetcleanup version 1.0+git-r0
+OE: enigma2-plugin-extensions-bouquetcleanup
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-bouquetmakerxtream
+Version: 1.83-20261211-git235+5d67c390+5d67c39e3b-r6
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 44e843eaa526633297f78f0dac1927c9
+SHA256sum: 7fdc262baa6a0c33cbbd221e7de2ebf81a407d25fdee05f34d13271819a7734a
+Size: 4230072
+Filename: enigma2-plugin-extensions-bouquetmakerxtream_1.83-20261211-git235+5d67c390+5d67c39e3b-r6_all.ipk
+Source: enigma2-plugin-extensions-bouquetmakerxtream.bb
+Description: IPTV bouquet maker
+OE: enigma2-plugin-extensions-bouquetmakerxtream
+HomePage: https://github.com/kiddac/Bouquet_Maker_Xtream
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-e2embyclient
+Version: 1.0+git175+042582e0+042582e186-r0
+Depends: python3-core, python3-pillow, python3-requests, python3-yt-dlp
+Section: base
+Architecture: all
+Maintainer: DimitarCC
+MD5Sum: fac50ae8638c3392396e6a0bf1ff120a
+SHA256sum: 02b3a1ff647ec735d14b0708c3cbd074ce6550939a720a599a543b35a5a2ab6f
+Size: 342546
+Filename: enigma2-plugin-extensions-e2embyclient_1.0+git175+042582e0+042582e186-r0_all.ipk
+Source: enigma2-plugin-extensions-e2embyclient.bb
+Description: enigma2-plugin-extensions-e2embyclient version 1.0+git-r0
+OE: enigma2-plugin-extensions-e2embyclient
+HomePage: https://github.com/DimitarCC/e2-emby-client
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-extensions-e2piconizer
+Version: 1.29-20260720-git65+bcbdb6e0+bcbdb6ede5-r0
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 57791329f2c407b2afbcfdb294f3503b
+SHA256sum: 9087eca28b7ed6df3546f5eface85ba3b0d9c20a801482197ee129cda8df0f8b
+Size: 1976780
+Filename: enigma2-plugin-extensions-e2piconizer_1.29-20260720-git65+bcbdb6e0+bcbdb6ede5-r0_all.ipk
+Source: enigma2-plugin-extensions-e2piconizer.bb
+Description: enigma2-plugin-extensions-e2piconizer version git-r0
+OE: enigma2-plugin-extensions-e2piconizer
+HomePage: https://github.com/kiddac/E2_Piconizer
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-enigmawelt
+Version: 1.5.0-git121+9f073310+9f0733197f-r0
+Section: base
+Architecture: all
+Maintainer: enigmawelt jbleyel CommanderData2338
+MD5Sum: f8439cf65477201a19136fdd8f072b0f
+SHA256sum: d5a4744a856780b65c98e808957c02a8891e9ede8f5a8612f2ee827f71d87aa9
+Size: 349032
+Filename: enigma2-plugin-extensions-enigmawelt_1.5.0-git121+9f073310+9f0733197f-r0_all.ipk
+Source: enigma2-plugin-extensions-enigmawelt.bb
+Description: The biggest DreamOS/Enigma2 Video Blog
+OE: enigma2-plugin-extensions-enigmawelt
+HomePage: https://enigmawelt.de
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-estalker
+Version: 1.55-20261024-git72+f5bc2040+f5bc204b9e-r0
+Depends: enigma2-plugin-systemplugins-serviceapp, gstplayer, gstplayer2, python3-multiprocessing, python3-pillow, python3-requests
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 6c6b9be6d51a72929d25f24ab1a3d71b
+SHA256sum: 64ba29ed329ff922e3e0873225869fc7351c9853ca8388d666198e53f7d1dd38
+Size: 3401720
+Filename: enigma2-plugin-extensions-estalker_1.55-20261024-git72+f5bc2040+f5bc204b9e-r0_all.ipk
+Source: enigma2-plugin-extensions-estalker.bb
+Description: IPTV Ministra stalker player by KiddaC
+OE: enigma2-plugin-extensions-estalker
+HomePage: https://www.linuxsat-support.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-jediepgxtream
+Version: 2.15-20251011-git25+7cf0d7d0+7cf0d7db6c-r3
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 1648d6432e06327a8fdd5af22d27bc18
+SHA256sum: 4a3f753e9c845548a12bc1863eee8cc432328160e65658581f2bbc3678be8775
+Size: 271398
+Filename: enigma2-plugin-extensions-jediepgxtream_2.15-20251011-git25+7cf0d7d0+7cf0d7db6c-r3_all.ipk
+Source: enigma2-plugin-extensions-jediepgxtream.bb
+Description: enigma2-plugin-extensions-jediepgxtream version git-r3
+OE: enigma2-plugin-extensions-jediepgxtream
+HomePage: https://github.com/kiddac/Jedi-EPG-XStream
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-lamedbmerger
+Version: 1.0+git7+16be3870+16be387903-r0
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: 536af1cce1d5dca765380964d15fbb31
+SHA256sum: 9631689f6e2a67b6dbd3c9de93727218a43c9b8a604e4f001ba13bfdee08e697
+Size: 14720
+Filename: enigma2-plugin-extensions-lamedbmerger_1.0+git7+16be3870+16be387903-r0_all.ipk
+Source: enigma2-plugin-extensions-lamedbmerger.bb
+Description: enigma2-plugin-extensions-lamedbmerger version 1.0+git-r0
+OE: enigma2-plugin-extensions-lamedbmerger
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-serienrecorder
+Version: 4.8.0-git611+1067f660+1067f66c25-r0
+Depends: python3-email, python3-json, python3-sqlite3, python3-xmlrpc
+Section: extra
+Architecture: all
+Maintainer: einfall & w22754 & egn & MacDisein
+MD5Sum: 49fa0900ea78ecb396b4d3428804b6f8
+SHA256sum: 6d92ffe53ce12de5386ce08d12e58ccbb0f5cca3921b319063c81747d9d9166b
+Size: 843798
+Filename: enigma2-plugin-extensions-serienrecorder_4.8.0-git611+1067f660+1067f66c25-r0_all.ipk
+Source: enigma2-plugin-extensions-serienrecorder.bb
+Description: Erstellt automatisiert Timer fuer deine Lieblings-Serien - nie mehr eine Folge verpassen!
+OE: enigma2-plugin-extensions-serienrecorder
+HomePage: http://www.serienserver.de
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-xstreamity
+Version: 5.76-20261208-git650+987bfec0+987bfecf19-r1
+Depends: python3-multiprocessing, python3-pillow, python3-requests
+Section: base
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 89b47ea8134b758ab506077143410b14
+SHA256sum: e66b1debf4bf112bc5dd713342ca4f7b70f54c300bab0fed80a368fafc61bd6b
+Size: 8850864
+Filename: enigma2-plugin-extensions-xstreamity_5.76-20261208-git650+987bfec0+987bfecf19-r1_all.ipk
+Source: enigma2-plugin-extensions-xstreamity.bb
+Description: IPTV Xtream Codes playlists player by KiddaC
+OE: enigma2-plugin-extensions-xstreamity
+HomePage: https://www.linuxsat-support.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-picons-tv-australia
+Version: 3.0+git500+cee51200+cee512043a-r1
+Section: base
+Architecture: all
+Maintainer: Beyonwiz
+MD5Sum: c9420c12ab620e90e043dd61951d3488
+SHA256sum: 5f84217937f0609107bbbaa255a82d8934672d3b777b426e61f305fe5fc58766
+Size: 507394
+Filename: enigma2-plugin-picons-tv-australia_3.0+git500+cee51200+cee512043a-r1_all.ipk
+Source: enigma2-plugin-picons-tv-australia.bb
+Description: Australia Picons
+OE: enigma2-plugin-picons-tv-australia
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: required
+
+Package: enigma2-plugin-settings-defaultsat
+Version: 8.0.1+git138+58c4ef10+58c4ef19ed-r0
+Section: base
+Architecture: all
+Maintainer: openATV Team
+MD5Sum: add111d7171162854c6a0a8b622b0e9a
+SHA256sum: d28cb1527f4f77feaa30fa45dc3968c60dd2bed2d38c7d8aaa68a88eafba095f
+Size: 47514
+Filename: enigma2-plugin-settings-defaultsat_8.0.1+git138+58c4ef10+58c4ef19ed-r0_all.ipk
+Source: enigma2-plugin-settings-defaultsat.bb
+Description: openATV default SAT Settings Archiv
+OE: enigma2-plugin-settings-defaultsat
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skincomponents-skinparts-metrixhd-hd75hdpack
+Version: 0.0+git49+672fb190+672fb19a8e-r1
+Section: base
+Architecture: all
+Maintainer: www.opena.tv Fischreiher
+MD5Sum: b0e30f94fc27df9f858f385739008ce3
+SHA256sum: 342bb411760db17a8ca9b74ad1d239aeedf46ebfb2a5e9271c1e07551216590f
+Size: 1412540
+Filename: enigma2-plugin-skincomponents-skinparts-metrixhd-hd75hdpack_0.0+git49+672fb190+672fb19a8e-r1_all.ipk
+Source: openatv-skinparts.bb
+Description: Enigma2 Skinpart: skinparts-metrixhd-hd75hdpack
+OE: openatv-skinparts
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skincomponents-skinparts-universal-fischreiherinfobars
+Version: 0.0+git49+672fb190+672fb19a8e-r1
+Section: base
+Architecture: all
+Maintainer: www.opena.tv Fischreiher
+MD5Sum: 73485d9a26cbdd6f0da556ca046bc85e
+SHA256sum: 6a5d43287399db7703a1986456fb21fe0c6045e5459f69ebb6e568933887614c
+Size: 859540
+Filename: enigma2-plugin-skincomponents-skinparts-universal-fischreiherinfobars_0.0+git49+672fb190+672fb19a8e-r1_all.ipk
+Source: openatv-skinparts.bb
+Description: Enigma2 Skinpart: skinparts-universal-fischreiherinfobars
+OE: openatv-skinparts
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-plex-experience
+Version: 8.0.1+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: c9ea327e2a6ca2be5c2e6b6fdb705618
+SHA256sum: 10222c0286d28ed3f72bb240ae7dcbbdd6519962ee32f0cf8f6330a77da2b32b
+Size: 10470002
+Filename: enigma2-plugin-skinpacks-dreamplex-plex-experience_8.0.1+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-blue
+Version: 8.0.1+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 2efe81d0189aa4fda3c25c4e26587bee
+SHA256sum: 1bbb7026866d6f43748c88217ac79c5672b90ee15e0e51b16781c5be7f4780ee
+Size: 456554
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-blue_8.0.1+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-green
+Version: 8.0.1+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 8887c38059a932cad5283c0078956981
+SHA256sum: f4242e1a95fb4ce22ce81fe389066793ee7dfc4209f9571b113104b746a16305
+Size: 456560
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-green_8.0.1+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-purple
+Version: 8.0.1+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: 88d40635eaddf37bab854efd9599da70
+SHA256sum: 73ff5e99f39d453f14a95be70355168efcbd08639fdb353ccc3ae1ae443267e6
+Size: 456942
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-purple_8.0.1+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skinpacks-dreamplex-youplex-red
+Version: 8.0.1+git20+90c01a10+90c01a1ef7-r1
+Section: base
+Architecture: all
+Maintainer: rossi2000 and stein17
+MD5Sum: a38df96be8291d7e8a12093a38710d07
+SHA256sum: 82377c4f7d2dc91de15dea09fbd9ef88c6e6a68e67b8d9971f1f5c898e4a4b94
+Size: 455850
+Filename: enigma2-plugin-skinpacks-dreamplex-youplex-red_8.0.1+git20+90c01a10+90c01a1ef7-r1_all.ipk
+Source: enigma2-plugin-skinpacks-dreamplex.bb
+Description: Dreamplex skinpacks
+OE: enigma2-plugin-skinpacks-dreamplex
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-army-moodblue-hd
+Version: 1.0+git32+8716a820+8716a829af-r0
+Section: base
+Architecture: all
+Maintainer: Taykun345/OldSkulRide from OpenPLi/ViX forums
+MD5Sum: f79ac0806c53bac06bf6e3661d928908
+SHA256sum: 5229a5fc0c8804814e43f7d15254aab95f485cc778400e7642582450f65f87e7
+Size: 1970788
+Filename: enigma2-plugin-skins-army-moodblue-hd_1.0+git32+8716a820+8716a829af-r0_all.ipk
+Source: enigma2-plugin-skins-army-moodblue-hd.bb
+Description: Modification is based on open-source skin from Army. It is adapted to work on OpenPLi, OpenViX, OpenATV images.
+OE: enigma2-plugin-skins-army-moodblue-hd
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-bundesligafhd
+Version: 1.4+git1517+a40c8cc0+a40c8cca00-r0
+Depends: enigma2-plugin-extensions-oaweather
+Section: skins
+Architecture: all
+Maintainer: stein17
+MD5Sum: bb61b801e4aed13c804193d748a6cd01
+SHA256sum: a201836257ccb93bc0cef4b0680caba6d95c499f1d8680280af0b3315a21dd38
+Size: 4688940
+Filename: enigma2-plugin-skins-bundesligafhd_1.4+git1517+a40c8cc0+a40c8cca00-r0_all.ipk
+Source: enigma2-plugin-skins-bundesligafhd.bb
+Description: BundesligaFHD skin for openATV images
+OE: enigma2-plugin-skins-bundesligafhd
+HomePage: https://github.com/stein17/Skins-for-openATV
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-bundesligawqhd
+Version: 1.4+git1517+a40c8cc0+a40c8cca00-r0
+Depends: enigma2-plugin-extensions-oaweather
+Section: skins
+Architecture: all
+Maintainer: stein17
+MD5Sum: ffe142de84e12e75d27fadaff3569761
+SHA256sum: 7cdf9ae27d0f5e73d100e34dca2b5cb3a23beb5826ff554ced3d0baafab67a31
+Size: 10551640
+Filename: enigma2-plugin-skins-bundesligawqhd_1.4+git1517+a40c8cc0+a40c8cca00-r0_all.ipk
+Source: enigma2-plugin-skins-bundesligawqhd.bb
+Description: BundesligaWQHD skin for openATV images
+OE: enigma2-plugin-skins-bundesligawqhd
+HomePage: https://github.com/stein17/Skins-for-openATV
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-glamouraurafhd-atv
+Version: 14.x+git677+cb61c410+cb61c4181f-r0
+Recommends: enigma2-plugin-extensions-bitrate, enigma2-plugin-extensions-weathermsn
+Section: base
+Architecture: all
+Maintainer: MCelliotG
+MD5Sum: b92bd7b8b417b3909907db1f58488655
+SHA256sum: 684cc1ac0d8acaf4b81b377c8378c2df977a01c77faeff56cd2aacb809c2237c
+Size: 14492378
+Filename: enigma2-plugin-skins-glamouraurafhd-atv_14.x+git677+cb61c410+cb61c4181f-r0_all.ipk
+Source: enigma2-plugin-skins-glamouraurafhd-atv.bb
+Description: Glamour Aura FHD ATV skin for new generation STBs with OpenATV/OE-A based images
+OE: enigma2-plugin-skins-glamouraurafhd-atv
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-gradientwqhd
+Version: 1.1+git1517+a40c8cc0+a40c8cca00-r0
+Depends: enigma2-plugin-extensions-oaweather, python3-pillow, python3-requests, python3-six, python3-twisted
+Section: skins
+Architecture: all
+Maintainer: stein17
+MD5Sum: 5351cdcf0d326b0f867a22d8ae4a772d
+SHA256sum: 145bdfdc188db0fa5e54e0a5f3466dae977bb01f6b8f2dae2ef24b9918559cbe
+Size: 14405076
+Filename: enigma2-plugin-skins-gradientwqhd_1.1+git1517+a40c8cc0+a40c8cca00-r0_all.ipk
+Source: enigma2-plugin-skins-gradientwqhd.bb
+Description: GradientWQHD skin for Enigma2
+OE: enigma2-plugin-skins-gradientwqhd
+HomePage: https://github.com/stein17/Skins-for-openATV
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-kravenhd
+Version: 7.9.30+git198+635f0e80+635f0e89ea-r0
+Depends: enigma2-plugin-extensions-oaweather, enigma2-plugin-systemplugins-mphelp, python3-lxml, python3-pillow, python3-requests
+Provides: enigma2-plugin-skins-kravenfhd, enigma2-plugin-skins-kravenvb
+Replaces: enigma2-plugin-skins-kravenfhd, enigma2-plugin-skins-kravenvb
+Conflicts: enigma2-plugin-skins-kravenfhd, enigma2-plugin-skins-kravenvb
+Section: base
+Architecture: all
+Maintainer: Team Kraven
+MD5Sum: 5b98565d62dde65d0b73afec534fc528
+SHA256sum: 2b37f0fc72ef2ab29f47b504c7645183c4a69eaca34aa2a252202c4a203f21a3
+Size: 4601702
+Filename: enigma2-plugin-skins-kravenhd_7.9.30+git198+635f0e80+635f0e89ea-r0_all.ipk
+Source: enigma2-plugin-skins-kravenhd.bb
+Description: KravenHD Skin for Enigma2 by Team Kraven
+OE: enigma2-plugin-skins-kravenhd
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-mynovumhd2
+Version: 19.2+git259+600402d0+600402d73b-r0
+Depends: enigma2-plugin-skincomponents-novum, enigma2-plugin-systemplugins-weathercomponenthandler
+Section: base
+Architecture: all
+Maintainer: rossi2000
+MD5Sum: 4fc888eb9905a8361dec51e8b75b3d01
+SHA256sum: e9edfc0aa59d24311cd457e6553166fcf0f1308ca9fefe567013980c02151ac3
+Size: 5439208
+Filename: enigma2-plugin-skins-mynovumhd2_19.2+git259+600402d0+600402d73b-r0_all.ipk
+Source: enigma2-plugin-skins-mynovumhd2.bb
+Description: myNOVUM_HD2 by Nashu
+OE: enigma2-plugin-skins-mynovumhd2
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-mynovumhd2black
+Version: 19.2+git259+600402d0+600402d73b-r0
+Depends: enigma2-plugin-skincomponents-novum, enigma2-plugin-systemplugins-weathercomponenthandler
+Section: base
+Architecture: all
+Maintainer: rossi2000
+MD5Sum: 4edb4ae4493b47b442d8ac834a1b4037
+SHA256sum: 6273577888463b7ab22c499d82ceebfbd2aedf5df1add5543bc872a5cd11face
+Size: 5503582
+Filename: enigma2-plugin-skins-mynovumhd2black_19.2+git259+600402d0+600402d73b-r0_all.ipk
+Source: enigma2-plugin-skins-mynovumhd2black.bb
+Description: myNOVUM_HD2_Black by Nashu
+OE: enigma2-plugin-skins-mynovumhd2black
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-novum-fhd-light
+Version: 16.0+git259+600402d0+600402d73b-r0
+Depends: enigma2-plugin-skincomponents-novum
+Section: base
+Architecture: all
+Maintainer: Nashu
+MD5Sum: 0c97e6a0a946074f0317656a3e5bbe20
+SHA256sum: 2773dcf632d22e5a17eebc6e9fa45b1bc36f73e7e4eb722cc32b5b96daf2d52c
+Size: 2054556
+Filename: enigma2-plugin-skins-novum-fhd-light_16.0+git259+600402d0+600402d73b-r0_all.ipk
+Source: enigma2-plugin-skins-novum-fhd-light.bb
+Description: NOVUM_FHD_Light by Nashu
+OE: enigma2-plugin-skins-novum-fhd-light
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-novum-hd-slim
+Version: 19.2+git259+600402d0+600402d73b-r0
+Depends: enigma2-plugin-skincomponents-novum, enigma2-plugin-systemplugins-weathercomponenthandler
+Section: base
+Architecture: all
+Maintainer: rossi2000
+MD5Sum: 9db147fa5b92afb09a4fb4a6a1ad0c3c
+SHA256sum: be435a065a629b7ca43aba39dd0e64112f1a486cb838a3efd353585863953368
+Size: 5443138
+Filename: enigma2-plugin-skins-novum-hd-slim_19.2+git259+600402d0+600402d73b-r0_all.ipk
+Source: enigma2-plugin-skins-novum-hd-slim.bb
+Description: NOVUM_HD_Slim by Nashu
+OE: enigma2-plugin-skins-novum-hd-slim
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-overlayhd
+Version: 2.05-git660+8ec646b0+8ec646b536-r0
+Section: skins
+Architecture: all
+Maintainer: IanSav
+MD5Sum: 5d10849b6e6e01db3707f1fd5e3b1db8
+SHA256sum: 1a39e3516bfabf5c41f7b5a8bf7267d91413a14f3e38d46f25ca0064f25983f9
+Size: 8356382
+Filename: enigma2-plugin-skins-overlayhd_2.05-git660+8ec646b0+8ec646b536-r0_all.ipk
+Source: enigma2-plugin-skins-overlayhd.bb
+Description: OverlayHD skin and management plugin for Enigma2
+OE: enigma2-plugin-skins-overlayhd
+HomePage: https://github.com/IanSav/OverlayHD
+License: GPL-2.0-only
+Priority: optional
+
+Package: enigma2-plugin-skins-pli-hd-fullnight
+Version: 0.1+git109+99adc650+99adc658e4-r0
+Section: base
+Architecture: all
+Maintainer: littlesat
+MD5Sum: a421994685205132fbf198bcd0774c1a
+SHA256sum: 9baaece12e3332091dfc17cae92695dd97117a3d7e181a6b2dd49d07033d9344
+Size: 145934
+Filename: enigma2-plugin-skins-pli-hd-fullnight_0.1+git109+99adc650+99adc658e4-r0_all.ipk
+Source: enigma2-plugin-skins-pli-hd-fullnight.bb
+Description: PLi HD FullNight skin
+OE: enigma2-plugin-skins-pli-hd-fullnight
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-skins-plifullnightfhd-stein17-mod
+Version: 1.0+git1517+a40c8cc0+a40c8cca00-r0
+Depends: enigma2-plugin-extensions-oaweather, python3-pillow, python3-twisted
+Section: skins
+Architecture: all
+Maintainer: stein17
+MD5Sum: b794eec136cfff8702b9a4384fa3f97f
+SHA256sum: 99ff6a1f54d4b8d10fb93f32be3df1f3db477e3898465db67247cb5928b3a572
+Size: 3088246
+Filename: enigma2-plugin-skins-plifullnightfhd-stein17-mod_1.0+git1517+a40c8cc0+a40c8cca00-r0_all.ipk
+Source: enigma2-plugin-skins-plifullnightfhd-stein17-mod.bb
+Description: PLi FullNight FHD skin for openATV images
+OE: enigma2-plugin-skins-plifullnightfhd-stein17-mod
+HomePage: https://github.com/stein17/Skins-for-openATV
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-skins-plifullnightwqhd-stein17-mod
+Version: 1.0+git1517+a40c8cc0+a40c8cca00-r0
+Depends: enigma2-plugin-extensions-oaweather, python3-pillow, python3-twisted
+Section: skins
+Architecture: all
+Maintainer: stein17
+MD5Sum: 7596507cd1ad9a9594b6ad0e20832b83
+SHA256sum: 3bca535f8dcfcba7d719090656842ff1d75311b218ad7fa1dbce03f8c49f7692
+Size: 5107364
+Filename: enigma2-plugin-skins-plifullnightwqhd-stein17-mod_1.0+git1517+a40c8cc0+a40c8cca00-r0_all.ipk
+Source: enigma2-plugin-skins-plifullnightwqhd-stein17-mod.bb
+Description: PLi FullNight WQHD skin for openATV images
+OE: enigma2-plugin-skins-plifullnightwqhd-stein17-mod
+HomePage: https://github.com/stein17/Skins-for-openATV
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-autobouquetsmaker
+Version: 3.5-git1217+006a6190+006a619c45-r1
+Depends: dvbreader
+Section: base
+Architecture: all
+Maintainer: oe-alliance team
+MD5Sum: 8732d76655f5fbafafc318c66a10ce9a
+SHA256sum: 041f8d39e95a37292d68ede54f4aa2f81f1da93ae501b63589890e34666f4a05
+Size: 372134
+Filename: enigma2-plugin-systemplugins-autobouquetsmaker_3.5-git1217+006a6190+006a619c45-r1_all.ipk
+Source: enigma2-plugin-systemplugins-autobouquetsmaker.bb
+Description: Automatically build and update bouquets from the DVB stream.
+OE: enigma2-plugin-systemplugins-autobouquetsmaker
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-m3uiptv
+Version: 1.0+git528+4f19f260+4f19f265bd-r0
+Depends: python3-multiprocessing, python3-requests, python3-zoneinfo
+Section: base
+Architecture: all
+Maintainer: DimitarCC
+MD5Sum: 397fabe04af0ad3d06e0bc5b55ed8b30
+SHA256sum: 85821481d5efdc499006ad2d0db61e011d09ecb70a252135846df47cae313b62
+Size: 298330
+Filename: enigma2-plugin-systemplugins-m3uiptv_1.0+git528+4f19f260+4f19f265bd-r0_all.ipk
+Source: enigma2-plugin-systemplugins-m3uiptv.bb
+Description: enigma2-plugin-systemplugins-m3uiptv version 1.0+git-r0
+OE: enigma2-plugin-systemplugins-m3uiptv
+HomePage: https://github.com/DimitarCC
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-misplslcnscan
+Version: 8.0.1+git29+5c89cf90+5c89cf94b7-r2
+Depends: dvbreader
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: ebe97e763ea34f0b3e9a6f5442fd3c09
+SHA256sum: e63f982299eccbfef247d1aa05ac88b9cf361b2f2ac8a168f15d4123a80c9788
+Size: 39604
+Filename: enigma2-plugin-systemplugins-misplslcnscan_8.0.1+git29+5c89cf90+5c89cf94b7-r2_all.ipk
+Source: enigma2-plugin-systemplugins-misplslcnscan.bb
+Description: Automatically build and update an MIS PLS bouquet from the DVB stream.
+OE: enigma2-plugin-systemplugins-misplslcnscan
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-newvirtualkeyboard
+Version: 15.03-git106+efe4e020+efe4e025e2-r0
+Section: base
+Architecture: all
+Maintainer: RAED - fairbird
+MD5Sum: f5142b2f0774f87d798570217dd7361b
+SHA256sum: 3e908b7ba6c2c86259f8dbf27e9fda37164dc5534f85ebad857de52ce7fcdeee
+Size: 693668
+Filename: enigma2-plugin-systemplugins-newvirtualkeyboard_15.03-git106+efe4e020+efe4e025e2-r0_all.ipk
+Source: enigma2-plugin-systemplugins-newvirtualkeyboard.bb
+Description: Alternative virtual keyboard for Enigma2
+OE: enigma2-plugin-systemplugins-newvirtualkeyboard
+HomePage: https://github.com/oe-mirrors/NewVirtualKeyBoard
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-satscanlcn
+Version: 1.0+git112+0f248420+0f24842959-r1
+Depends: dvbreader
+Section: base
+Architecture: all
+Maintainer: Huevos
+MD5Sum: b366c31dda36e25b60895ee075925515
+SHA256sum: d3fcd2835d8c46fe2b80a5f79d97c916e317ac69f55478ba1be8dcda540caf07
+Size: 111632
+Filename: enigma2-plugin-systemplugins-satscanlcn_1.0+git112+0f248420+0f24842959-r1_all.ipk
+Source: enigma2-plugin-systemplugins-satscanlcn.bb
+Description: Grab LCN bouquets from the DVB stream.
+OE: enigma2-plugin-systemplugins-satscanlcn
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: enigma2-skindefault
+Version: 1.0+git318+a811c6c0+a811c6c028-r3
+Depends: font-roboto-enigma
+Section: base
+Architecture: all
+Maintainer: OE-Alliance
+MD5Sum: 6cdeba3e63d75c93a943126d86172d92
+SHA256sum: dd2a52b28e1ca409218a9d76c8445188c073ff832582acddb02a16b299b70a63
+Size: 1059530
+Filename: enigma2-skindefault_1.0+git318+a811c6c0+a811c6c028-r3_all.ipk
+Source: enigma2-skindefault-master.bb
+Description: A default skin for Enigma2.
+OE: enigma2-skindefault-master
+HomePage: https://www.opena.tv
+License: GPL-2.0-only
+Priority: optional
+
+Package: epgimport-sources
+Version: 20260415-git12+4eaaa700+4eaaa70fca-r0
+Provides: epgimport-rytec
+Replaces: epgimport-rytec
+Conflicts: epgimport-rytec
+Section: base
+Architecture: all
+Maintainer: oe-alliance
+MD5Sum: b3c09810485440f1751dac09af33bb49
+SHA256sum: 61e05cd65bf78d7cb79dd86c669c3c10e0537233ad9d4bd762dc597d80eab816
+Size: 4224
+Filename: epgimport-sources_20260415-git12+4eaaa700+4eaaa70fca-r0_all.ipk
+Source: epgimport-sources.bb
+Description: enigma2 sources and channels for the EPG importer
+OE: epgimport-sources
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: extrahw-drivers-meta
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 4493798cc9b6ff427f3087bef35b397b
+SHA256sum: dcb398b358259865f6dddccc75e1582e02b88a2f0b247ae92c81f7da58f5d4fc
+Size: 512
+Filename: extrahw-drivers-meta_1.0-r0_all.ipk
+Source: extrahw-drivers-meta.bb
+Description: meta file for extra hardware drivers
+OE: extrahw-drivers-meta
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: firmware-as102-data1-st
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 7f45e800be3e216d9f53530930f51de5
+SHA256sum: 61e154df533b129af66464ff1a768d3a632ad1cdb73c8fa92b6a0937e72f9336
+Size: 37662
+Filename: firmware-as102-data1-st_1.0-r0_all.ipk
+Source: firmware-as102-data1-st.bb
+Description: Firmware for as102_data1_st
+OE: firmware-as102-data1-st
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-as102-data2-st
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: ebb4cd0b1a31dd6b477d0b849a0d96ce
+SHA256sum: 71cd76f646d771dc624550e2434e630ecdc36bc199e199fb7fc329f1067c10e1
+Size: 25878
+Filename: firmware-as102-data2-st_1.0-r0_all.ipk
+Source: firmware-as102-data2-st.bb
+Description: Firmware for as102_data2_st
+OE: firmware-as102-data2-st
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-avl6882
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: ef83f775afaccf7d5016e5aa2efc7642
+SHA256sum: 2508c2e8968eb675fc99ddafaba86208192a8c2b5c91074c7c238f421e57ade2
+Size: 76318
+Filename: firmware-avl6882_1.0-r0_all.ipk
+Source: firmware-avl6882.bb
+Description: Firmware files for avl6882
+OE: firmware-avl6882
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-carl9170
+Version: 1.9.5-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 38cfdecd31071eff859225ca11addd32
+SHA256sum: 55c86c29eb7785f160a0cb46b2e842863dcff0738e8cb1632b4d541702464c65
+Size: 10484
+Filename: firmware-carl9170_1.9.5-r0_all.ipk
+Source: firmware-carl9170_1.9.5.bb
+Description: Firmware for CARL9170
+OE: firmware-carl9170
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-cx231xx
+Version: 1.0-r1
+Provides: firmware-tbs-cx231xx
+Replaces: firmware-tbs-cx231xx
+Conflicts: firmware-tbs-cx231xx
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: ecdd532b7e3995ad2ad22167c20d5f3c
+SHA256sum: 818c37668175cda93a62d23f7a51735371b8e324edbbb8f7e22269fcce4c219e
+Size: 9620
+Filename: firmware-cx231xx_1.0-r1_all.ipk
+Source: firmware-cx231xx.bb
+Description: Firmware for cx231xx
+OE: firmware-cx231xx
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-demod-avl62x1
+Version: 1.0.15-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 1e7aa3cb6b0dd4144ec4f0a73ba809bc
+SHA256sum: f7681258303eb5caac990971a3c1fa0b2ef62d595347122b14ce211a780e6b1b
+Size: 49542
+Filename: firmware-dvb-demod-avl62x1_1.0.15-r0_all.ipk
+Source: tbs5927se-firmwares_1.0.15.bb
+Description: USB controller and demodulator firmware for the TBS5927SE
+OE: tbs5927se-firmwares
+HomePage: https://www.tbsdtv.com/download/index.html?id=218&path=4
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-demod-m88rs6060
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 41a8a2ffe7936811e8a58609e71e12ed
+SHA256sum: bd9d62d6277f2be77c0be0a06505fbce55b5992ed50b2d817038249ece5aa72d
+Size: 7492
+Filename: firmware-dvb-demod-m88rs6060_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-demod-si2183
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: a8bc5393c5837031667ff024cdc71861
+SHA256sum: e89d9b11e717cba961da3f09e6b646a9c33180b7763bc479e79e7f7a115d516f
+Size: 3010
+Filename: firmware-dvb-demod-si2183_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-af9013
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 10678b7a6cbf5b1a248afbb5834bc8e3
+SHA256sum: 98d9215d7d6f81ec8ac657a002cc8284996c1405201db4eb7fac532bbff764ba
+Size: 7516
+Filename: firmware-dvb-fe-af9013_1.0-r0_all.ipk
+Source: firmware-dvb-fe-af9013.bb
+Description: Firmware for dvb-fe-af9013
+OE: firmware-dvb-fe-af9013
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-ds3000
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: acb66410f5dd9ccc747e0ffd64825eba
+SHA256sum: 5cc840b6dd59d806e69d8cc1a998407c9573487daf72052357605f0dbebfe8c7
+Size: 4562
+Filename: firmware-dvb-fe-ds3000_1.0-r0_all.ipk
+Source: firmware-dvb-fe-ds3000.bb
+Description: Firmware for ds3000 dvb frontend
+OE: firmware-dvb-fe-ds3000
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-ds3xxx
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 062c46e6d6609456b13e6ad4524b8f22
+SHA256sum: 5ab5e43540acd456e51982f808de038369bcdc4a4d0404da503fe8ec54afb65b
+Size: 8330
+Filename: firmware-dvb-fe-ds3xxx_1.0-r0_all.ipk
+Source: firmware-dvb-fe-ds3xxx.bb
+Description: Firmware for ds3xxx dvb frontend
+OE: firmware-dvb-fe-ds3xxx
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-si2168
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 304962bfb4e61c1ffd8bfa323ab009a8
+SHA256sum: b01d353d3c79b1a03b232fbb80411daad250907b06780c0c73f604d043c013f4
+Size: 66898
+Filename: firmware-dvb-fe-si2168_1.0-r0_all.ipk
+Source: firmware-dvb-fe-si2168.bb
+Description: Firmware for si2158
+OE: firmware-dvb-fe-si2168
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-fe-tda10071
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 64d6867114d6e1c0cb0d0cf97ebb246d
+SHA256sum: 3e7ef23a113a30f1f46989e7bd7f94807007dbf90e4a46f1d4eec161ae226888
+Size: 28332
+Filename: firmware-dvb-fe-tda10071_1.0-r0_all.ipk
+Source: firmware-dvb-fe-tda10071.bb
+Description: Firmware for TDA10071 dvb frontend
+OE: firmware-dvb-fe-tda10071
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-nova-12mhz-b0
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: c7cf46a1626aad0a88e0b7453df4b1c3
+SHA256sum: 94d9c1e53687c51eb398fc19ce8ff761ab6e011c7bcabec46ae65d8497d9ca5c
+Size: 66352
+Filename: firmware-dvb-nova-12mhz-b0_1.0-r0_all.ipk
+Source: firmware-dvb-nova-12mhz-b0.bb
+Description: Firmware for dvb-nova_12Mhz
+OE: firmware-dvb-nova-12mhz-b0
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-siano
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 219eb2380f0faccc03e2fc1786279553
+SHA256sum: b71e21d6cdd5ecb51019dddf6477da42c428611e9a0e6b62f8857e3debdce5d8
+Size: 101878
+Filename: firmware-dvb-siano_1.0-r0_all.ipk
+Source: firmware-dvb-siano.bb
+Description: Firmware for Siano USB DVB
+OE: firmware-dvb-siano
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-af9015
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 5023279454a1ab08fb6b4d57b8dcb2c8
+SHA256sum: f07679107d61e65fd0c13e794f26f4b7b242e781f5af191e1f958b45fa3bf507
+Size: 9046
+Filename: firmware-dvb-usb-af9015_1.0-r0_all.ipk
+Source: firmware-dvb-usb-af9015.bb
+Description: Firmware for dvb-usb-af9015
+OE: firmware-dvb-usb-af9015
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-af9035-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: c4598058c9625882b3993affad48f3ee
+SHA256sum: 629aca6de2f4e900c73353208a27354fedaddebb6960024b4cf01eaf492f9426
+Size: 25506
+Filename: firmware-dvb-usb-af9035-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-af9035-01.bb
+Description: Firmware for dvb-usb-af9035-01
+OE: firmware-dvb-usb-af9035-01
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-af9035-02
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 93e5f8e7131b018f32c87644368c8b9b
+SHA256sum: 91937c4688ec210f65cfa4eae6c73a4fbbdda46eb3169c5ff4f3c145124fa8c5
+Size: 25378
+Filename: firmware-dvb-usb-af9035-02_1.0-r0_all.ipk
+Source: firmware-dvb-usb-af9035-02.bb
+Description: Firmware for dvb-usb-af9035-02
+OE: firmware-dvb-usb-af9035-02
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dib0700-1.20
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 9a32c3605d77d48d3969253119c01d54
+SHA256sum: d15ccb974dfe0e918640db19191bc66e05335666cc5d13dcc64653bac0190743
+Size: 23738
+Filename: firmware-dvb-usb-dib0700-1.20_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dib0700-1.20.bb
+Description: Firmware for dvb-usb-dib0700-1.20
+OE: firmware-dvb-usb-dib0700-1.20
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dibusb-5.0.0.11
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 45d7b4575b9531e4210638178764b227
+SHA256sum: 6fd2b491644b824a0ee595f65292a16f0f12b346fc7eb4ac763208cc6fceba34
+Size: 7186
+Filename: firmware-dvb-usb-dibusb-5.0.0.11_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dibusb-5.0.0.11.bb
+Description: Firmware for dvb-usb-dibusb-5.0.0.11
+OE: firmware-dvb-usb-dibusb-5.0.0.11
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dibusb-6.0.0.8
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 6a44e84bf6ec1a4c2500b95b4336e4a2
+SHA256sum: a95110e6fc921115d757dc135456699f3ae9beb0bbfdd28f70c29470713c4717
+Size: 6290
+Filename: firmware-dvb-usb-dibusb-6.0.0.8_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dibusb-6.0.0.8.bb
+Description: Firmware for dvb-usb-dibusb-6.0.0.8
+OE: firmware-dvb-usb-dibusb-6.0.0.8
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dibusb-an2235-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: ac36bd4e3a7d6bb97f5849b766520285
+SHA256sum: 2ba0c1274ae0df76459a08c845de25df1e572eafed4369fa90b907e81fb1f5d7
+Size: 6588
+Filename: firmware-dvb-usb-dibusb-an2235-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dibusb-an2235-01.bb
+Description: Firmware for dvb-usb-dibusb-an2235-01
+OE: firmware-dvb-usb-dibusb-an2235-01
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-dtt200u-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: b3fcbc769fde0bafbefb2fb819351510
+SHA256sum: 6e712d4b57a31177ebb37a059c02aa1533e36e850ef152efe064dcbc9ed2daeb
+Size: 5782
+Filename: firmware-dvb-usb-dtt200u-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-dtt200u-01.bb
+Description: Firmware for dvb-usb-dtt200u-01.fw
+OE: firmware-dvb-usb-dtt200u-01
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-it913x
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 919418aa5fb8c23b35c207fbe3468f00
+SHA256sum: 6324c0598dadb344c21badefd54c336de8b5ee5e6cb9a89156e7fc6acf38ac6c
+Size: 11998
+Filename: firmware-dvb-usb-it913x_1.0-r0_all.ipk
+Source: firmware-dvb-usb-it913x.bb
+Description: Firmware for dvb-usb-it913x
+OE: firmware-dvb-usb-it913x
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-s660
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 05207c17439bf959e7196790e88e2933
+SHA256sum: 75f3b6aa28c7e64e09df4bbbaa834a1478ecefe294b51e602783be4b1bac655c
+Size: 3302
+Filename: firmware-dvb-usb-s660_1.0-r0_all.ipk
+Source: firmware-dvb-usb-s660.bb
+Description: Firmware for DVB USB TeVii S660 adapter
+OE: firmware-dvb-usb-s660
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-siano-sms2200
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 80d3039cbe237a68f7a74b344cf71cbe
+SHA256sum: c59a423ba89f87639b5d96b723387b3678736175dc5003ecd8f73dfe94a44840
+Size: 57672
+Filename: firmware-dvb-usb-siano-sms2200_1.0-r0_all.ipk
+Source: firmware-dvb-usb-siano-sms2200.bb
+Description: Firmware for dvb-usb-sms2200 isdbt_rio.inp
+OE: firmware-dvb-usb-siano-sms2200
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5520
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: db1ed0803e7edef4a9c01bd450f140a4
+SHA256sum: 06b80c160e774543b0c8950f6dee482ee645b5179bb2046d2d13df4c94bc3ae1
+Size: 2954
+Filename: firmware-dvb-usb-tbs5520_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5520se
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: a21cf165a3583918e031f1138b382e50
+SHA256sum: 08b98d6682efec828acb9c24339c256878e6f740c93baaff7daf29a4ca2a4c1c
+Size: 2970
+Filename: firmware-dvb-usb-tbs5520se_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5530
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 9a1831f47f08762c164d0db4c89036f8
+SHA256sum: 250fe0f1c0f89c56b88d591667ad81cbfa2f165173d6c09f12aff39eb757934e
+Size: 2976
+Filename: firmware-dvb-usb-tbs5530_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5580
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 1b0685a03242a1415bb095f75fb5580b
+SHA256sum: b1c72dd4c86b8ce7809437c0d9880eeb472040a7e60d6c91100a1957ed8413d6
+Size: 3742
+Filename: firmware-dvb-usb-tbs5580_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5590
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 6e0cf3f4266da9582f13ff31c316c81c
+SHA256sum: 4a29a470b7d3db0dfc987a754c52a35d079fc68227f27f79f43821209aa58ddf
+Size: 2574
+Filename: firmware-dvb-usb-tbs5590_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5881
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 2e73b0d1624f1dfea26766a4987503b5
+SHA256sum: b6ce1847e16f5731aeae3d839e5279826967bf4376edbc75043c637436a34155
+Size: 3720
+Filename: firmware-dvb-usb-tbs5881_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5925
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 5b896ad64873e70d1118a63d5c16b39a
+SHA256sum: ccfb841d0fd788100efeff6029f52b5dfff84d36a86d3b5f078b5cc5132c107b
+Size: 3500
+Filename: firmware-dvb-usb-tbs5925_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5927
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: dc76b917127427d1d20d1ff2424454c1
+SHA256sum: 1bf7d056b482f6989abaca5d23d83d9acfb5197258d27d61f7f802f54f36fde9
+Size: 2956
+Filename: firmware-dvb-usb-tbs5927_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5927se
+Version: 1.0.15-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 715c5ba30c6ce72ecc9c82d3b82c2f1f
+SHA256sum: 827c8d3409a0cadc139aa882facfc940b81d6723e17e0814f5cfe0cf8856d53d
+Size: 3044
+Filename: firmware-dvb-usb-tbs5927se_1.0.15-r0_all.ipk
+Source: tbs5927se-firmwares_1.0.15.bb
+Description: USB controller and demodulator firmware for the TBS5927SE
+OE: tbs5927se-firmwares
+HomePage: https://www.tbsdtv.com/download/index.html?id=218&path=4
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5931
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: b0c3624a102ca94eab1df60d207d32f5
+SHA256sum: 3a8a0f375bf01c62a1a4d0143c2b116df48dfeda6daff614864867f5291ea0ae
+Size: 2974
+Filename: firmware-dvb-usb-tbs5931_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-tbs5980
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: c1870e8fd34c837c53fb31d8581f96a1
+SHA256sum: 43b9157e5b9d2e5d37368825ee17f93825f273aacc39beb81d3472d7cfc6126c
+Size: 3768
+Filename: firmware-dvb-usb-tbs5980_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-02
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 3dd97e9ba454c48d2760ad846b17be04
+SHA256sum: 5bb9c13916bbd104605886e4fcc2a3d01da4c5c988501930b58e8740117abfd8
+Size: 6818
+Filename: firmware-dvb-usb-wt220u-02_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-02.bb
+Description: Firmware for dvb-usb-wt220u-02
+OE: firmware-dvb-usb-wt220u-02
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-fc03
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: e23c39ef8095d87e87f20ac68942d572
+SHA256sum: 26b0603d850054fd2029c2ec0712f6c603603edea8efbb54aa8de52cea2a1a08
+Size: 9742
+Filename: firmware-dvb-usb-wt220u-fc03_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-fc03.bb
+Description: Firmware for dvb-usb-wt220u-fc03
+OE: firmware-dvb-usb-wt220u-fc03
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-miglia-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: e30d5063f7abfe4238e625536ee5bfdb
+SHA256sum: bd9cc2f8fe3556e52168881438ae261bd00714b4ac6463d4764bad3db8ef0c7b
+Size: 8488
+Filename: firmware-dvb-usb-wt220u-miglia-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-miglia-01.bb
+Description: Firmware for dvb-usb-wt220u-miglia-01
+OE: firmware-dvb-usb-wt220u-miglia-01
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-dvb-usb-wt220u-zl0353-01
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 63fcd4168fad8793dac59c82f8557a4a
+SHA256sum: 84bed9d8fc8f1ff088beebd979898ff19433be7745624adc96589b40023e411c
+Size: 6876
+Filename: firmware-dvb-usb-wt220u-zl0353-01_1.0-r0_all.ipk
+Source: firmware-dvb-usb-wt220u-zl0353-01.bb
+Description: Firmware for dvb-usb-wt220u-zl0353-01
+OE: firmware-dvb-usb-wt220u-zl0353-01
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-htc7010
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 6f4b43116dd7323194d345695a698548
+SHA256sum: 4acedbc76a6fc0a0b1ef1ec026d85dab232f17c0b475adbaee549ed596256f8d
+Size: 35076
+Filename: firmware-htc7010_1.0-r0_all.ipk
+Source: firmware-htc7010.bb
+Description: Firmware for HTC7010
+OE: firmware-htc7010
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-htc9271
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 2785f96e26b5e32395d17d5f1ad01510
+SHA256sum: 3dd960f7c98551aa866ef8e18274a0997c5eafe447882b9f6ccd22ea7433041c
+Size: 30718
+Filename: firmware-htc9271_1.0-r0_all.ipk
+Source: firmware-htc9271.bb
+Description: Firmware for HTC9271
+OE: firmware-htc9271
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-isdbt-nova-12mhz-b0
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: bd394c055c158149750c3975b9656bda
+SHA256sum: c5afeebed95ad90b224cb29a47cd3bd98a8d8b360a6f522a59bf883144f73453
+Size: 60188
+Filename: firmware-isdbt-nova-12mhz-b0_1.0-r0_all.ipk
+Source: firmware-isdbt-nova-12mhz-b0.bb
+Description: Firmware for isdbt_nova_12mhz_b0.inp
+OE: firmware-isdbt-nova-12mhz-b0
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-mn8847x
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 1fb99ed9fdd6c0b7edbd70e94e543fbd
+SHA256sum: b45d745e20154f99ac9b663b1e9fcebad1a2d7ba3c4c29fd249e9f2b4bbd4b84
+Size: 4022
+Filename: firmware-mn8847x_1.0-r0_all.ipk
+Source: firmware-mn8847x.bb
+Description: Firmware for mn8847x
+OE: firmware-mn8847x
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-mt7601u
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 1dad39cb81679d87ca02ea2885081df3
+SHA256sum: 4494c2f5b9f360b6072eadb4040539b21abf62cebfc2b79a943d1a5aaec4efc1
+Size: 28054
+Filename: firmware-mt7601u_1.0-r0_all.ipk
+Source: firmware-mt7601u.bb
+Description: Firmware for mt7601u
+OE: firmware-mt7601u
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt2870
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 5c37e12276682c66832813246c3b0d80
+SHA256sum: e7066a3b2bf28ec7a88c5a1106b032f7d6d428c9f6418b778c5eea837f7a72cb
+Size: 3320
+Filename: firmware-rt2870_1.0-r0_all.ipk
+Source: firmware-rt2870.bb
+Description: Firmware for Ralink RT2870
+OE: firmware-rt2870
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt3070
+Version: 1.0-r0
+Depends: firmware-rt2870
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: f116b8a6c6192cd641fa515ada2b5624
+SHA256sum: 063325eee0bf98aa4168979344610e8410c6c41726a122d829fb4712e697afbf
+Size: 3326
+Filename: firmware-rt3070_1.0-r0_all.ipk
+Source: firmware-rt3070.bb
+Description: firmware-rt3070 version 1.0-r0
+OE: firmware-rt3070
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt73
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 2008188dc6eb3fca5bf53ecada1a36b4
+SHA256sum: 60abfaccfb396b1b5e4a4a1b9518247b4ea9e3f252b344f253bef20d4c814e17
+Size: 1826
+Filename: firmware-rt73_1.0-r0_all.ipk
+Source: firmware-rt73.bb
+Description: Firmware for RT73
+OE: firmware-rt73
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rt8188fu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 049365099cf3b8f1b693d64c61f73e20
+SHA256sum: ef89b50cbf29403f4e2ba9faaaccc0a25c62b8f0adc65b9bf2e3048cdfc698f8
+Size: 15566
+Filename: firmware-rt8188fu_1.0-r0_all.ipk
+Source: firmware-rt8188fu.bb
+Description: Firmware for Realtek 8188fu
+OE: firmware-rt8188fu
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8188eu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 858c05f163844549453d8cc8dc9b7154
+SHA256sum: 3b282c98b4bc8be7c7275c2031705a0b930ae3708d28743fb7f5118efbc3b741
+Size: 9268
+Filename: firmware-rtl8188eu_1.0-r0_all.ipk
+Source: firmware-rtl8188eu.bb
+Description: Firmware for RTL8188EU
+OE: firmware-rtl8188eu
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8192cu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 68fb85da64f6182c498df1f1dd3a580f
+SHA256sum: 09b8a7b62f01c03fbc241b397ce8104c60b008971f91a8b1d97b16bc17346a19
+Size: 8970
+Filename: firmware-rtl8192cu_1.0-r0_all.ipk
+Source: firmware-rtl8192cu.bb
+Description: Firmware for RTL8192CU
+OE: firmware-rtl8192cu
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8192cufw
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 567bda3995a867f71278d1590a61417e
+SHA256sum: fa9ca4abd2e5643f76d00d542bf5337fe86978b39f4859a3c7ac9cd533978bc6
+Size: 10002
+Filename: firmware-rtl8192cufw_1.0-r0_all.ipk
+Source: firmware-rtl8192cufw.bb
+Description: Firmware for rtl8192cufw_TMSC
+OE: firmware-rtl8192cufw
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8192eu
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 408743804bea03c4329b44835d54ba3d
+SHA256sum: 092c5e2c2a48814a89afa99e1ad73d17f01799f1adbc97da2417a331fc226048
+Size: 19492
+Filename: firmware-rtl8192eu_1.0-r0_all.ipk
+Source: firmware-rtl8192eu.bb
+Description: firmware-rtl8192eu version 1.0-r0
+OE: firmware-rtl8192eu
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8712u
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 6d5f1816e05137f952530ff80caacf6c
+SHA256sum: 38a863fc1af3fbaea9a552d3a6016bc81d07ca30a2675071cd4c8a215e15c31a
+Size: 66216
+Filename: firmware-rtl8712u_1.0-r0_all.ipk
+Source: firmware-rtl8712u.bb
+Description: Firmware for RTL8712U
+OE: firmware-rtl8712u
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-rtl8723a
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 98001801388e8b5196d5d8b707c6bcd0
+SHA256sum: 8881d14981b3601ebd8ebe4b0c40c7610dca6da0b1c8491a09b46090cc8a5531
+Size: 31418
+Filename: firmware-rtl8723a_1.0-r0_all.ipk
+Source: firmware-rtl8723a.bb
+Description: Firmware for rtl8723a
+OE: firmware-rtl8723a
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-uwe5621
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 7d7dea59b147606551d6c1ab2839de27
+SHA256sum: 986d6e3ec15b7eae5339b05d87561a7bdeff069edff6aac9ed38dc2fc5110e59
+Size: 422812
+Filename: firmware-uwe5621_1.0-r0_all.ipk
+Source: firmware-uwe5621.bb
+Description: Firmware files for uwe5621
+OE: firmware-uwe5621
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc3028-v27
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: f39eca4377633883423b843a84465619
+SHA256sum: 65761eef9c5360bd8204f0c2e54bbfd3fe2d9b0e42a7a1c2cc90f12a0632b4fa
+Size: 15312
+Filename: firmware-xc3028-v27_1.0-r0_all.ipk
+Source: firmware-xc3028-v27.bb
+Description: Firmware for xc3028-v27
+OE: firmware-xc3028-v27
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc3028l-v36
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 658dfae8cd38d6ade0b83a34131b51d5
+SHA256sum: fb57410f501796c42c15a2490e086f2c8727f7a06d9456f7997e3dd61c307d7d
+Size: 17724
+Filename: firmware-xc3028l-v36_1.0-r0_all.ipk
+Source: firmware-xc3028l-v36.bb
+Description: Firmware for xc3028L-v36
+OE: firmware-xc3028l-v36
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc5000
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 61a0a218eaa8ab030220efef4542d207
+SHA256sum: b493d4d2c1c4750d92ac497b6a6f8bb893264056ebab79dc05b39189da692a1c
+Size: 10620
+Filename: firmware-xc5000_1.0-r0_all.ipk
+Source: firmware-xc5000.bb
+Description: Firmware for xc5000
+OE: firmware-xc5000
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-xc5000c
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: af2f10e2f5fdd64858dac69b73694c36
+SHA256sum: 7c1ad830786da19d6235d2d50eb5711c830103927253c5a85c25345251a3a405
+Size: 13834
+Filename: firmware-xc5000c_1.0-r0_all.ipk
+Source: firmware-xc5000c.bb
+Description: Firmware for xc5000c
+OE: firmware-xc5000c
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: firmware-zd1211
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 677b7198157e67dd83a199b6a883dbae
+SHA256sum: 8c3708666ab15cdda955c0a907adfc73531052b52f99a5abc82941a9363e723e
+Size: 11244
+Filename: firmware-zd1211_1.0-r0_all.ipk
+Source: firmware-zd1211.bb
+Description: Firmware for ZD1211
+OE: firmware-zd1211
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: font-roboto-enigma
+Version: 1.0+git318+a811c6c0+a811c6c028-r3
+Section: base
+Architecture: all
+Maintainer: OE-Alliance
+MD5Sum: 7a02370da1cadc931e88a7616af1155f
+SHA256sum: 1f528c0b446c9885493e3b8b60530d44de16f8d36069cde0d5f8f89a16bc67af
+Size: 191168
+Filename: font-roboto-enigma_1.0+git318+a811c6c0+a811c6c028-r3_all.ipk
+Source: enigma2-skindefault-master.bb
+Description: A default skin for Enigma2.
+OE: enigma2-skindefault-master
+HomePage: https://www.opena.tv
+License: GPL-2.0-only
+Priority: optional
+
+Package: font-valis-enigma
+Version: 2009.11.12-r0
+Section: base
+Architecture: all
+Maintainer: valis
+MD5Sum: 6dd0ef627bcf6b4fa10f377af630a9c3
+SHA256sum: dce2dd8a27759c7e2aad373c61adda0bba00d4cda9ff4725a30c8b7d9d82f57b
+Size: 37370
+Filename: font-valis-enigma_2009.11.12-r0_all.ipk
+Source: font-valis-enigma.bb
+Description: font-valis-enigma
+OE: font-valis-enigma
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: gtx-mt7610u-firmware
+Version: 20250708-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 7d7493cd2418e8b5bd6c14d5e088faad
+SHA256sum: 8ab8cf9b525115900bb474a78dbba80d50ff233638777d4f4408c2b2e9a99c43
+Size: 54108
+Filename: gtx-mt7610u-firmware_20250708-r0_all.ipk
+Source: gtx-mt7610u-firmware_20250708.bb
+Description: Firmware for the GTX MT7610U kernel driver
+OE: gtx-mt7610u-firmware
+HomePage: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/
+License: LicenseRef-Firmware-mediatek
+Priority: optional
+
+Package: iso-codes-locale
+Version: 4.20.1-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: f237b11070d3d264a4ffa776f299e56f
+SHA256sum: 6e2d21b39c23e7bbe5c31002169408230e0e658f34f3d58d87623f4ffc974484
+Size: 6073624
+Filename: iso-codes-locale_4.20.1-r0_all.ipk
+Source: iso-codes_4.20.1.bb
+Description: ISO language, territory, currency, script codes and their translations
+OE: iso-codes
+HomePage: https://salsa.debian.org/iso-codes-team/iso-codes
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: iso-codes
+Version: 4.20.1-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 3f57df2f868f7acd6bbd844238c6ab87
+SHA256sum: 47ffb425f232b01eeaa9770dc96916e9b66e903fc1603ff5cff83ffde3cbf4b5
+Size: 368450
+Filename: iso-codes_4.20.1-r0_all.ipk
+Source: iso-codes_4.20.1.bb
+Description: ISO language, territory, currency, script codes and their translations
+OE: iso-codes
+HomePage: https://salsa.debian.org/iso-codes-team/iso-codes
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: linux-firmware-8821cu
+Version: 1.0-r0.1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: c1688a66ee50fd9e1ee209d7316b05be
+SHA256sum: 86b869eef2060e8b78fecfb43b6a561ec8c1006c58587ee760071c32f719ae69
+Size: 19692
+Filename: linux-firmware-8821cu_1.0-r0.1_all.ipk
+Source: linux-firmware-8821cu.bb
+Description: Realtek 8821CU firmware
+OE: linux-firmware-8821cu
+HomePage: https://www.realtek.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: livestreamersrv
+Version: 0.4-r0
+Depends: python3-core, streamlink
+Section: devel/python
+Architecture: all
+Maintainer: SatDreamGR
+MD5Sum: 8ad2c2304f2b344c73b9461967b4bc72
+SHA256sum: f8fe97347e1ca0b17616264a6f986098e886699200993cb496025111131ad63a
+Size: 77076
+Filename: livestreamersrv_0.4-r0_all.ipk
+Source: livestreamersrv_0.4.bb
+Description: livestreamersrv version 0.4-r0
+OE: livestreamersrv
+HomePage: www.satdreamgr.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: netbase
+Version: 1:6.6-r0.3
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 94093a30e943f6e071a215aedd03b23f
+SHA256sum: 6b224b807b2b8a677afe2d008e5f2cd768e03c3a6649af99f191cd5964f3ed06
+Size: 10098
+Filename: netbase_6.6-r0.3_all.ipk
+Source: netbase_6.6.bb
+Description: Basic TCP/IP networking support
+OE: netbase
+HomePage: http://packages.debian.org/netbase
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-3rdparty-feed
+Version: 1.0-r0
+Replaces: enigma2-3rdparty-plugins
+Conflicts: enigma2-3rdparty-plugins
+Section: base
+Architecture: all
+Maintainer: oe-alliance team
+MD5Sum: 082d0a04058f2d785f81351a1c6e8503
+SHA256sum: ff640dde764ed474ad55b36d830f5e51f0ee3cf5619ecf8c9ea31987bf45de88
+Size: 764
+Filename: oe-alliance-3rdparty-feed_1.0-r0_all.ipk
+Source: oe-alliance-3rdparty-feed.bb
+Description: oe-alliance 3rdparty feed opkg conf
+OE: oe-alliance-3rdparty-feed
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: required
+
+Package: oe-alliance-picon-feed
+Version: 1.0-r0
+Replaces: openvix-picon-feed-opkg-conf
+Conflicts: openvix-picon-feed-opkg-conf
+Section: base
+Architecture: all
+Maintainer: oe-alliance team
+MD5Sum: 440516c9ce8748a00160aa16e1b4f9a6
+SHA256sum: 45f1bb6a00057fd1aaccf8de02ad3e7a94198eaad6fe38b6edc76c13cbb1167f
+Size: 748
+Filename: oe-alliance-picon-feed_1.0-r0_all.ipk
+Source: oe-alliance-picon-feed.bb
+Description: oe-alliance picon feed opkg conf
+OE: oe-alliance-picon-feed
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: required
+
+Package: openatv-skinparts-meta
+Version: 0.0+git49+672fb190+672fb19a8e-r1
+Section: base
+Architecture: all
+Maintainer: www.opena.tv Fischreiher
+MD5Sum: b0ce5730dbf324456345f40d1d07d0de
+SHA256sum: a30939e94d699f58a065907e5c1ecc64854e6a44e2d916058cf39d3d63ea4c4d
+Size: 1112
+Filename: openatv-skinparts-meta_0.0+git49+672fb190+672fb19a8e-r1_all.ipk
+Source: openatv-skinparts.bb
+Description: Skinparts
+OE: openatv-skinparts
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: openatv-skinparts
+Version: 0.0+git49+672fb190+672fb19a8e-r1
+Section: base
+Architecture: all
+Maintainer: www.opena.tv Fischreiher
+MD5Sum: f1cd333577f423d6cd2f81a5b179a8d5
+SHA256sum: 6f4c47ef15bb11c8084652c51cfe39279b7b439b9f90f6ea2cd04d266ee3ff28
+Size: 520
+Filename: openatv-skinparts_0.0+git49+672fb190+672fb19a8e-r1_all.ipk
+Source: openatv-skinparts.bb
+Description: Skinparts
+OE: openatv-skinparts
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: openatv-spinner
+Version: 1.0-r10
+Section: base
+Architecture: all
+Maintainer: ATV Team
+MD5Sum: d372580da48dade50d14d04ef757cdc5
+SHA256sum: 7ad985d0d2424d14fff9a7f734516cd5cc524bafcfea53f38201891aa03b3110
+Size: 17616
+Filename: openatv-spinner_1.0-r10_all.ipk
+Source: openatv-spinner.bb
+Description: openatv-spinner
+OE: openatv-spinner
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: openresolv
+Version: 3.13.2+git474+8998c2e0+8998c2e9f7-r0
+Provides: resolvconf
+Conflicts: resolvconf
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: c30ee6d655427f18e0899a8c530d18db
+SHA256sum: 670f2e480eef40f34d01f9c210a68e022dc39cbe8b420c73c1981688a2517823
+Size: 19454
+Filename: openresolv_3.13.2+git474+8998c2e0+8998c2e9f7-r0_all.ipk
+Source: openresolv_git.bb
+Description: management framework for resolv.conf
+OE: openresolv
+HomePage: https://github.com/NetworkConfiguration/openresolv
+License: BSD-2-Clause
+Priority: optional
+
+Package: packagegroup-oea-multimedia
+Version: 1.0-r0
+Depends: ffmpeg, gstreamer1.0-plugin-subsink, gstreamer1.0-plugins-bad-autoconvert, gstreamer1.0-plugins-bad-dash, gstreamer1.0-plugins-bad-faad, gstreamer1.0-plugins-bad-hls, gstreamer1.0-plugins-bad-mpegpsdemux, gstreamer1.0-plugins-bad-mpegtsdemux, gstreamer1.0-plugins-bad-rtmp, gstreamer1.0-plugins-bad-smoothstreaming, gstreamer1.0-plugins-bad-videoparsersbad, gstreamer1.0-plugins-base-alsa, gstreamer1.0-plugins-base-app, gstreamer1.0-plugins-base-audioconvert, gstreamer1.0-plugins-base-audiorate, gstreamer1.0-plugins-base-audioresample, gstreamer1.0-plugins-base-ivorbisdec, gstreamer1.0-plugins-base-ogg, gstreamer1.0-plugins-base-playback, gstreamer1.0-plugins-base-rawparse, gstreamer1.0-plugins-base-subparse, gstreamer1.0-plugins-base-typefindfunctions, gstreamer1.0-plugins-base-videoconvertscale, gstreamer1.0-plugins-base-vorbis, gstreamer1.0-plugins-good-amrnb, gstreamer1.0-plugins-good-amrwbdec, gstreamer1.0-plugins-good-apetag, gstreamer1.0-plugins-good-audioparsers, gstreamer1.0-plugins-good-autodetect, gstreamer1.0-plugins-good-avi, gstreamer1.0-plugins-good-flac, gstreamer1.0-plugins-good-flv, gstreamer1.0-plugins-good-icydemux, gstreamer1.0-plugins-good-id3demux, gstreamer1.0-plugins-good-isomp4, gstreamer1.0-plugins-good-matroska, gstreamer1.0-plugins-good-rtp, gstreamer1.0-plugins-good-rtpmanager, gstreamer1.0-plugins-good-rtsp, gstreamer1.0-plugins-good-soup, gstreamer1.0-plugins-good-udp, gstreamer1.0-plugins-good-wavpack, gstreamer1.0-plugins-good-wavparse, gstreamer1.0-plugins-ugly-asf, gstreamer1.0-plugins-ugly-cdio, gstreamer1.0-plugins-ugly-dvdsub
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 1c494c7e0d1dee8f4f71c1eb82821e95
+SHA256sum: 02960865dc56b3f7e9232043476cf6f2df1766e6c70938e2ff75ad75d2a3d636
+Size: 818
+Filename: packagegroup-oea-multimedia_1.0-r0_all.ipk
+Source: packagegroup-oea-multimedia.bb
+Description: OE-Alliance Multimedia - GStreamer, codecs, and media players
+OE: packagegroup-oea-multimedia
+HomePage: https://www.opena.tv
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-network-core
+Version: 1.0-r0
+Depends: avahi-daemon, ca-certificates, iproute2, libcrypto-compat-0.9.7, libcrypto-compat-1.0.0, libxcrypt-compat, llmnrd, packagegroup-oea-network-ssh, vsftpd, wget
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 22da002f7b488c36f3e236870ea29ac2
+SHA256sum: b473e098079882393dd7b2993ab6ce694a701be4d7b20d3868f8f764e11608ac
+Size: 600
+Filename: packagegroup-oea-network-core_1.0-r0_all.ipk
+Source: packagegroup-oea-network-core.bb
+Description: OE-Alliance Network Core - basic networking
+OE: packagegroup-oea-network-core
+HomePage: https://www.opena.tv
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-network-server
+Version: 1.0-r0
+Depends: packagegroup-base-nfs, packagegroup-base-smbfs-client, packagegroup-base-smbfs-server
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 54bec26f0a9f62cf757226f057a33052
+SHA256sum: 3a80f91ff3f49f9b5eb764780cd0da504cd42e35da8a15b3935bbd0c291b8210
+Size: 554
+Filename: packagegroup-oea-network-server_1.0-r0_all.ipk
+Source: packagegroup-oea-network-server.bb
+Description: OE-Alliance Network Server - server services and file sharing
+OE: packagegroup-oea-network-server
+HomePage: https://www.opena.tv
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-network-ssh
+Version: 1.0-r0
+Depends: dropbear, openssh-sftp-server
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 4d0e7a8958643969776314807abd79be
+SHA256sum: 2297176a74a233395a4d537269081c926b68170e256174474ee8a8f71313b34f
+Size: 574
+Filename: packagegroup-oea-network-ssh_1.0-r0_all.ipk
+Source: packagegroup-oea-network-ssh.bb
+Description: OE-Alliance SSH and SFTP services
+OE: packagegroup-oea-network-ssh
+HomePage: https://www.opena.tv
+License: MIT
+Priority: optional
+
+Package: packagegroup-oea-python-core
+Version: 1.0-r0
+Depends: python3-compat2, python3-compression, python3-future, python3-numbers, python3-pexpect, python3-pillow, python3-process, python3-puremagic, python3-requests, python3-service-identity, python3-six, python3-trio, python3-twisted-protocols
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: d1aa36a00d2142b7507e733b363850d6
+SHA256sum: 2a49b5ce1821ebe8f2d870a0c8c9f42d2bf935a2e591ef1204ae69a3c45392af
+Size: 628
+Filename: packagegroup-oea-python-core_1.0-r0_all.ipk
+Source: packagegroup-oea-python-core.bb
+Description: OE-Alliance Python Core - Python3 base modules for enigma2
+OE: packagegroup-oea-python-core
+HomePage: https://www.opena.tv
+License: MIT
+Priority: optional
+
+Package: picons-enigma2-meta
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: ed93b67a7e0ac9efb86e6511b61fdcbe
+SHA256sum: 2315b683279fff505d1e4b4ee68114b266d0963dc06e93bd7e44058f7209a53e
+Size: 502
+Filename: picons-enigma2-meta_1.0-r0_all.ipk
+Source: picons-enigma2-meta.bb
+Description: picons-enigma2-meta version 1.0-r0
+OE: picons-enigma2-meta
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: python3-yt-dlp-ejs
+Version: 0.9.0-r0
+Depends: python3-core
+Section: devel/python
+Architecture: all
+Maintainer: openATV
+MD5Sum: 3e2fc105bd2052893aa1b09fe999b075
+SHA256sum: bd90c1600cabdaaa2691888e53dd9c18489100d68d448b6428d64a55d2978bb8
+Size: 48660
+Filename: python3-yt-dlp-ejs_0.9.0-r0_all.ipk
+Source: python3-yt-dlp-ejs.bb
+Description: JavaScript challenge solver for yt-dlp
+OE: python3-yt-dlp-ejs
+HomePage: https://github.com/yt-dlp/ejs
+License: ISC AND MIT AND Unlicense
+Priority: optional
+
+Package: run-postinsts
+Version: 1.0-r0
+Depends: util-linux-flock
+Recommends: update-rc.d
+Section: devel
+Architecture: all
+Maintainer: openATV
+MD5Sum: 2ef79d024060cf5b14d49ba516fd2520
+SHA256sum: a70dec117b39f09ffccb52d2b8afd93f8ebab5a947b311d7ba43e07088badac8
+Size: 1968
+Filename: run-postinsts_1.0-r0_all.ipk
+Source: run-postinsts_1.0.bb
+Description: Runs postinstall scripts on first boot of the target device
+OE: run-postinsts
+HomePage: https://www.opena.tv
+License: MIT
+Priority: optional
+
+Package: spider-ffmpeg-hdmi
+Version: 1.0-r0
+Depends: ffmpeg
+Recommends: update-rc.d
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 63b7fae77c54007cfb994b5981a33833
+SHA256sum: 7d45815936ee589847d5f3ac7ecf2ed6e1e4a48801803f0c9064c74fb8d3d612
+Size: 1998
+Filename: spider-ffmpeg-hdmi_1.0-r0_all.ipk
+Source: spider-ffmpeg-hdmi_1.0.bb
+Description: Spider gtcombo: ffmpeg ALSA hw:0,0 -> HDMI (default) for IP audio plugins
+OE: spider-ffmpeg-hdmi
+HomePage: https://www.opena.tv
+License: MIT
+Priority: optional
+
+Package: streamlinksrv
+Version: 1.8.4+git29+56249bc0+56249bcca8-r0
+Depends: python3-core, streamlink
+Section: devel/python
+Architecture: all
+Maintainer: SatDreamGR Billy2011
+MD5Sum: a8c78a809a87266199904ccf0bd64822
+SHA256sum: 952b64a7a35cec1fc5d88c0b537275b0c4325104ad77f4b337eed497413893e5
+Size: 92576
+Filename: streamlinksrv_1.8.4+git29+56249bc0+56249bcca8-r0_all.ipk
+Source: streamlinksrv.bb
+Description: streamlinksrv version 1.8.4+git-r0
+OE: streamlinksrv
+HomePage: www.satdreamgr.com
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: tbs-tuner-firmwares
+Version: 1.0-r1
+Recommends: firmware-cx231xx, firmware-dvb-demod-m88rs6060, firmware-dvb-demod-si2183, firmware-dvb-usb-tbs5520, firmware-dvb-usb-tbs5520se, firmware-dvb-usb-tbs5530, firmware-dvb-usb-tbs5580, firmware-dvb-usb-tbs5590, firmware-dvb-usb-tbs5881, firmware-dvb-usb-tbs5925, firmware-dvb-usb-tbs5927, firmware-dvb-usb-tbs5931, firmware-dvb-usb-tbs5980
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 596c14a8e0c4589c4174bedf7e5b5f39
+SHA256sum: 41c2765dff6cecc57faa995a0015c22deda262d2a43a642905aac4c769032c97
+Size: 614
+Filename: tbs-tuner-firmwares_1.0-r1_all.ipk
+Source: tbs-tuner-firmwares_1.0.bb
+Description: Firmware collection for TBS USB DVB tuners
+OE: tbs-tuner-firmwares
+HomePage: https://www.tbsdtv.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: tbs5927se-firmwares
+Version: 1.0.15-r0
+Recommends: firmware-dvb-demod-avl62x1, firmware-dvb-usb-tbs5927se
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 90b1d6359ac1acd81e6b2575d57c14dc
+SHA256sum: 049008c3a9889f08392d96436e3427be96019e9186efc0aa54f2b69fc345f675
+Size: 604
+Filename: tbs5927se-firmwares_1.0.15-r0_all.ipk
+Source: tbs5927se-firmwares_1.0.15.bb
+Description: USB controller and demodulator firmware for the TBS5927SE
+OE: tbs5927se-firmwares
+HomePage: https://www.tbsdtv.com/download/index.html?id=218&path=4
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: tuxbox-common
+Version: 1.0+git1043+c5a97f20+c5a97f26b2-r0
+Section: base
+Architecture: all
+Maintainer: OE-Alliance team
+MD5Sum: ceda45d4d1962e4b98f206655ef721ae
+SHA256sum: 8dd06c0ee3a84d73ed94b409d7397d8136dc4d350ca8c28d93f3060790c6aac5
+Size: 76390
+Filename: tuxbox-common_1.0+git1043+c5a97f20+c5a97f26b2-r0_all.ipk
+Source: tuxbox-common_0.1.1.bb
+Description: Tuxbox common files
+OE: tuxbox-common
+HomePage: https://www.opena.tv
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: tzdata-africa
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 05df57dfc800a2aa833e42d2fa671cb8
+SHA256sum: 64727da83356da50594e6c194f006c7422401ab6d50128d4bd431f638f52efb0
+Size: 3926
+Filename: tzdata-africa_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-americas
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 7b0401b93c1f6fbe572862e303034544
+SHA256sum: 22d0f73ad98a088862fd7b4a14b3ebb599b56fc88eb9ab97f6fc313f7fdb709a
+Size: 22044
+Filename: tzdata-americas_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-antarctica
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 97cf57d709aa6f90a32381f5f9bba866
+SHA256sum: 4bf9b11340d8c2b303931b08abf52d27102d72d5801342a908dc2720480d7ede
+Size: 2808
+Filename: tzdata-antarctica_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-arctic
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 438c6320c927d08316ffb6f2abaa72a3
+SHA256sum: 1f8b0a00daa2899c66e2f901b50a9a1ad111e15f6bb862a1d87f31f72d853146
+Size: 1120
+Filename: tzdata-arctic_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-asia
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 972a2535b59c261098dfe903840eeaf3
+SHA256sum: 68d386733a25ec3223b2e379fbc309c7aeb799ffc3225739f3aa42b5c0696986
+Size: 14020
+Filename: tzdata-asia_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-atlantic
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 156dece0c8d9fa4aefca60c076e0110a
+SHA256sum: f8b5d600e4086742674954b34543e6eb1b5612a2c73d9601380a8c0b9bcf3c65
+Size: 3532
+Filename: tzdata-atlantic_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-australia
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 5de2b7f5b7b4b05235add8f05e61c2a8
+SHA256sum: c208953de48944b325f1b17183f3ab19607c1da29554cb1467aaa5f286f2ed5a
+Size: 2678
+Filename: tzdata-australia_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-core
+Version: 2026e-r1
+Depends: tzdata-europe
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 1e218d4e6ad7d9ed3cdc693b96220c04
+SHA256sum: a967f631dd7534b9bce84c328b5cc18133818972d4a8bdac10eb90d99ee4e9c3
+Size: 57580
+Filename: tzdata-core_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-europe
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 0ff739cc07cc3b9cd664c017ec5676d3
+SHA256sum: 21b163e56abe2931086ed63541c6776f57f64ff522271bb79301c58c23fc7cb1
+Size: 8532
+Filename: tzdata-europe_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-misc
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 3f78a24166637b940fa33d41bc3b03f3
+SHA256sum: 84f6898770b4f1197c1ebe24d4a1f1d5b71983f48df5965dcc167db74b9eace3
+Size: 6866
+Filename: tzdata-misc_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-pacific
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 432410f3b1c2696dd96b9b6ff21d44cb
+SHA256sum: bb8d1b2392558b600914ffb7d710bc8bc3893e728fa77aa6df8720147e581a04
+Size: 4654
+Filename: tzdata-pacific_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-posix
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 67524254dc021da7d25078b832c3099c
+SHA256sum: 1730691db3a977832cf9cecf8b6f47770eba927be42c37a0ca8c19a863522394
+Size: 56938
+Filename: tzdata-posix_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata-right
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 016909c7eb56d8f1b7a010cc82811602
+SHA256sum: d831bdeed196aa00298f6278471b26544e0e3330c89c1c21569a7d13a374fe59
+Size: 58414
+Filename: tzdata-right_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: tzdata
+Version: 2026e-r1
+Depends: tzdata-africa, tzdata-americas, tzdata-antarctica, tzdata-arctic, tzdata-asia, tzdata-atlantic, tzdata-australia, tzdata-core, tzdata-europe, tzdata-misc, tzdata-pacific
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: 38c350ddd04b1f2e53a5e2b89753de45
+SHA256sum: 71395de0e2fd3cf57c421843ebdf118f44bf8855a38af733f6eeeb7a8be0342f
+Size: 942
+Filename: tzdata_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+Package: update-rc.d
+Version: 0.8+git0+b8f9501050-r0
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: dbcdcdd194b39cded5c30ee671eb6a85
+SHA256sum: d819016da38408b20fa4e5fe1d1ee863caacc71ef61df9b63a5e3d81802af3f0
+Size: 3142
+Filename: update-rc.d_0.8+git0+b8f9501050-r0_all.ipk
+Source: update-rc.d_0.8.bb
+Description: manage symlinks in /etc/rcN.d
+OE: update-rc.d
+HomePage: http://github.com/philb/update-rc.d/
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: usb-modeswitch-data
+Version: 20251207-r0
+Depends: usb-modeswitch (>= 2.4.0)
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: bd06db305d1e83b221d7647d8645804c
+SHA256sum: 8f71f7268c5909e46218b769b0cf42c5f1965b26ea1cbed819e7cc34f41ae1c0
+Size: 21124
+Filename: usb-modeswitch-data_20251207-r0_all.ipk
+Source: usb-modeswitch-data_20251207.bb
+Description: Data files for usbmodeswitch
+OE: usb-modeswitch-data
+HomePage: https://www.opena.tv
+License: GPL-2.0-only
+Priority: optional
+
+Package: volatile-media
+Version: 2.0-r0
+Section: base
+Architecture: all
+Maintainer: PLi team
+MD5Sum: 623a940c3dfa3ccfe93daa6c29880d36
+SHA256sum: 7c4a5d146f0f80768fc5fcd36553cea5b25c08fc53de529ee17349ec80ffa4b4
+Size: 872
+Filename: volatile-media_2.0-r0_all.ipk
+Source: volatile-media.bb
+Description: Mounts and populates a tmpfs over /media
+OE: volatile-media
+HomePage: https://www.opena.tv
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: wireless-regdb-static
+Version: 2026.09.03-r0
+Section: net
+Architecture: all
+Maintainer: openATV
+MD5Sum: e2c77b53c122fec90d0e87b274471fff
+SHA256sum: d455d64be0c361e9c23c2184c6eed2489cc3aca5b376506510790d21d195b3fc
+Size: 4448
+Filename: wireless-regdb-static_2026.09.03-r0_all.ipk
+Source: wireless-regdb_2026.09.03.bb
+Description: Wireless Central Regulatory Domain Database
+OE: wireless-regdb
+HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
+License: ISC
+Priority: optional
+
+Package: wireless-regdb
+Version: 2026.09.03-r0
+Conflicts: wireless-regdb-static
+Suggests: crda
+Section: net
+Architecture: all
+Maintainer: openATV
+MD5Sum: 29d3173cd4155b6abf65d6fb6bec7454
+SHA256sum: 4e0945bb6e5ba62a1683e6302a575e50b91b98ebba30887dd33957236f1d8720
+Size: 4666
+Filename: wireless-regdb_2026.09.03-r0_all.ipk
+Source: wireless-regdb_2026.09.03.bb
+Description: Wireless Central Regulatory Domain Database
+OE: wireless-regdb
+HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
+License: ISC
+Priority: optional
+
