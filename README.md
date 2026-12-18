@@ -15,6 +15,7 @@ Online package feeds for the Spider S905X3 receiver images.
 | `beoutq-v9/1.0/wetekplay2/fix` | Fixes for the beoutQ V9 image. |
 | `senator/1.0/gtcombo/{all,aarch64,gtcombo,hulk}` | SENATOR feed for the SENATOR HULK (platform MACHINE=gtcombo, own device MACHINEBUILD=hulk: section hulk), own MR-HEX-TV build (openATV 8.0.1 base): plugins, libraries and channel lists. No debug, development, source, documentation and ptest packages; packages over 95 MB left out (GitHub limit). |
 | `senator/1.0/gtcombo/fix` | Fixes for the SENATOR image. |
+| `senator/1.0/gtcombo/private` | Copy of the openATV 8.0.1 gtcombo private section (prebuilt third party plugins and skins, e.g. AJPanel), so the image needs no openATV server. |
 | `images/gtcombo.json` | Image library "Enigma 2X" (Flash Manager, OBH Image Manager, ViX Image Manager, Enigma 2X Recovery): `{category: {file: {name, link}}}`, files in the GitHub releases. |
 
 opkg lines in an image:
@@ -56,5 +57,6 @@ src/gz senator-all https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/ma
 src/gz senator-aarch64 https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/senator/1.0/gtcombo/aarch64
 src/gz senator-gtcombo https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/senator/1.0/gtcombo/gtcombo
 src/gz senator-hulk https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/senator/1.0/gtcombo/hulk
+src/gz senator-private https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/senator/1.0/gtcombo/private
 src/gz senator-fix https://raw.githubusercontent.com/Ahmadarjan1/images-feeds/main/senator/1.0/gtcombo/fix
 ```
